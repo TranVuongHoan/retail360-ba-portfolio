@@ -1,0 +1,231 @@
+{
+ "Customer Service": {
+  "n": 360,
+  "by_activity": {
+   "Answering customers": {
+    "k": 110,
+    "pct": 30.6,
+    "ci": [
+     26.0,
+     35.5
+    ]
+   },
+   "Looking up order status across systems": {
+    "k": 55,
+    "pct": 15.3,
+    "ci": [
+     11.9,
+     19.4
+    ]
+   },
+   "Processing returns and refunds": {
+    "k": 48,
+    "pct": 13.3,
+    "ci": [
+     10.2,
+     17.2
+    ]
+   },
+   "Chasing warehouse or store for an answer": {
+    "k": 45,
+    "pct": 12.5,
+    "ci": [
+     9.5,
+     16.3
+    ]
+   },
+   "Re-keying or copying between systems": {
+    "k": 37,
+    "pct": 10.3,
+    "ci": [
+     7.5,
+     13.8
+    ]
+   },
+   "Reporting and admin": {
+    "k": 29,
+    "pct": 8.1,
+    "ci": [
+     5.7,
+     11.3
+    ]
+   },
+   "Break / idle": {
+    "k": 24,
+    "pct": 6.7,
+    "ci": [
+     4.5,
+     9.7
+    ]
+   },
+   "Waiting (for reply or approval)": {
+    "k": 12,
+    "pct": 3.3,
+    "ci": [
+     1.9,
+     5.7
+    ]
+   }
+  },
+  "by_class": {
+   "Value-adding": {
+    "k": 158,
+    "pct": 43.9,
+    "ci": [
+     38.9,
+     49.1
+    ]
+   },
+   "Avoidable": {
+    "k": 149,
+    "pct": 41.4,
+    "ci": [
+     36.4,
+     46.5
+    ]
+   },
+   "Necessary non-value-adding": {
+    "k": 29,
+    "pct": 8.1,
+    "ci": [
+     5.7,
+     11.3
+    ]
+   },
+   "Break": {
+    "k": 24,
+    "pct": 6.7,
+    "ci": [
+     4.5,
+     9.7
+    ]
+   }
+  }
+ },
+ "Warehouse": {
+  "n": 420,
+  "by_activity": {
+   "Picking and packing": {
+    "k": 146,
+    "pct": 34.8,
+    "ci": [
+     30.4,
+     39.4
+    ]
+   },
+   "Receiving and putaway": {
+    "k": 49,
+    "pct": 11.7,
+    "ci": [
+     8.9,
+     15.1
+    ]
+   },
+   "Dispatch labelling and loading": {
+    "k": 42,
+    "pct": 10.0,
+    "ci": [
+     7.5,
+     13.2
+    ]
+   },
+   "Re-keying or reconciling orders in Excel": {
+    "k": 34,
+    "pct": 8.1,
+    "ci": [
+     5.9,
+     11.1
+    ]
+   },
+   "Waiting (release, transfer, approval)": {
+    "k": 34,
+    "pct": 8.1,
+    "ci": [
+     5.9,
+     11.1
+    ]
+   },
+   "Moving between locations (necessary)": {
+    "k": 33,
+    "pct": 7.9,
+    "ci": [
+     5.6,
+     10.8
+    ]
+   },
+   "Searching for stock or locations": {
+    "k": 33,
+    "pct": 7.9,
+    "ci": [
+     5.6,
+     10.8
+    ]
+   },
+   "Break / idle": {
+    "k": 30,
+    "pct": 7.1,
+    "ci": [
+     5.0,
+     10.0
+    ]
+   },
+   "Chasing stock or release by phone/email": {
+    "k": 19,
+    "pct": 4.5,
+    "ci": [
+     2.9,
+     7.0
+    ]
+   }
+  },
+  "by_class": {
+   "Value-adding": {
+    "k": 237,
+    "pct": 56.4,
+    "ci": [
+     51.6,
+     61.1
+    ]
+   },
+   "Avoidable": {
+    "k": 120,
+    "pct": 28.6,
+    "ci": [
+     24.5,
+     33.1
+    ]
+   },
+   "Necessary non-value-adding": {
+    "k": 33,
+    "pct": 7.9,
+    "ci": [
+     5.6,
+     10.8
+    ]
+   },
+   "Break": {
+    "k": 30,
+    "pct": 7.1,
+    "ci": [
+     5.0,
+     10.0
+    ]
+   }
+  }
+ },
+ "wh_site_test": {
+  "wh01": 7.4,
+  "wh02": 17.4,
+  "p": 0.0033009608986826217
+ },
+ "rekey": {
+  "rk_wh": 0.081,
+  "rk_cs": 0.10300000000000001,
+  "lk_cs": 0.153,
+  "fte_wh": 22,
+  "fte_cs": 12,
+  "hours_per_fte": 1700,
+  "hours": 6691,
+  "min_per_order": 2.23
+ }
+}

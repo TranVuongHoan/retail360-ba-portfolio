@@ -1,0 +1,77 @@
+{
+ "name": "R360-F-08-Approvalclockandreminder",
+ "properties": {
+  "displayName": "R360-F-08 Approval clock and reminder",
+  "state": "Stopped",
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "triggers": {
+    "recurrence": {
+     "type": "Recurrence",
+     "recurrence": {
+      "frequency": "Hour",
+      "interval": 1
+     },
+     "description": "Recurrence every 30 minutes, working hours"
+    }
+   },
+   "actions": {
+    "List_open": {
+     "type": "OpenApiConnection",
+     "description": "Open approvals",
+     "runAfter": {}
+    },
+    "Elapsed": {
+     "type": "Compose",
+     "description": "Working hours since submitted, from the site calendar (ISS-08)",
+     "runAfter": {
+      "List_open": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Remind": {
+     "type": "If",
+     "description": "Elapsed at least half the limit and no reminder yet: send reminder",
+     "runAfter": {
+      "Elapsed": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Escalate": {
+     "type": "If",
+     "description": "Elapsed above limit: reassign to named delegate, write audit entry",
+     "runAfter": {
+      "Remind": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Handle_failure": {
+     "type": "Compose",
+     "description": "If the working-hours calendar is missing, use elapsed hours and flag the run (overstates breaches).",
+     "runAfter": {
+      "List_open": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Elapsed": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Remind": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Escalate": [
+       "Failed",
+       "TimedOut"
+      ]
+     }
+    }
+   }
+  },
+  "note": "DESIGN ONLY. Skeleton generated from D09.02; not imported into any tenant; action inputs are descriptions, not working expressions."
+ }
+}

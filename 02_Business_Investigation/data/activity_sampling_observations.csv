@@ -1,0 +1,781 @@
+obs_id,unit,site,day,slot,activity,class
+WA-0001,Warehouse,WH-02,2,1,Chasing stock or release by phone/email,Avoidable
+WA-0002,Warehouse,WH-02,10,3,Dispatch labelling and loading,Value-adding
+WA-0003,Warehouse,WH-02,4,6,Dispatch labelling and loading,Value-adding
+WA-0004,Warehouse,WH-02,4,7,Re-keying or reconciling orders in Excel,Avoidable
+WA-0005,Warehouse,WH-02,5,5,Moving between locations (necessary),Necessary non-value-adding
+WA-0006,Warehouse,WH-01,6,4,Picking and packing,Value-adding
+WA-0007,Warehouse,WH-02,5,3,Chasing stock or release by phone/email,Avoidable
+WA-0008,Warehouse,WH-02,10,2,Picking and packing,Value-adding
+WA-0009,Warehouse,WH-01,3,2,Re-keying or reconciling orders in Excel,Avoidable
+WA-0010,Warehouse,WH-02,5,4,Re-keying or reconciling orders in Excel,Avoidable
+WA-0011,Warehouse,WH-01,5,3,Receiving and putaway,Value-adding
+WA-0012,Warehouse,WH-01,8,6,"Waiting (release, transfer, approval)",Avoidable
+WA-0013,Warehouse,WH-02,8,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0014,Warehouse,WH-02,3,5,"Waiting (release, transfer, approval)",Avoidable
+WA-0015,Warehouse,WH-02,10,4,Chasing stock or release by phone/email,Avoidable
+WA-0016,Warehouse,WH-01,9,4,Dispatch labelling and loading,Value-adding
+WA-0017,Warehouse,WH-02,10,6,"Waiting (release, transfer, approval)",Avoidable
+WA-0018,Warehouse,WH-02,6,5,Searching for stock or locations,Avoidable
+WA-0019,Warehouse,WH-02,4,7,Re-keying or reconciling orders in Excel,Avoidable
+WA-0020,Warehouse,WH-01,10,3,Receiving and putaway,Value-adding
+WA-0021,Warehouse,WH-01,4,2,Receiving and putaway,Value-adding
+WA-0022,Warehouse,WH-02,8,2,"Waiting (release, transfer, approval)",Avoidable
+WA-0023,Warehouse,WH-02,8,1,"Waiting (release, transfer, approval)",Avoidable
+WA-0024,Warehouse,WH-01,4,0,Picking and packing,Value-adding
+WA-0025,Warehouse,WH-02,4,1,Dispatch labelling and loading,Value-adding
+WA-0026,Warehouse,WH-02,2,4,"Waiting (release, transfer, approval)",Avoidable
+WA-0027,Warehouse,WH-02,2,2,"Waiting (release, transfer, approval)",Avoidable
+WA-0028,Warehouse,WH-01,3,4,Picking and packing,Value-adding
+WA-0029,Warehouse,WH-02,3,0,Receiving and putaway,Value-adding
+WA-0030,Warehouse,WH-01,4,6,Picking and packing,Value-adding
+WA-0031,Warehouse,WH-01,7,4,Searching for stock or locations,Avoidable
+WA-0032,Warehouse,WH-01,5,5,Picking and packing,Value-adding
+WA-0033,Warehouse,WH-02,4,3,Picking and packing,Value-adding
+WA-0034,Warehouse,WH-01,6,3,Dispatch labelling and loading,Value-adding
+WA-0035,Warehouse,WH-01,2,4,Picking and packing,Value-adding
+WA-0036,Warehouse,WH-01,5,7,Picking and packing,Value-adding
+WA-0037,Warehouse,WH-01,10,3,Picking and packing,Value-adding
+WA-0038,Warehouse,WH-01,9,2,Dispatch labelling and loading,Value-adding
+WA-0039,Warehouse,WH-01,1,4,"Waiting (release, transfer, approval)",Avoidable
+WA-0040,Warehouse,WH-01,6,0,Break / idle,Break
+WA-0041,Warehouse,WH-02,5,2,Picking and packing,Value-adding
+WA-0042,Warehouse,WH-01,7,1,Picking and packing,Value-adding
+WA-0043,Warehouse,WH-01,4,6,Picking and packing,Value-adding
+WA-0044,Warehouse,WH-02,10,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0045,Warehouse,WH-01,2,7,Picking and packing,Value-adding
+WA-0046,Warehouse,WH-02,10,4,Chasing stock or release by phone/email,Avoidable
+WA-0047,Warehouse,WH-01,3,2,Picking and packing,Value-adding
+WA-0048,Warehouse,WH-01,5,2,Re-keying or reconciling orders in Excel,Avoidable
+WA-0049,Warehouse,WH-01,9,6,Dispatch labelling and loading,Value-adding
+WA-0050,Warehouse,WH-02,1,1,Picking and packing,Value-adding
+WA-0051,Warehouse,WH-01,4,0,Picking and packing,Value-adding
+WA-0052,Warehouse,WH-02,6,7,Receiving and putaway,Value-adding
+WA-0053,Warehouse,WH-02,4,2,Receiving and putaway,Value-adding
+WA-0054,Warehouse,WH-02,6,1,Dispatch labelling and loading,Value-adding
+WA-0055,Warehouse,WH-02,6,2,Receiving and putaway,Value-adding
+WA-0056,Warehouse,WH-02,6,2,Picking and packing,Value-adding
+WA-0057,Warehouse,WH-02,8,3,Break / idle,Break
+WA-0058,Warehouse,WH-01,5,5,Receiving and putaway,Value-adding
+WA-0059,Warehouse,WH-02,6,7,Picking and packing,Value-adding
+WA-0060,Warehouse,WH-02,4,2,Break / idle,Break
+WA-0061,Warehouse,WH-02,5,1,Receiving and putaway,Value-adding
+WA-0062,Warehouse,WH-02,1,3,Dispatch labelling and loading,Value-adding
+WA-0063,Warehouse,WH-02,7,0,Picking and packing,Value-adding
+WA-0064,Warehouse,WH-01,7,3,Receiving and putaway,Value-adding
+WA-0065,Warehouse,WH-02,10,1,Searching for stock or locations,Avoidable
+WA-0066,Warehouse,WH-02,7,4,Picking and packing,Value-adding
+WA-0067,Warehouse,WH-02,1,3,Picking and packing,Value-adding
+WA-0068,Warehouse,WH-01,3,3,Picking and packing,Value-adding
+WA-0069,Warehouse,WH-01,8,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0070,Warehouse,WH-01,3,1,Receiving and putaway,Value-adding
+WA-0071,Warehouse,WH-02,10,2,Chasing stock or release by phone/email,Avoidable
+WA-0072,Warehouse,WH-02,4,2,Re-keying or reconciling orders in Excel,Avoidable
+WA-0073,Warehouse,WH-01,4,6,Picking and packing,Value-adding
+WA-0074,Warehouse,WH-01,4,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0075,Warehouse,WH-01,4,4,Picking and packing,Value-adding
+WA-0076,Warehouse,WH-02,2,3,Picking and packing,Value-adding
+WA-0077,Warehouse,WH-01,10,2,Picking and packing,Value-adding
+WA-0078,Warehouse,WH-02,2,3,Picking and packing,Value-adding
+WA-0079,Warehouse,WH-01,2,6,Picking and packing,Value-adding
+WA-0080,Warehouse,WH-01,3,2,Searching for stock or locations,Avoidable
+WA-0081,Warehouse,WH-02,6,7,Receiving and putaway,Value-adding
+WA-0082,Warehouse,WH-01,9,1,Searching for stock or locations,Avoidable
+WA-0083,Warehouse,WH-02,1,2,Break / idle,Break
+WA-0084,Warehouse,WH-02,3,5,Chasing stock or release by phone/email,Avoidable
+WA-0085,Warehouse,WH-01,3,3,Moving between locations (necessary),Necessary non-value-adding
+WA-0086,Warehouse,WH-02,4,5,Dispatch labelling and loading,Value-adding
+WA-0087,Warehouse,WH-01,7,3,Break / idle,Break
+WA-0088,Warehouse,WH-02,2,0,Receiving and putaway,Value-adding
+WA-0089,Warehouse,WH-01,2,4,Moving between locations (necessary),Necessary non-value-adding
+WA-0090,Warehouse,WH-01,8,2,Picking and packing,Value-adding
+WA-0091,Warehouse,WH-01,3,1,Picking and packing,Value-adding
+WA-0092,Warehouse,WH-02,7,2,Re-keying or reconciling orders in Excel,Avoidable
+WA-0093,Warehouse,WH-01,1,2,Picking and packing,Value-adding
+WA-0094,Warehouse,WH-01,4,2,Re-keying or reconciling orders in Excel,Avoidable
+WA-0095,Warehouse,WH-01,2,3,Picking and packing,Value-adding
+WA-0096,Warehouse,WH-01,10,4,Break / idle,Break
+WA-0097,Warehouse,WH-01,3,7,Dispatch labelling and loading,Value-adding
+WA-0098,Warehouse,WH-01,6,1,Picking and packing,Value-adding
+WA-0099,Warehouse,WH-01,5,2,Receiving and putaway,Value-adding
+WA-0100,Warehouse,WH-02,8,7,Picking and packing,Value-adding
+WA-0101,Warehouse,WH-01,6,1,Receiving and putaway,Value-adding
+WA-0102,Warehouse,WH-02,6,3,Picking and packing,Value-adding
+WA-0103,Warehouse,WH-02,5,2,"Waiting (release, transfer, approval)",Avoidable
+WA-0104,Warehouse,WH-01,6,2,Picking and packing,Value-adding
+WA-0105,Warehouse,WH-01,1,0,Picking and packing,Value-adding
+WA-0106,Warehouse,WH-01,4,1,Picking and packing,Value-adding
+WA-0107,Warehouse,WH-01,2,6,Picking and packing,Value-adding
+WA-0108,Warehouse,WH-01,10,5,Dispatch labelling and loading,Value-adding
+WA-0109,Warehouse,WH-02,8,4,Dispatch labelling and loading,Value-adding
+WA-0110,Warehouse,WH-02,4,5,Picking and packing,Value-adding
+WA-0111,Warehouse,WH-02,9,6,Dispatch labelling and loading,Value-adding
+WA-0112,Warehouse,WH-02,8,6,Dispatch labelling and loading,Value-adding
+WA-0113,Warehouse,WH-01,3,0,Re-keying or reconciling orders in Excel,Avoidable
+WA-0114,Warehouse,WH-01,9,0,Break / idle,Break
+WA-0115,Warehouse,WH-02,3,7,Break / idle,Break
+WA-0116,Warehouse,WH-02,10,5,Moving between locations (necessary),Necessary non-value-adding
+WA-0117,Warehouse,WH-01,10,4,Picking and packing,Value-adding
+WA-0118,Warehouse,WH-02,7,2,Picking and packing,Value-adding
+WA-0119,Warehouse,WH-02,10,3,"Waiting (release, transfer, approval)",Avoidable
+WA-0120,Warehouse,WH-02,3,6,Picking and packing,Value-adding
+WA-0121,Warehouse,WH-02,4,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0122,Warehouse,WH-02,10,5,Picking and packing,Value-adding
+WA-0123,Warehouse,WH-01,8,6,Picking and packing,Value-adding
+WA-0124,Warehouse,WH-02,8,0,"Waiting (release, transfer, approval)",Avoidable
+WA-0125,Warehouse,WH-01,7,3,Receiving and putaway,Value-adding
+WA-0126,Warehouse,WH-01,2,3,Searching for stock or locations,Avoidable
+WA-0127,Warehouse,WH-01,2,2,Picking and packing,Value-adding
+WA-0128,Warehouse,WH-01,1,0,Break / idle,Break
+WA-0129,Warehouse,WH-02,4,3,Searching for stock or locations,Avoidable
+WA-0130,Warehouse,WH-01,1,2,Chasing stock or release by phone/email,Avoidable
+WA-0131,Warehouse,WH-01,1,4,Dispatch labelling and loading,Value-adding
+WA-0132,Warehouse,WH-01,1,1,Break / idle,Break
+WA-0133,Warehouse,WH-01,5,7,Receiving and putaway,Value-adding
+WA-0134,Warehouse,WH-01,7,1,Receiving and putaway,Value-adding
+WA-0135,Warehouse,WH-02,1,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0136,Warehouse,WH-01,9,6,Moving between locations (necessary),Necessary non-value-adding
+WA-0137,Warehouse,WH-01,4,5,Moving between locations (necessary),Necessary non-value-adding
+WA-0138,Warehouse,WH-01,8,7,Picking and packing,Value-adding
+WA-0139,Warehouse,WH-02,4,5,Break / idle,Break
+WA-0140,Warehouse,WH-01,10,3,Picking and packing,Value-adding
+WA-0141,Warehouse,WH-01,5,3,Break / idle,Break
+WA-0142,Warehouse,WH-02,5,0,Picking and packing,Value-adding
+WA-0143,Warehouse,WH-01,9,7,Picking and packing,Value-adding
+WA-0144,Warehouse,WH-01,6,0,Picking and packing,Value-adding
+WA-0145,Warehouse,WH-01,2,0,Searching for stock or locations,Avoidable
+WA-0146,Warehouse,WH-02,10,1,Chasing stock or release by phone/email,Avoidable
+WA-0147,Warehouse,WH-01,10,4,Picking and packing,Value-adding
+WA-0148,Warehouse,WH-02,10,0,Break / idle,Break
+WA-0149,Warehouse,WH-01,4,4,Picking and packing,Value-adding
+WA-0150,Warehouse,WH-01,1,0,Re-keying or reconciling orders in Excel,Avoidable
+WA-0151,Warehouse,WH-02,7,3,Picking and packing,Value-adding
+WA-0152,Warehouse,WH-01,3,5,Picking and packing,Value-adding
+WA-0153,Warehouse,WH-01,6,4,"Waiting (release, transfer, approval)",Avoidable
+WA-0154,Warehouse,WH-01,8,2,Chasing stock or release by phone/email,Avoidable
+WA-0155,Warehouse,WH-02,3,7,Picking and packing,Value-adding
+WA-0156,Warehouse,WH-02,2,4,Re-keying or reconciling orders in Excel,Avoidable
+WA-0157,Warehouse,WH-01,6,2,Receiving and putaway,Value-adding
+WA-0158,Warehouse,WH-01,8,6,Receiving and putaway,Value-adding
+WA-0159,Warehouse,WH-02,5,0,Dispatch labelling and loading,Value-adding
+WA-0160,Warehouse,WH-01,2,1,Re-keying or reconciling orders in Excel,Avoidable
+WA-0161,Warehouse,WH-01,8,3,Receiving and putaway,Value-adding
+WA-0162,Warehouse,WH-01,9,6,Searching for stock or locations,Avoidable
+WA-0163,Warehouse,WH-01,5,1,Picking and packing,Value-adding
+WA-0164,Warehouse,WH-02,5,4,Picking and packing,Value-adding
+WA-0165,Warehouse,WH-02,3,6,Picking and packing,Value-adding
+WA-0166,Warehouse,WH-01,4,4,Picking and packing,Value-adding
+WA-0167,Warehouse,WH-02,10,4,Picking and packing,Value-adding
+WA-0168,Warehouse,WH-02,4,6,Picking and packing,Value-adding
+WA-0169,Warehouse,WH-02,8,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0170,Warehouse,WH-01,1,1,Picking and packing,Value-adding
+WA-0171,Warehouse,WH-01,9,4,Receiving and putaway,Value-adding
+WA-0172,Warehouse,WH-01,3,6,Re-keying or reconciling orders in Excel,Avoidable
+WA-0173,Warehouse,WH-02,10,7,Searching for stock or locations,Avoidable
+WA-0174,Warehouse,WH-01,2,4,Break / idle,Break
+WA-0175,Warehouse,WH-01,7,4,Picking and packing,Value-adding
+WA-0176,Warehouse,WH-01,6,3,Dispatch labelling and loading,Value-adding
+WA-0177,Warehouse,WH-01,2,4,Dispatch labelling and loading,Value-adding
+WA-0178,Warehouse,WH-01,7,2,Picking and packing,Value-adding
+WA-0179,Warehouse,WH-02,5,4,Searching for stock or locations,Avoidable
+WA-0180,Warehouse,WH-01,8,0,"Waiting (release, transfer, approval)",Avoidable
+WA-0181,Warehouse,WH-01,4,6,Receiving and putaway,Value-adding
+WA-0182,Warehouse,WH-01,4,3,Picking and packing,Value-adding
+WA-0183,Warehouse,WH-02,5,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0184,Warehouse,WH-02,10,4,Moving between locations (necessary),Necessary non-value-adding
+WA-0185,Warehouse,WH-02,9,0,Break / idle,Break
+WA-0186,Warehouse,WH-01,8,5,Searching for stock or locations,Avoidable
+WA-0187,Warehouse,WH-02,8,6,Picking and packing,Value-adding
+WA-0188,Warehouse,WH-01,1,3,Picking and packing,Value-adding
+WA-0189,Warehouse,WH-01,2,6,Picking and packing,Value-adding
+WA-0190,Warehouse,WH-01,10,3,Break / idle,Break
+WA-0191,Warehouse,WH-01,3,1,Picking and packing,Value-adding
+WA-0192,Warehouse,WH-02,1,3,Dispatch labelling and loading,Value-adding
+WA-0193,Warehouse,WH-01,8,0,Picking and packing,Value-adding
+WA-0194,Warehouse,WH-01,10,7,Picking and packing,Value-adding
+WA-0195,Warehouse,WH-01,2,5,Searching for stock or locations,Avoidable
+WA-0196,Warehouse,WH-02,3,5,"Waiting (release, transfer, approval)",Avoidable
+WA-0197,Warehouse,WH-02,7,2,"Waiting (release, transfer, approval)",Avoidable
+WA-0198,Warehouse,WH-02,4,1,Picking and packing,Value-adding
+WA-0199,Warehouse,WH-01,4,3,Picking and packing,Value-adding
+WA-0200,Warehouse,WH-02,10,5,Searching for stock or locations,Avoidable
+WA-0201,Warehouse,WH-01,10,4,Picking and packing,Value-adding
+WA-0202,Warehouse,WH-02,5,2,Picking and packing,Value-adding
+WA-0203,Warehouse,WH-01,8,3,Picking and packing,Value-adding
+WA-0204,Warehouse,WH-02,3,0,Picking and packing,Value-adding
+WA-0205,Warehouse,WH-01,10,3,Break / idle,Break
+WA-0206,Warehouse,WH-02,8,1,Break / idle,Break
+WA-0207,Warehouse,WH-02,3,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0208,Warehouse,WH-02,1,2,"Waiting (release, transfer, approval)",Avoidable
+WA-0209,Warehouse,WH-01,7,6,Picking and packing,Value-adding
+WA-0210,Warehouse,WH-02,1,3,Dispatch labelling and loading,Value-adding
+WA-0211,Warehouse,WH-02,3,1,Picking and packing,Value-adding
+WA-0212,Warehouse,WH-01,5,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0213,Warehouse,WH-02,10,3,Moving between locations (necessary),Necessary non-value-adding
+WA-0214,Warehouse,WH-02,10,4,Dispatch labelling and loading,Value-adding
+WA-0215,Warehouse,WH-02,8,6,Break / idle,Break
+WA-0216,Warehouse,WH-02,3,7,Picking and packing,Value-adding
+WA-0217,Warehouse,WH-01,9,2,"Waiting (release, transfer, approval)",Avoidable
+WA-0218,Warehouse,WH-01,2,0,Picking and packing,Value-adding
+WA-0219,Warehouse,WH-01,1,0,Searching for stock or locations,Avoidable
+WA-0220,Warehouse,WH-02,5,4,Break / idle,Break
+WA-0221,Warehouse,WH-01,4,3,Moving between locations (necessary),Necessary non-value-adding
+WA-0222,Warehouse,WH-02,4,1,Dispatch labelling and loading,Value-adding
+WA-0223,Warehouse,WH-02,2,4,Chasing stock or release by phone/email,Avoidable
+WA-0224,Warehouse,WH-02,9,3,Break / idle,Break
+WA-0225,Warehouse,WH-01,10,0,Receiving and putaway,Value-adding
+WA-0226,Warehouse,WH-02,1,3,Picking and packing,Value-adding
+WA-0227,Warehouse,WH-02,4,0,Moving between locations (necessary),Necessary non-value-adding
+WA-0228,Warehouse,WH-02,8,7,Picking and packing,Value-adding
+WA-0229,Warehouse,WH-02,4,3,Chasing stock or release by phone/email,Avoidable
+WA-0230,Warehouse,WH-01,8,7,Picking and packing,Value-adding
+WA-0231,Warehouse,WH-02,3,0,Re-keying or reconciling orders in Excel,Avoidable
+WA-0232,Warehouse,WH-01,3,6,Picking and packing,Value-adding
+WA-0233,Warehouse,WH-02,9,7,Picking and packing,Value-adding
+WA-0234,Warehouse,WH-02,5,7,Searching for stock or locations,Avoidable
+WA-0235,Warehouse,WH-01,4,0,Receiving and putaway,Value-adding
+WA-0236,Warehouse,WH-02,8,6,Receiving and putaway,Value-adding
+WA-0237,Warehouse,WH-01,6,4,Dispatch labelling and loading,Value-adding
+WA-0238,Warehouse,WH-02,7,5,Receiving and putaway,Value-adding
+WA-0239,Warehouse,WH-02,9,7,Picking and packing,Value-adding
+WA-0240,Warehouse,WH-01,6,1,Searching for stock or locations,Avoidable
+WA-0241,Warehouse,WH-01,4,1,Picking and packing,Value-adding
+WA-0242,Warehouse,WH-02,7,3,Picking and packing,Value-adding
+WA-0243,Warehouse,WH-01,6,0,Picking and packing,Value-adding
+WA-0244,Warehouse,WH-01,8,4,Dispatch labelling and loading,Value-adding
+WA-0245,Warehouse,WH-01,4,2,Receiving and putaway,Value-adding
+WA-0246,Warehouse,WH-02,10,1,Break / idle,Break
+WA-0247,Warehouse,WH-02,8,5,Re-keying or reconciling orders in Excel,Avoidable
+WA-0248,Warehouse,WH-02,1,6,Picking and packing,Value-adding
+WA-0249,Warehouse,WH-01,6,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0250,Warehouse,WH-02,7,1,"Waiting (release, transfer, approval)",Avoidable
+WA-0251,Warehouse,WH-02,1,1,Moving between locations (necessary),Necessary non-value-adding
+WA-0252,Warehouse,WH-02,2,3,Moving between locations (necessary),Necessary non-value-adding
+WA-0253,Warehouse,WH-01,10,4,Receiving and putaway,Value-adding
+WA-0254,Warehouse,WH-02,1,0,Picking and packing,Value-adding
+WA-0255,Warehouse,WH-01,2,7,Dispatch labelling and loading,Value-adding
+WA-0256,Warehouse,WH-01,9,5,Picking and packing,Value-adding
+WA-0257,Warehouse,WH-01,6,7,Picking and packing,Value-adding
+WA-0258,Warehouse,WH-02,9,5,Picking and packing,Value-adding
+WA-0259,Warehouse,WH-02,10,6,Chasing stock or release by phone/email,Avoidable
+WA-0260,Warehouse,WH-01,5,0,Re-keying or reconciling orders in Excel,Avoidable
+WA-0261,Warehouse,WH-02,1,6,Chasing stock or release by phone/email,Avoidable
+WA-0262,Warehouse,WH-02,1,1,Re-keying or reconciling orders in Excel,Avoidable
+WA-0263,Warehouse,WH-02,6,3,Picking and packing,Value-adding
+WA-0264,Warehouse,WH-02,4,5,Re-keying or reconciling orders in Excel,Avoidable
+WA-0265,Warehouse,WH-02,6,7,Picking and packing,Value-adding
+WA-0266,Warehouse,WH-02,3,6,Receiving and putaway,Value-adding
+WA-0267,Warehouse,WH-02,4,0,"Waiting (release, transfer, approval)",Avoidable
+WA-0268,Warehouse,WH-01,2,4,Break / idle,Break
+WA-0269,Warehouse,WH-02,9,5,Moving between locations (necessary),Necessary non-value-adding
+WA-0270,Warehouse,WH-01,6,7,Moving between locations (necessary),Necessary non-value-adding
+WA-0271,Warehouse,WH-02,2,3,Picking and packing,Value-adding
+WA-0272,Warehouse,WH-02,5,1,Moving between locations (necessary),Necessary non-value-adding
+WA-0273,Warehouse,WH-01,6,3,Picking and packing,Value-adding
+WA-0274,Warehouse,WH-02,1,6,Picking and packing,Value-adding
+WA-0275,Warehouse,WH-01,3,6,Receiving and putaway,Value-adding
+WA-0276,Warehouse,WH-01,5,2,Searching for stock or locations,Avoidable
+WA-0277,Warehouse,WH-02,7,2,Picking and packing,Value-adding
+WA-0278,Warehouse,WH-01,9,1,Picking and packing,Value-adding
+WA-0279,Warehouse,WH-02,9,3,Dispatch labelling and loading,Value-adding
+WA-0280,Warehouse,WH-02,7,6,Moving between locations (necessary),Necessary non-value-adding
+WA-0281,Warehouse,WH-02,8,4,Re-keying or reconciling orders in Excel,Avoidable
+WA-0282,Warehouse,WH-01,9,6,Picking and packing,Value-adding
+WA-0283,Warehouse,WH-01,6,2,Receiving and putaway,Value-adding
+WA-0284,Warehouse,WH-02,7,1,Receiving and putaway,Value-adding
+WA-0285,Warehouse,WH-01,7,4,Break / idle,Break
+WA-0286,Warehouse,WH-01,2,5,Break / idle,Break
+WA-0287,Warehouse,WH-02,8,7,Searching for stock or locations,Avoidable
+WA-0288,Warehouse,WH-01,2,3,Picking and packing,Value-adding
+WA-0289,Warehouse,WH-01,2,4,Dispatch labelling and loading,Value-adding
+WA-0290,Warehouse,WH-01,2,2,Picking and packing,Value-adding
+WA-0291,Warehouse,WH-02,4,4,Searching for stock or locations,Avoidable
+WA-0292,Warehouse,WH-02,9,2,Receiving and putaway,Value-adding
+WA-0293,Warehouse,WH-01,6,1,Receiving and putaway,Value-adding
+WA-0294,Warehouse,WH-02,7,7,Chasing stock or release by phone/email,Avoidable
+WA-0295,Warehouse,WH-02,5,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0296,Warehouse,WH-01,2,6,Searching for stock or locations,Avoidable
+WA-0297,Warehouse,WH-01,2,7,Moving between locations (necessary),Necessary non-value-adding
+WA-0298,Warehouse,WH-01,2,6,Picking and packing,Value-adding
+WA-0299,Warehouse,WH-02,3,2,Searching for stock or locations,Avoidable
+WA-0300,Warehouse,WH-01,2,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0301,Warehouse,WH-02,1,1,Picking and packing,Value-adding
+WA-0302,Warehouse,WH-02,6,3,"Waiting (release, transfer, approval)",Avoidable
+WA-0303,Warehouse,WH-02,4,0,Picking and packing,Value-adding
+WA-0304,Warehouse,WH-02,6,0,Picking and packing,Value-adding
+WA-0305,Warehouse,WH-01,8,4,Picking and packing,Value-adding
+WA-0306,Warehouse,WH-01,9,1,Picking and packing,Value-adding
+WA-0307,Warehouse,WH-01,10,7,Picking and packing,Value-adding
+WA-0308,Warehouse,WH-02,8,3,Dispatch labelling and loading,Value-adding
+WA-0309,Warehouse,WH-02,1,0,Picking and packing,Value-adding
+WA-0310,Warehouse,WH-02,9,7,Moving between locations (necessary),Necessary non-value-adding
+WA-0311,Warehouse,WH-01,9,5,Picking and packing,Value-adding
+WA-0312,Warehouse,WH-01,8,6,Re-keying or reconciling orders in Excel,Avoidable
+WA-0313,Warehouse,WH-02,4,1,Picking and packing,Value-adding
+WA-0314,Warehouse,WH-01,8,2,Receiving and putaway,Value-adding
+WA-0315,Warehouse,WH-02,2,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0316,Warehouse,WH-01,5,1,Picking and packing,Value-adding
+WA-0317,Warehouse,WH-02,1,4,"Waiting (release, transfer, approval)",Avoidable
+WA-0318,Warehouse,WH-02,5,1,Searching for stock or locations,Avoidable
+WA-0319,Warehouse,WH-02,10,5,Picking and packing,Value-adding
+WA-0320,Warehouse,WH-02,4,6,Searching for stock or locations,Avoidable
+WA-0321,Warehouse,WH-02,7,5,Break / idle,Break
+WA-0322,Warehouse,WH-02,5,0,Picking and packing,Value-adding
+WA-0323,Warehouse,WH-02,9,5,Re-keying or reconciling orders in Excel,Avoidable
+WA-0324,Warehouse,WH-02,10,5,Searching for stock or locations,Avoidable
+WA-0325,Warehouse,WH-01,7,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0326,Warehouse,WH-01,10,2,Dispatch labelling and loading,Value-adding
+WA-0327,Warehouse,WH-01,10,1,Chasing stock or release by phone/email,Avoidable
+WA-0328,Warehouse,WH-02,8,3,Receiving and putaway,Value-adding
+WA-0329,Warehouse,WH-01,5,7,Re-keying or reconciling orders in Excel,Avoidable
+WA-0330,Warehouse,WH-02,10,0,Picking and packing,Value-adding
+WA-0331,Warehouse,WH-01,4,3,Re-keying or reconciling orders in Excel,Avoidable
+WA-0332,Warehouse,WH-01,4,7,Picking and packing,Value-adding
+WA-0333,Warehouse,WH-02,8,6,Receiving and putaway,Value-adding
+WA-0334,Warehouse,WH-01,1,4,"Waiting (release, transfer, approval)",Avoidable
+WA-0335,Warehouse,WH-01,7,2,Picking and packing,Value-adding
+WA-0336,Warehouse,WH-02,2,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0337,Warehouse,WH-02,6,4,Picking and packing,Value-adding
+WA-0338,Warehouse,WH-01,7,7,Receiving and putaway,Value-adding
+WA-0339,Warehouse,WH-01,6,5,Picking and packing,Value-adding
+WA-0340,Warehouse,WH-01,3,7,Receiving and putaway,Value-adding
+WA-0341,Warehouse,WH-02,10,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0342,Warehouse,WH-02,4,7,Picking and packing,Value-adding
+WA-0343,Warehouse,WH-02,7,4,Picking and packing,Value-adding
+WA-0344,Warehouse,WH-02,9,1,Dispatch labelling and loading,Value-adding
+WA-0345,Warehouse,WH-01,2,0,Searching for stock or locations,Avoidable
+WA-0346,Warehouse,WH-01,2,5,Receiving and putaway,Value-adding
+WA-0347,Warehouse,WH-02,10,2,Picking and packing,Value-adding
+WA-0348,Warehouse,WH-02,1,1,"Waiting (release, transfer, approval)",Avoidable
+WA-0349,Warehouse,WH-02,6,2,Break / idle,Break
+WA-0350,Warehouse,WH-02,6,0,Moving between locations (necessary),Necessary non-value-adding
+WA-0351,Warehouse,WH-01,6,5,Dispatch labelling and loading,Value-adding
+WA-0352,Warehouse,WH-01,6,4,Re-keying or reconciling orders in Excel,Avoidable
+WA-0353,Warehouse,WH-02,6,2,Break / idle,Break
+WA-0354,Warehouse,WH-02,3,5,Receiving and putaway,Value-adding
+WA-0355,Warehouse,WH-01,2,1,Picking and packing,Value-adding
+WA-0356,Warehouse,WH-02,10,4,Searching for stock or locations,Avoidable
+WA-0357,Warehouse,WH-02,4,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0358,Warehouse,WH-02,3,4,Chasing stock or release by phone/email,Avoidable
+WA-0359,Warehouse,WH-02,1,3,Chasing stock or release by phone/email,Avoidable
+WA-0360,Warehouse,WH-01,6,2,Dispatch labelling and loading,Value-adding
+WA-0361,Warehouse,WH-01,10,1,Dispatch labelling and loading,Value-adding
+WA-0362,Warehouse,WH-01,7,2,Picking and packing,Value-adding
+WA-0363,Warehouse,WH-02,1,0,Dispatch labelling and loading,Value-adding
+WA-0364,Warehouse,WH-02,6,6,Picking and packing,Value-adding
+WA-0365,Warehouse,WH-02,3,0,Re-keying or reconciling orders in Excel,Avoidable
+WA-0366,Warehouse,WH-02,3,1,Receiving and putaway,Value-adding
+WA-0367,Warehouse,WH-02,3,2,Dispatch labelling and loading,Value-adding
+WA-0368,Warehouse,WH-01,3,7,Moving between locations (necessary),Necessary non-value-adding
+WA-0369,Warehouse,WH-02,2,7,Chasing stock or release by phone/email,Avoidable
+WA-0370,Warehouse,WH-02,4,7,Re-keying or reconciling orders in Excel,Avoidable
+WA-0371,Warehouse,WH-02,7,0,Dispatch labelling and loading,Value-adding
+WA-0372,Warehouse,WH-01,2,7,Picking and packing,Value-adding
+WA-0373,Warehouse,WH-02,6,3,Moving between locations (necessary),Necessary non-value-adding
+WA-0374,Warehouse,WH-02,2,6,Dispatch labelling and loading,Value-adding
+WA-0375,Warehouse,WH-02,3,4,"Waiting (release, transfer, approval)",Avoidable
+WA-0376,Warehouse,WH-01,8,2,Picking and packing,Value-adding
+WA-0377,Warehouse,WH-02,10,6,Re-keying or reconciling orders in Excel,Avoidable
+WA-0378,Warehouse,WH-01,1,5,Dispatch labelling and loading,Value-adding
+WA-0379,Warehouse,WH-02,4,0,Break / idle,Break
+WA-0380,Warehouse,WH-02,8,3,Searching for stock or locations,Avoidable
+WA-0381,Warehouse,WH-01,10,1,Moving between locations (necessary),Necessary non-value-adding
+WA-0382,Warehouse,WH-01,9,4,Picking and packing,Value-adding
+WA-0383,Warehouse,WH-02,7,1,Picking and packing,Value-adding
+WA-0384,Warehouse,WH-02,3,6,Picking and packing,Value-adding
+WA-0385,Warehouse,WH-02,10,5,Receiving and putaway,Value-adding
+WA-0386,Warehouse,WH-01,6,6,Moving between locations (necessary),Necessary non-value-adding
+WA-0387,Warehouse,WH-01,7,3,Picking and packing,Value-adding
+WA-0388,Warehouse,WH-01,6,6,Picking and packing,Value-adding
+WA-0389,Warehouse,WH-02,3,4,Re-keying or reconciling orders in Excel,Avoidable
+WA-0390,Warehouse,WH-01,5,1,Moving between locations (necessary),Necessary non-value-adding
+WA-0391,Warehouse,WH-02,5,1,Searching for stock or locations,Avoidable
+WA-0392,Warehouse,WH-02,2,7,"Waiting (release, transfer, approval)",Avoidable
+WA-0393,Warehouse,WH-02,4,1,Receiving and putaway,Value-adding
+WA-0394,Warehouse,WH-01,8,2,Moving between locations (necessary),Necessary non-value-adding
+WA-0395,Warehouse,WH-01,9,2,Picking and packing,Value-adding
+WA-0396,Warehouse,WH-02,1,5,Picking and packing,Value-adding
+WA-0397,Warehouse,WH-01,6,6,"Waiting (release, transfer, approval)",Avoidable
+WA-0398,Warehouse,WH-02,2,3,Receiving and putaway,Value-adding
+WA-0399,Warehouse,WH-01,10,3,Receiving and putaway,Value-adding
+WA-0400,Warehouse,WH-02,5,0,Picking and packing,Value-adding
+WA-0401,Warehouse,WH-01,6,0,"Waiting (release, transfer, approval)",Avoidable
+WA-0402,Warehouse,WH-01,9,0,"Waiting (release, transfer, approval)",Avoidable
+WA-0403,Warehouse,WH-01,5,3,Picking and packing,Value-adding
+WA-0404,Warehouse,WH-02,9,0,Picking and packing,Value-adding
+WA-0405,Warehouse,WH-01,6,7,Searching for stock or locations,Avoidable
+WA-0406,Warehouse,WH-01,7,4,Moving between locations (necessary),Necessary non-value-adding
+WA-0407,Warehouse,WH-02,1,5,Moving between locations (necessary),Necessary non-value-adding
+WA-0408,Warehouse,WH-01,8,7,Receiving and putaway,Value-adding
+WA-0409,Warehouse,WH-02,4,0,Picking and packing,Value-adding
+WA-0410,Warehouse,WH-01,5,3,Dispatch labelling and loading,Value-adding
+WA-0411,Warehouse,WH-02,7,6,Dispatch labelling and loading,Value-adding
+WA-0412,Warehouse,WH-02,3,3,Break / idle,Break
+WA-0413,Warehouse,WH-02,4,4,Chasing stock or release by phone/email,Avoidable
+WA-0414,Warehouse,WH-02,6,6,Searching for stock or locations,Avoidable
+WA-0415,Warehouse,WH-02,7,0,Dispatch labelling and loading,Value-adding
+WA-0416,Warehouse,WH-02,7,6,Searching for stock or locations,Avoidable
+WA-0417,Warehouse,WH-02,2,2,Picking and packing,Value-adding
+WA-0418,Warehouse,WH-01,6,3,Searching for stock or locations,Avoidable
+WA-0419,Warehouse,WH-02,9,0,Receiving and putaway,Value-adding
+WA-0420,Warehouse,WH-01,6,2,Picking and packing,Value-adding
+CU-0001,Customer Service,Head office,4,7,Answering customers,Value-adding
+CU-0002,Customer Service,Head office,3,3,Answering customers,Value-adding
+CU-0003,Customer Service,Head office,3,1,Answering customers,Value-adding
+CU-0004,Customer Service,Head office,7,6,Answering customers,Value-adding
+CU-0005,Customer Service,Head office,5,3,Re-keying or copying between systems,Avoidable
+CU-0006,Customer Service,Head office,8,5,Answering customers,Value-adding
+CU-0007,Customer Service,Head office,5,2,Answering customers,Value-adding
+CU-0008,Customer Service,Head office,7,2,Looking up order status across systems,Avoidable
+CU-0009,Customer Service,Head office,5,7,Looking up order status across systems,Avoidable
+CU-0010,Customer Service,Head office,5,6,Looking up order status across systems,Avoidable
+CU-0011,Customer Service,Head office,3,1,Chasing warehouse or store for an answer,Avoidable
+CU-0012,Customer Service,Head office,4,7,Answering customers,Value-adding
+CU-0013,Customer Service,Head office,1,2,Chasing warehouse or store for an answer,Avoidable
+CU-0014,Customer Service,Head office,5,5,Re-keying or copying between systems,Avoidable
+CU-0015,Customer Service,Head office,2,0,Answering customers,Value-adding
+CU-0016,Customer Service,Head office,5,2,Reporting and admin,Necessary non-value-adding
+CU-0017,Customer Service,Head office,2,5,Chasing warehouse or store for an answer,Avoidable
+CU-0018,Customer Service,Head office,5,7,Break / idle,Break
+CU-0019,Customer Service,Head office,7,6,Chasing warehouse or store for an answer,Avoidable
+CU-0020,Customer Service,Head office,4,3,Looking up order status across systems,Avoidable
+CU-0021,Customer Service,Head office,4,2,Answering customers,Value-adding
+CU-0022,Customer Service,Head office,8,2,Answering customers,Value-adding
+CU-0023,Customer Service,Head office,7,2,Re-keying or copying between systems,Avoidable
+CU-0024,Customer Service,Head office,5,1,Processing returns and refunds,Value-adding
+CU-0025,Customer Service,Head office,5,6,Processing returns and refunds,Value-adding
+CU-0026,Customer Service,Head office,3,1,Re-keying or copying between systems,Avoidable
+CU-0027,Customer Service,Head office,7,7,Answering customers,Value-adding
+CU-0028,Customer Service,Head office,8,5,Answering customers,Value-adding
+CU-0029,Customer Service,Head office,7,1,Looking up order status across systems,Avoidable
+CU-0030,Customer Service,Head office,2,6,Re-keying or copying between systems,Avoidable
+CU-0031,Customer Service,Head office,8,6,Re-keying or copying between systems,Avoidable
+CU-0032,Customer Service,Head office,3,6,Chasing warehouse or store for an answer,Avoidable
+CU-0033,Customer Service,Head office,10,1,Reporting and admin,Necessary non-value-adding
+CU-0034,Customer Service,Head office,9,6,Processing returns and refunds,Value-adding
+CU-0035,Customer Service,Head office,4,2,Answering customers,Value-adding
+CU-0036,Customer Service,Head office,9,3,Processing returns and refunds,Value-adding
+CU-0037,Customer Service,Head office,6,3,Chasing warehouse or store for an answer,Avoidable
+CU-0038,Customer Service,Head office,6,3,Looking up order status across systems,Avoidable
+CU-0039,Customer Service,Head office,10,3,Processing returns and refunds,Value-adding
+CU-0040,Customer Service,Head office,5,6,Answering customers,Value-adding
+CU-0041,Customer Service,Head office,8,0,Answering customers,Value-adding
+CU-0042,Customer Service,Head office,1,5,Processing returns and refunds,Value-adding
+CU-0043,Customer Service,Head office,9,0,Processing returns and refunds,Value-adding
+CU-0044,Customer Service,Head office,1,3,Reporting and admin,Necessary non-value-adding
+CU-0045,Customer Service,Head office,1,7,Looking up order status across systems,Avoidable
+CU-0046,Customer Service,Head office,7,0,Processing returns and refunds,Value-adding
+CU-0047,Customer Service,Head office,4,3,Reporting and admin,Necessary non-value-adding
+CU-0048,Customer Service,Head office,8,7,Looking up order status across systems,Avoidable
+CU-0049,Customer Service,Head office,6,1,Waiting (for reply or approval),Avoidable
+CU-0050,Customer Service,Head office,8,6,Answering customers,Value-adding
+CU-0051,Customer Service,Head office,2,4,Looking up order status across systems,Avoidable
+CU-0052,Customer Service,Head office,4,0,Chasing warehouse or store for an answer,Avoidable
+CU-0053,Customer Service,Head office,1,5,Break / idle,Break
+CU-0054,Customer Service,Head office,10,1,Chasing warehouse or store for an answer,Avoidable
+CU-0055,Customer Service,Head office,4,5,Processing returns and refunds,Value-adding
+CU-0056,Customer Service,Head office,4,3,Answering customers,Value-adding
+CU-0057,Customer Service,Head office,3,1,Break / idle,Break
+CU-0058,Customer Service,Head office,4,1,Looking up order status across systems,Avoidable
+CU-0059,Customer Service,Head office,1,5,Answering customers,Value-adding
+CU-0060,Customer Service,Head office,4,2,Break / idle,Break
+CU-0061,Customer Service,Head office,9,3,Chasing warehouse or store for an answer,Avoidable
+CU-0062,Customer Service,Head office,8,3,Reporting and admin,Necessary non-value-adding
+CU-0063,Customer Service,Head office,6,5,Processing returns and refunds,Value-adding
+CU-0064,Customer Service,Head office,4,7,Break / idle,Break
+CU-0065,Customer Service,Head office,3,0,Re-keying or copying between systems,Avoidable
+CU-0066,Customer Service,Head office,6,5,Processing returns and refunds,Value-adding
+CU-0067,Customer Service,Head office,5,0,Answering customers,Value-adding
+CU-0068,Customer Service,Head office,4,4,Chasing warehouse or store for an answer,Avoidable
+CU-0069,Customer Service,Head office,7,1,Processing returns and refunds,Value-adding
+CU-0070,Customer Service,Head office,10,4,Processing returns and refunds,Value-adding
+CU-0071,Customer Service,Head office,6,7,Break / idle,Break
+CU-0072,Customer Service,Head office,8,0,Re-keying or copying between systems,Avoidable
+CU-0073,Customer Service,Head office,6,1,Chasing warehouse or store for an answer,Avoidable
+CU-0074,Customer Service,Head office,9,3,Chasing warehouse or store for an answer,Avoidable
+CU-0075,Customer Service,Head office,8,1,Answering customers,Value-adding
+CU-0076,Customer Service,Head office,10,3,Re-keying or copying between systems,Avoidable
+CU-0077,Customer Service,Head office,10,4,Answering customers,Value-adding
+CU-0078,Customer Service,Head office,9,1,Answering customers,Value-adding
+CU-0079,Customer Service,Head office,9,3,Re-keying or copying between systems,Avoidable
+CU-0080,Customer Service,Head office,6,1,Looking up order status across systems,Avoidable
+CU-0081,Customer Service,Head office,4,0,Processing returns and refunds,Value-adding
+CU-0082,Customer Service,Head office,1,6,Answering customers,Value-adding
+CU-0083,Customer Service,Head office,5,1,Answering customers,Value-adding
+CU-0084,Customer Service,Head office,6,2,Reporting and admin,Necessary non-value-adding
+CU-0085,Customer Service,Head office,2,4,Looking up order status across systems,Avoidable
+CU-0086,Customer Service,Head office,6,5,Processing returns and refunds,Value-adding
+CU-0087,Customer Service,Head office,1,2,Answering customers,Value-adding
+CU-0088,Customer Service,Head office,1,2,Processing returns and refunds,Value-adding
+CU-0089,Customer Service,Head office,10,6,Answering customers,Value-adding
+CU-0090,Customer Service,Head office,5,3,Re-keying or copying between systems,Avoidable
+CU-0091,Customer Service,Head office,3,1,Answering customers,Value-adding
+CU-0092,Customer Service,Head office,7,4,Answering customers,Value-adding
+CU-0093,Customer Service,Head office,10,1,Processing returns and refunds,Value-adding
+CU-0094,Customer Service,Head office,1,4,Processing returns and refunds,Value-adding
+CU-0095,Customer Service,Head office,9,0,Looking up order status across systems,Avoidable
+CU-0096,Customer Service,Head office,1,5,Chasing warehouse or store for an answer,Avoidable
+CU-0097,Customer Service,Head office,3,2,Chasing warehouse or store for an answer,Avoidable
+CU-0098,Customer Service,Head office,6,6,Break / idle,Break
+CU-0099,Customer Service,Head office,3,0,Processing returns and refunds,Value-adding
+CU-0100,Customer Service,Head office,9,4,Re-keying or copying between systems,Avoidable
+CU-0101,Customer Service,Head office,1,4,Looking up order status across systems,Avoidable
+CU-0102,Customer Service,Head office,9,2,Reporting and admin,Necessary non-value-adding
+CU-0103,Customer Service,Head office,4,2,Answering customers,Value-adding
+CU-0104,Customer Service,Head office,8,7,Answering customers,Value-adding
+CU-0105,Customer Service,Head office,5,5,Processing returns and refunds,Value-adding
+CU-0106,Customer Service,Head office,8,1,Answering customers,Value-adding
+CU-0107,Customer Service,Head office,6,0,Looking up order status across systems,Avoidable
+CU-0108,Customer Service,Head office,2,0,Answering customers,Value-adding
+CU-0109,Customer Service,Head office,9,4,Answering customers,Value-adding
+CU-0110,Customer Service,Head office,4,4,Answering customers,Value-adding
+CU-0111,Customer Service,Head office,1,3,Chasing warehouse or store for an answer,Avoidable
+CU-0112,Customer Service,Head office,2,5,Re-keying or copying between systems,Avoidable
+CU-0113,Customer Service,Head office,4,0,Break / idle,Break
+CU-0114,Customer Service,Head office,1,1,Reporting and admin,Necessary non-value-adding
+CU-0115,Customer Service,Head office,9,5,Looking up order status across systems,Avoidable
+CU-0116,Customer Service,Head office,2,4,Looking up order status across systems,Avoidable
+CU-0117,Customer Service,Head office,3,1,Chasing warehouse or store for an answer,Avoidable
+CU-0118,Customer Service,Head office,7,4,Chasing warehouse or store for an answer,Avoidable
+CU-0119,Customer Service,Head office,7,6,Break / idle,Break
+CU-0120,Customer Service,Head office,7,7,Answering customers,Value-adding
+CU-0121,Customer Service,Head office,7,0,Re-keying or copying between systems,Avoidable
+CU-0122,Customer Service,Head office,2,6,Waiting (for reply or approval),Avoidable
+CU-0123,Customer Service,Head office,6,3,Reporting and admin,Necessary non-value-adding
+CU-0124,Customer Service,Head office,10,6,Processing returns and refunds,Value-adding
+CU-0125,Customer Service,Head office,3,1,Looking up order status across systems,Avoidable
+CU-0126,Customer Service,Head office,5,0,Reporting and admin,Necessary non-value-adding
+CU-0127,Customer Service,Head office,5,6,Answering customers,Value-adding
+CU-0128,Customer Service,Head office,8,0,Break / idle,Break
+CU-0129,Customer Service,Head office,10,3,Break / idle,Break
+CU-0130,Customer Service,Head office,9,3,Chasing warehouse or store for an answer,Avoidable
+CU-0131,Customer Service,Head office,8,7,Looking up order status across systems,Avoidable
+CU-0132,Customer Service,Head office,9,1,Answering customers,Value-adding
+CU-0133,Customer Service,Head office,2,6,Answering customers,Value-adding
+CU-0134,Customer Service,Head office,1,0,Processing returns and refunds,Value-adding
+CU-0135,Customer Service,Head office,3,7,Processing returns and refunds,Value-adding
+CU-0136,Customer Service,Head office,7,3,Waiting (for reply or approval),Avoidable
+CU-0137,Customer Service,Head office,6,0,Answering customers,Value-adding
+CU-0138,Customer Service,Head office,6,1,Looking up order status across systems,Avoidable
+CU-0139,Customer Service,Head office,3,7,Looking up order status across systems,Avoidable
+CU-0140,Customer Service,Head office,1,2,Looking up order status across systems,Avoidable
+CU-0141,Customer Service,Head office,2,1,Answering customers,Value-adding
+CU-0142,Customer Service,Head office,2,0,Reporting and admin,Necessary non-value-adding
+CU-0143,Customer Service,Head office,1,3,Answering customers,Value-adding
+CU-0144,Customer Service,Head office,7,4,Chasing warehouse or store for an answer,Avoidable
+CU-0145,Customer Service,Head office,1,1,Answering customers,Value-adding
+CU-0146,Customer Service,Head office,4,3,Break / idle,Break
+CU-0147,Customer Service,Head office,7,4,Processing returns and refunds,Value-adding
+CU-0148,Customer Service,Head office,5,4,Re-keying or copying between systems,Avoidable
+CU-0149,Customer Service,Head office,1,0,Re-keying or copying between systems,Avoidable
+CU-0150,Customer Service,Head office,4,3,Answering customers,Value-adding
+CU-0151,Customer Service,Head office,7,5,Reporting and admin,Necessary non-value-adding
+CU-0152,Customer Service,Head office,2,3,Processing returns and refunds,Value-adding
+CU-0153,Customer Service,Head office,3,4,Processing returns and refunds,Value-adding
+CU-0154,Customer Service,Head office,1,3,Looking up order status across systems,Avoidable
+CU-0155,Customer Service,Head office,3,5,Answering customers,Value-adding
+CU-0156,Customer Service,Head office,10,4,Processing returns and refunds,Value-adding
+CU-0157,Customer Service,Head office,9,7,Re-keying or copying between systems,Avoidable
+CU-0158,Customer Service,Head office,10,1,Answering customers,Value-adding
+CU-0159,Customer Service,Head office,7,5,Chasing warehouse or store for an answer,Avoidable
+CU-0160,Customer Service,Head office,9,3,Re-keying or copying between systems,Avoidable
+CU-0161,Customer Service,Head office,4,3,Answering customers,Value-adding
+CU-0162,Customer Service,Head office,5,6,Looking up order status across systems,Avoidable
+CU-0163,Customer Service,Head office,10,6,Processing returns and refunds,Value-adding
+CU-0164,Customer Service,Head office,1,5,Answering customers,Value-adding
+CU-0165,Customer Service,Head office,5,1,Waiting (for reply or approval),Avoidable
+CU-0166,Customer Service,Head office,9,0,Break / idle,Break
+CU-0167,Customer Service,Head office,2,1,Looking up order status across systems,Avoidable
+CU-0168,Customer Service,Head office,2,3,Chasing warehouse or store for an answer,Avoidable
+CU-0169,Customer Service,Head office,7,1,Answering customers,Value-adding
+CU-0170,Customer Service,Head office,4,4,Processing returns and refunds,Value-adding
+CU-0171,Customer Service,Head office,4,2,Waiting (for reply or approval),Avoidable
+CU-0172,Customer Service,Head office,6,2,Answering customers,Value-adding
+CU-0173,Customer Service,Head office,8,4,Answering customers,Value-adding
+CU-0174,Customer Service,Head office,6,4,Answering customers,Value-adding
+CU-0175,Customer Service,Head office,10,2,Re-keying or copying between systems,Avoidable
+CU-0176,Customer Service,Head office,1,3,Re-keying or copying between systems,Avoidable
+CU-0177,Customer Service,Head office,2,5,Looking up order status across systems,Avoidable
+CU-0178,Customer Service,Head office,10,0,Answering customers,Value-adding
+CU-0179,Customer Service,Head office,8,4,Re-keying or copying between systems,Avoidable
+CU-0180,Customer Service,Head office,5,4,Looking up order status across systems,Avoidable
+CU-0181,Customer Service,Head office,6,3,Re-keying or copying between systems,Avoidable
+CU-0182,Customer Service,Head office,1,2,Looking up order status across systems,Avoidable
+CU-0183,Customer Service,Head office,1,7,Looking up order status across systems,Avoidable
+CU-0184,Customer Service,Head office,8,4,Answering customers,Value-adding
+CU-0185,Customer Service,Head office,5,1,Answering customers,Value-adding
+CU-0186,Customer Service,Head office,8,6,Answering customers,Value-adding
+CU-0187,Customer Service,Head office,4,4,Re-keying or copying between systems,Avoidable
+CU-0188,Customer Service,Head office,7,4,Answering customers,Value-adding
+CU-0189,Customer Service,Head office,6,5,Looking up order status across systems,Avoidable
+CU-0190,Customer Service,Head office,9,1,Answering customers,Value-adding
+CU-0191,Customer Service,Head office,9,1,Chasing warehouse or store for an answer,Avoidable
+CU-0192,Customer Service,Head office,4,3,Answering customers,Value-adding
+CU-0193,Customer Service,Head office,1,6,Answering customers,Value-adding
+CU-0194,Customer Service,Head office,2,0,Reporting and admin,Necessary non-value-adding
+CU-0195,Customer Service,Head office,6,2,Reporting and admin,Necessary non-value-adding
+CU-0196,Customer Service,Head office,8,0,Chasing warehouse or store for an answer,Avoidable
+CU-0197,Customer Service,Head office,2,2,Answering customers,Value-adding
+CU-0198,Customer Service,Head office,9,2,Looking up order status across systems,Avoidable
+CU-0199,Customer Service,Head office,5,2,Looking up order status across systems,Avoidable
+CU-0200,Customer Service,Head office,4,7,Answering customers,Value-adding
+CU-0201,Customer Service,Head office,3,6,Looking up order status across systems,Avoidable
+CU-0202,Customer Service,Head office,1,0,Waiting (for reply or approval),Avoidable
+CU-0203,Customer Service,Head office,4,4,Processing returns and refunds,Value-adding
+CU-0204,Customer Service,Head office,6,2,Answering customers,Value-adding
+CU-0205,Customer Service,Head office,5,7,Looking up order status across systems,Avoidable
+CU-0206,Customer Service,Head office,9,0,Answering customers,Value-adding
+CU-0207,Customer Service,Head office,10,7,Processing returns and refunds,Value-adding
+CU-0208,Customer Service,Head office,10,1,Answering customers,Value-adding
+CU-0209,Customer Service,Head office,5,7,Reporting and admin,Necessary non-value-adding
+CU-0210,Customer Service,Head office,1,2,Looking up order status across systems,Avoidable
+CU-0211,Customer Service,Head office,5,7,Answering customers,Value-adding
+CU-0212,Customer Service,Head office,2,5,Looking up order status across systems,Avoidable
+CU-0213,Customer Service,Head office,4,1,Answering customers,Value-adding
+CU-0214,Customer Service,Head office,7,7,Processing returns and refunds,Value-adding
+CU-0215,Customer Service,Head office,7,1,Chasing warehouse or store for an answer,Avoidable
+CU-0216,Customer Service,Head office,5,6,Answering customers,Value-adding
+CU-0217,Customer Service,Head office,1,3,Answering customers,Value-adding
+CU-0218,Customer Service,Head office,3,7,Answering customers,Value-adding
+CU-0219,Customer Service,Head office,1,0,Answering customers,Value-adding
+CU-0220,Customer Service,Head office,4,4,Looking up order status across systems,Avoidable
+CU-0221,Customer Service,Head office,7,3,Reporting and admin,Necessary non-value-adding
+CU-0222,Customer Service,Head office,2,0,Reporting and admin,Necessary non-value-adding
+CU-0223,Customer Service,Head office,9,1,Processing returns and refunds,Value-adding
+CU-0224,Customer Service,Head office,9,1,Chasing warehouse or store for an answer,Avoidable
+CU-0225,Customer Service,Head office,9,4,Waiting (for reply or approval),Avoidable
+CU-0226,Customer Service,Head office,3,7,Chasing warehouse or store for an answer,Avoidable
+CU-0227,Customer Service,Head office,7,0,Chasing warehouse or store for an answer,Avoidable
+CU-0228,Customer Service,Head office,8,7,Answering customers,Value-adding
+CU-0229,Customer Service,Head office,7,4,Processing returns and refunds,Value-adding
+CU-0230,Customer Service,Head office,5,3,Looking up order status across systems,Avoidable
+CU-0231,Customer Service,Head office,3,6,Looking up order status across systems,Avoidable
+CU-0232,Customer Service,Head office,7,3,Re-keying or copying between systems,Avoidable
+CU-0233,Customer Service,Head office,2,1,Waiting (for reply or approval),Avoidable
+CU-0234,Customer Service,Head office,10,4,Answering customers,Value-adding
+CU-0235,Customer Service,Head office,6,6,Break / idle,Break
+CU-0236,Customer Service,Head office,6,0,Reporting and admin,Necessary non-value-adding
+CU-0237,Customer Service,Head office,5,5,Chasing warehouse or store for an answer,Avoidable
+CU-0238,Customer Service,Head office,5,7,Answering customers,Value-adding
+CU-0239,Customer Service,Head office,9,6,Answering customers,Value-adding
+CU-0240,Customer Service,Head office,1,7,Chasing warehouse or store for an answer,Avoidable
+CU-0241,Customer Service,Head office,4,7,Re-keying or copying between systems,Avoidable
+CU-0242,Customer Service,Head office,5,5,Processing returns and refunds,Value-adding
+CU-0243,Customer Service,Head office,1,1,Answering customers,Value-adding
+CU-0244,Customer Service,Head office,7,5,Chasing warehouse or store for an answer,Avoidable
+CU-0245,Customer Service,Head office,5,6,Chasing warehouse or store for an answer,Avoidable
+CU-0246,Customer Service,Head office,9,6,Looking up order status across systems,Avoidable
+CU-0247,Customer Service,Head office,2,1,Waiting (for reply or approval),Avoidable
+CU-0248,Customer Service,Head office,8,7,Processing returns and refunds,Value-adding
+CU-0249,Customer Service,Head office,3,0,Reporting and admin,Necessary non-value-adding
+CU-0250,Customer Service,Head office,5,0,Looking up order status across systems,Avoidable
+CU-0251,Customer Service,Head office,9,2,Re-keying or copying between systems,Avoidable
+CU-0252,Customer Service,Head office,4,6,Break / idle,Break
+CU-0253,Customer Service,Head office,4,6,Re-keying or copying between systems,Avoidable
+CU-0254,Customer Service,Head office,8,4,Re-keying or copying between systems,Avoidable
+CU-0255,Customer Service,Head office,1,1,Looking up order status across systems,Avoidable
+CU-0256,Customer Service,Head office,8,2,Answering customers,Value-adding
+CU-0257,Customer Service,Head office,7,1,Reporting and admin,Necessary non-value-adding
+CU-0258,Customer Service,Head office,7,1,Processing returns and refunds,Value-adding
+CU-0259,Customer Service,Head office,1,4,Answering customers,Value-adding
+CU-0260,Customer Service,Head office,2,3,Re-keying or copying between systems,Avoidable
+CU-0261,Customer Service,Head office,2,4,Break / idle,Break
+CU-0262,Customer Service,Head office,4,7,Answering customers,Value-adding
+CU-0263,Customer Service,Head office,7,4,Reporting and admin,Necessary non-value-adding
+CU-0264,Customer Service,Head office,4,4,Re-keying or copying between systems,Avoidable
+CU-0265,Customer Service,Head office,2,6,Looking up order status across systems,Avoidable
+CU-0266,Customer Service,Head office,4,6,Answering customers,Value-adding
+CU-0267,Customer Service,Head office,3,1,Reporting and admin,Necessary non-value-adding
+CU-0268,Customer Service,Head office,9,4,Answering customers,Value-adding
+CU-0269,Customer Service,Head office,2,5,Chasing warehouse or store for an answer,Avoidable
+CU-0270,Customer Service,Head office,1,3,Reporting and admin,Necessary non-value-adding
+CU-0271,Customer Service,Head office,9,4,Break / idle,Break
+CU-0272,Customer Service,Head office,2,6,Answering customers,Value-adding
+CU-0273,Customer Service,Head office,10,7,Chasing warehouse or store for an answer,Avoidable
+CU-0274,Customer Service,Head office,7,3,Chasing warehouse or store for an answer,Avoidable
+CU-0275,Customer Service,Head office,7,7,Looking up order status across systems,Avoidable
+CU-0276,Customer Service,Head office,1,2,Break / idle,Break
+CU-0277,Customer Service,Head office,4,6,Processing returns and refunds,Value-adding
+CU-0278,Customer Service,Head office,5,0,Answering customers,Value-adding
+CU-0279,Customer Service,Head office,10,4,Looking up order status across systems,Avoidable
+CU-0280,Customer Service,Head office,2,3,Looking up order status across systems,Avoidable
+CU-0281,Customer Service,Head office,8,6,Answering customers,Value-adding
+CU-0282,Customer Service,Head office,7,2,Waiting (for reply or approval),Avoidable
+CU-0283,Customer Service,Head office,3,0,Answering customers,Value-adding
+CU-0284,Customer Service,Head office,8,3,Processing returns and refunds,Value-adding
+CU-0285,Customer Service,Head office,3,5,Chasing warehouse or store for an answer,Avoidable
+CU-0286,Customer Service,Head office,8,3,Re-keying or copying between systems,Avoidable
+CU-0287,Customer Service,Head office,5,7,Re-keying or copying between systems,Avoidable
+CU-0288,Customer Service,Head office,2,7,Answering customers,Value-adding
+CU-0289,Customer Service,Head office,7,2,Answering customers,Value-adding
+CU-0290,Customer Service,Head office,8,0,Chasing warehouse or store for an answer,Avoidable
+CU-0291,Customer Service,Head office,3,4,Answering customers,Value-adding
+CU-0292,Customer Service,Head office,10,1,Chasing warehouse or store for an answer,Avoidable
+CU-0293,Customer Service,Head office,10,2,Reporting and admin,Necessary non-value-adding
+CU-0294,Customer Service,Head office,4,6,Answering customers,Value-adding
+CU-0295,Customer Service,Head office,2,7,Answering customers,Value-adding
+CU-0296,Customer Service,Head office,7,4,Looking up order status across systems,Avoidable
+CU-0297,Customer Service,Head office,8,1,Answering customers,Value-adding
+CU-0298,Customer Service,Head office,7,0,Answering customers,Value-adding
+CU-0299,Customer Service,Head office,5,0,Answering customers,Value-adding
+CU-0300,Customer Service,Head office,5,3,Reporting and admin,Necessary non-value-adding
+CU-0301,Customer Service,Head office,5,3,Answering customers,Value-adding
+CU-0302,Customer Service,Head office,5,6,Re-keying or copying between systems,Avoidable
+CU-0303,Customer Service,Head office,10,4,Waiting (for reply or approval),Avoidable
+CU-0304,Customer Service,Head office,7,7,Processing returns and refunds,Value-adding
+CU-0305,Customer Service,Head office,6,5,Answering customers,Value-adding
+CU-0306,Customer Service,Head office,5,3,Processing returns and refunds,Value-adding
+CU-0307,Customer Service,Head office,1,1,Answering customers,Value-adding
+CU-0308,Customer Service,Head office,4,3,Chasing warehouse or store for an answer,Avoidable
+CU-0309,Customer Service,Head office,10,5,Reporting and admin,Necessary non-value-adding
+CU-0310,Customer Service,Head office,9,2,Chasing warehouse or store for an answer,Avoidable
+CU-0311,Customer Service,Head office,7,4,Answering customers,Value-adding
+CU-0312,Customer Service,Head office,8,7,Processing returns and refunds,Value-adding
+CU-0313,Customer Service,Head office,5,5,Re-keying or copying between systems,Avoidable
+CU-0314,Customer Service,Head office,4,3,Chasing warehouse or store for an answer,Avoidable
+CU-0315,Customer Service,Head office,9,0,Answering customers,Value-adding
+CU-0316,Customer Service,Head office,8,7,Re-keying or copying between systems,Avoidable
+CU-0317,Customer Service,Head office,5,4,Answering customers,Value-adding
+CU-0318,Customer Service,Head office,8,2,Answering customers,Value-adding
+CU-0319,Customer Service,Head office,8,2,Waiting (for reply or approval),Avoidable
+CU-0320,Customer Service,Head office,3,4,Answering customers,Value-adding
+CU-0321,Customer Service,Head office,2,4,Answering customers,Value-adding
+CU-0322,Customer Service,Head office,9,6,Processing returns and refunds,Value-adding
+CU-0323,Customer Service,Head office,1,5,Looking up order status across systems,Avoidable
+CU-0324,Customer Service,Head office,7,6,Break / idle,Break
+CU-0325,Customer Service,Head office,7,5,Processing returns and refunds,Value-adding
+CU-0326,Customer Service,Head office,1,7,Looking up order status across systems,Avoidable
+CU-0327,Customer Service,Head office,3,4,Processing returns and refunds,Value-adding
+CU-0328,Customer Service,Head office,10,5,Chasing warehouse or store for an answer,Avoidable
+CU-0329,Customer Service,Head office,10,3,Break / idle,Break
+CU-0330,Customer Service,Head office,7,3,Break / idle,Break
+CU-0331,Customer Service,Head office,6,0,Answering customers,Value-adding
+CU-0332,Customer Service,Head office,10,6,Chasing warehouse or store for an answer,Avoidable
+CU-0333,Customer Service,Head office,8,0,Answering customers,Value-adding
+CU-0334,Customer Service,Head office,10,6,Answering customers,Value-adding
+CU-0335,Customer Service,Head office,7,2,Break / idle,Break
+CU-0336,Customer Service,Head office,4,1,Looking up order status across systems,Avoidable
+CU-0337,Customer Service,Head office,3,2,Re-keying or copying between systems,Avoidable
+CU-0338,Customer Service,Head office,6,3,Reporting and admin,Necessary non-value-adding
+CU-0339,Customer Service,Head office,10,7,Break / idle,Break
+CU-0340,Customer Service,Head office,4,2,Answering customers,Value-adding
+CU-0341,Customer Service,Head office,7,7,Processing returns and refunds,Value-adding
+CU-0342,Customer Service,Head office,10,3,Reporting and admin,Necessary non-value-adding
+CU-0343,Customer Service,Head office,3,5,Chasing warehouse or store for an answer,Avoidable
+CU-0344,Customer Service,Head office,5,5,Answering customers,Value-adding
+CU-0345,Customer Service,Head office,5,2,Re-keying or copying between systems,Avoidable
+CU-0346,Customer Service,Head office,10,1,Looking up order status across systems,Avoidable
+CU-0347,Customer Service,Head office,4,6,Looking up order status across systems,Avoidable
+CU-0348,Customer Service,Head office,10,3,Break / idle,Break
+CU-0349,Customer Service,Head office,8,3,Answering customers,Value-adding
+CU-0350,Customer Service,Head office,4,7,Looking up order status across systems,Avoidable
+CU-0351,Customer Service,Head office,6,3,Processing returns and refunds,Value-adding
+CU-0352,Customer Service,Head office,4,6,Processing returns and refunds,Value-adding
+CU-0353,Customer Service,Head office,10,3,Chasing warehouse or store for an answer,Avoidable
+CU-0354,Customer Service,Head office,10,1,Answering customers,Value-adding
+CU-0355,Customer Service,Head office,10,5,Looking up order status across systems,Avoidable
+CU-0356,Customer Service,Head office,5,5,Answering customers,Value-adding
+CU-0357,Customer Service,Head office,3,6,Looking up order status across systems,Avoidable
+CU-0358,Customer Service,Head office,9,2,Reporting and admin,Necessary non-value-adding
+CU-0359,Customer Service,Head office,7,4,Chasing warehouse or store for an answer,Avoidable
+CU-0360,Customer Service,Head office,8,0,Answering customers,Value-adding

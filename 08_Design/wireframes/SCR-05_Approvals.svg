@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Arial,sans-serif" font-size="13">
+<rect width="800" height="520" fill="#ffffff" stroke="#999"/>
+<rect width="800" height="44" fill="#1F3864"/>
+<text x="14" y="28" fill="#fff" font-size="16" font-weight="bold">SCR-05 Approvals</text>
+<text x="786" y="28" fill="#cfd8ea" text-anchor="end" font-size="11">US-23, 24, 25 · RULE-05, 06</text>
+<rect x="10" y="54" width="55" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="37.5" y="72.0" text-anchor="middle" fill="#1F3864" >Stock</text>
+<rect x="69" y="54" width="62" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="100.0" y="72.0" text-anchor="middle" fill="#1F3864" >Orders</text>
+<rect x="135" y="54" width="48" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="159.0" y="72.0" text-anchor="middle" fill="#1F3864" >Pick</text>
+<rect x="187" y="54" width="90" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="232.0" y="72.0" text-anchor="middle" fill="#1F3864" >Exceptions</text>
+<rect x="281" y="54" width="83" height="28" fill="#1F3864" stroke="#8a94a8" rx="4"/>
+<text x="322.5" y="72.0" text-anchor="middle" fill="#fff" >Approvals</text>
+<rect x="368" y="54" width="69" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="402.5" y="72.0" text-anchor="middle" fill="#1F3864" >Returns</text>
+<rect x="441" y="54" width="90" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="486.0" y="72.0" text-anchor="middle" fill="#1F3864" >Indicators</text>
+<rect x="535" y="54" width="76" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="573.0" y="72.0" text-anchor="middle" fill="#1F3864" >Settings</text>
+<rect x="10" y="96" width="160" height="28" fill="#dfe5f2" stroke="#8a94a8" rx="4"/>
+<text x="18" y="114.0" text-anchor="start" fill="#222" font-weight="bold">Request</text>
+<rect x="170" y="96" width="100" height="28" fill="#dfe5f2" stroke="#8a94a8" rx="4"/>
+<text x="178" y="114.0" text-anchor="start" fill="#222" font-weight="bold">Value (AUD)</text>
+<rect x="270" y="96" width="80" height="28" fill="#dfe5f2" stroke="#8a94a8" rx="4"/>
+<text x="278" y="114.0" text-anchor="start" fill="#222" font-weight="bold">Tier</text>
+<rect x="350" y="96" width="110" height="28" fill="#dfe5f2" stroke="#8a94a8" rx="4"/>
+<text x="358" y="114.0" text-anchor="start" fill="#222" font-weight="bold">Time left (h)</text>
+<rect x="460" y="96" width="110" height="28" fill="#dfe5f2" stroke="#8a94a8" rx="4"/>
+<text x="468" y="114.0" text-anchor="start" fill="#222" font-weight="bold">Note</text>
+<rect x="570" y="96" width="220" height="28" fill="#dfe5f2" stroke="#8a94a8" rx="4"/>
+<text x="578" y="114.0" text-anchor="start" fill="#222" font-weight="bold">Action</text>
+<rect x="10" y="124" width="160" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="18" y="142.0" text-anchor="start" fill="#222" >PR-0413 (expedited)</text>
+<rect x="170" y="124" width="100" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="178" y="142.0" text-anchor="start" fill="#222" >14,800</text>
+<rect x="270" y="124" width="80" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="278" y="142.0" text-anchor="start" fill="#222" >COO</text>
+<rect x="350" y="124" width="110" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="358" y="142.0" text-anchor="start" fill="#222" >20</text>
+<rect x="460" y="124" width="110" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="468" y="142.0" text-anchor="start" fill="#222" >[ note ]</text>
+<rect x="570" y="124" width="220" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="578" y="142.0" text-anchor="start" fill="#222" >[Approve] [Reject]</text>
+<rect x="10" y="152" width="160" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="18" y="170.0" text-anchor="start" fill="#222" >PR-0414</text>
+<rect x="170" y="152" width="100" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="178" y="170.0" text-anchor="start" fill="#222" >31,000</text>
+<rect x="270" y="152" width="80" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="278" y="170.0" text-anchor="start" fill="#222" >CFO</text>
+<rect x="350" y="152" width="110" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="358" y="170.0" text-anchor="start" fill="#222" >44</text>
+<rect x="460" y="152" width="110" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="468" y="170.0" text-anchor="start" fill="#222" >[ note ]</text>
+<rect x="570" y="152" width="220" height="28" fill="#fff" stroke="#8a94a8" rx="4"/>
+<text x="578" y="170.0" text-anchor="start" fill="#222" >[Approve] [Reject]</text>
+<text x="10" y="200" font-size="12" fill="#555" >Shows only requests in your tier or delegated to you. Reminder at half the time limit; at expiry the delegate gets it.</text>
+<rect x="10" y="486" width="780" height="26" fill="#fff7e0" stroke="#e6cf8a"/>
+<text x="18" y="504" font-size="11" fill="#6b5100" >Tier limits and clocks are settings, not code (NFR-13).</text>
+</svg>

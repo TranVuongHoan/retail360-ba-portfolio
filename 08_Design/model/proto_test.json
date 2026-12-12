@@ -1,0 +1,51 @@
+{
+ "T1 stock lookup (SR-01)": {
+  "actions": 1,
+  "check": "all sites listed"
+ },
+ "T2 release order (SR-04)": {
+  "actions": 2,
+  "check": "released, stock reserved"
+ },
+ "T2b release with no stock (SR-04)": {
+  "actions": 2,
+  "check": "refused (RULE-01)"
+ },
+ "T3 confirm a pick line (SR-03)": {
+  "actions": 2,
+  "check": "line picked"
+ },
+ "T4 record a shortfall (SR-03)": {
+  "actions": 2,
+  "check": "exception raised"
+ },
+ "T5 resolve exception (SR-04)": {
+  "actions": 4,
+  "check": "close disabled until notice: True / True, then enabled: True"
+ },
+ "T6 approve request (SR-07)": {
+  "actions": 3,
+  "check": "approved (note typed counts 1)"
+ },
+ "T7 return check and refund (SR-05)": {
+  "actions": 7,
+  "check": "refund disabled before check: True; incomplete check refused: True; refunded: True"
+ },
+ "T7b refund above agent limit (SR-05)": {
+  "actions": null,
+  "check": "sent to supervisor"
+ },
+ "T8 store associate cannot release (SR-01)": {
+  "actions": null,
+  "check": "Release disabled: True"
+ },
+ "T9 executive viewer sees one screen (SR-11)": {
+  "actions": null,
+  "check": "enabled screens: 1"
+ },
+ "T10 agent cannot read audit (SR-05)": {
+  "actions": null,
+  "check": "audit hidden"
+ },
+ "page errors": []
+}

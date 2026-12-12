@@ -1,0 +1,21 @@
+{
+ "run_at_real_clock": "2026-12-11T17:50:11",
+ "results": {
+  "P08 canvas app checks (test_proto.py)": {
+   "checks": 12,
+   "failed": 0,
+   "page_errors": 0
+  },
+  "P09 report mock-up checks (test_report.py)": {
+   "checks": 10,
+   "failed": 0,
+   "page_errors": 0
+  },
+  "P09 chatbot scripted sessions (test_chat.py)": {
+   "checks": 24,
+   "failed": 0,
+   "page_errors": 0,
+   "note": "routing on the fresh set is a measurement, not a pass/fail: v2 22 of 28"
+  }
+ }
+}

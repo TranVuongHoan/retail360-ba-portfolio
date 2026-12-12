@@ -1,0 +1,87 @@
+{
+ "name": "R360-F-10-Returncheckandrefundguard",
+ "properties": {
+  "displayName": "R360-F-10 Return check and refund guard",
+  "state": "Stopped",
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "triggers": {
+    "manual": {
+     "type": "Request",
+     "kind": "PowerApp",
+     "description": "Called by the app before a refund row is created"
+    }
+   },
+   "actions": {
+    "Get_return": {
+     "type": "OpenApiConnection",
+     "description": "Return and order",
+     "runAfter": {}
+    },
+    "Check_done": {
+     "type": "If",
+     "description": "standard_check_done is true, else Blocked (RULE-08)",
+     "runAfter": {
+      "Get_return": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Check_value": {
+     "type": "If",
+     "description": "Refund not above order value; partial refund needs a reason (RULE-09)",
+     "runAfter": {
+      "Check_done": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Check_limit": {
+     "type": "If",
+     "description": "Refund above the agent limit in setting (proposed AUD 250): route to supervisor (RULE-10)",
+     "runAfter": {
+      "Check_value": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Respond": {
+     "type": "Response",
+     "description": "Allowed, NeedsSupervisor or Blocked with the reason",
+     "runAfter": {
+      "Check_limit": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Handle_failure": {
+     "type": "Compose",
+     "description": "Fail closed: any lookup error returns Blocked.",
+     "runAfter": {
+      "Get_return": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Check_done": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Check_value": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Check_limit": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Respond": [
+       "Failed",
+       "TimedOut"
+      ]
+     }
+    }
+   }
+  },
+  "note": "DESIGN ONLY. Skeleton generated from D09.02; not imported into any tenant; action inputs are descriptions, not working expressions."
+ }
+}

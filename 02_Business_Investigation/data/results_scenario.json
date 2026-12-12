@@ -1,0 +1,64 @@
+{
+ "observed": 0.2483511722922253,
+ "model_base": 0.2483511722922253,
+ "proc4": 0.20985318742030779,
+ "proc12": 0.218470404816755,
+ "nostock": 0.24180535438087689,
+ "wh01like": 0.2229444478659779,
+ "pick8": 0.2158900546834245,
+ "combined": 0.15506832202404303,
+ "leak": {
+  "L1": {
+   "orig": 137760.0,
+   "new": 142243.0,
+   "grade": "M",
+   "basis": "Cancel rate measured (2.17%); avoidable share (1.4 of 2.1) and unit costs assumed"
+  },
+  "L2": {
+   "orig": 138240.0,
+   "new": 134698.0,
+   "grade": "M",
+   "basis": "Error rate measured (7.80%); AUD 9.60 unit cost assumed"
+  },
+  "L3": {
+   "orig": 171000.0,
+   "new": 152555.0,
+   "grade": "L",
+   "basis": "Hours from SIMULATED activity sampling; 60% recoverable and FTE hours assumed"
+  },
+  "L4": {
+   "orig": 67500.0,
+   "new": 48495.0,
+   "grade": "M",
+   "basis": "Expedite rates measured; only the excess over fast-approval requests (approval 24h or less) counted; AUD 180 assumed"
+  },
+  "L5": {
+   "orig": 47856.0,
+   "new": 47856.0,
+   "grade": "L",
+   "basis": "Not yet tested: pack-building time is observed in D02.11 only qualitatively"
+  },
+  "L6": {
+   "orig": 59850.0,
+   "new": 20011.0,
+   "grade": "M",
+   "basis": "Leak rates measured by whether the standard check was done; avoidable = leakage above the with-check rate"
+  },
+  "L7": {
+   "orig": 46000.0,
+   "new": 46000.0,
+   "grade": "H",
+   "basis": "Ledger and agency invoices; unchanged"
+  },
+  "L8": {
+   "orig": 44540.0,
+   "new": 44540.0,
+   "grade": "L",
+   "basis": "Needs inventory value by SKU; H-01 only partly tested"
+  }
+ },
+ "leak_total_orig": 712746,
+ "leak_total_new": 636398,
+ "leak_share_L_new": 38.5,
+ "leak_share_HM_new": 61.5
+}

@@ -1,0 +1,32 @@
+flowchart LR
+  subgraph EXP[Experience]
+    CA[Canvas app<br/>Retail360 Floor<br/>stores and warehouses]
+    MD[Model-driven app<br/>Retail360 Operations<br/>supervisors, service, admin]
+    BI[Power BI<br/>Phase 09]
+  end
+  subgraph LOG[Logic]
+    FL[Power Automate flows<br/>F-01 to F-17]
+    BR[Dataverse business rules<br/>and Power Fx checks]
+  end
+  subgraph DAT[Data]
+    DV[(Dataverse<br/>21 tables)]
+    AU[(audit_log<br/>append only)]
+  end
+  subgraph INT[Integration]
+    POS[POS and web feed<br/>INT-08]
+    NOT[Notification<br/>INT-12]
+    FIN[Finance export<br/>INT-11]
+    ID[Entra ID<br/>INT-13]
+  end
+  CA-->DV
+  MD-->DV
+  CA-->BR
+  MD-->BR
+  FL-->DV
+  FL-->AU
+  POS-->FL
+  FL-->NOT
+  FL-->FIN
+  ID-->CA
+  ID-->MD
+  DV-->BI

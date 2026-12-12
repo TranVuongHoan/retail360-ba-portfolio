@@ -1,0 +1,73 @@
+{
+ "name": "R360-F-05-Customernoticeforexception",
+ "properties": {
+  "displayName": "R360-F-05 Customer notice for exception",
+  "state": "Stopped",
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "triggers": {
+    "when_a_row_changes": {
+     "type": "OpenApiConnectionNotification",
+     "description": "When a row is added to exception"
+    }
+   },
+   "actions": {
+    "Get_order": {
+     "type": "OpenApiConnection",
+     "description": "Order and channel; customer contact is read from the web platform at send time (RULE-18)",
+     "runAfter": {}
+    },
+    "Contact_found": {
+     "type": "If",
+     "description": "If no contact method, create a call task for the store and stop",
+     "runAfter": {
+      "Get_order": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Send_notice": {
+     "type": "OpenApiConnection",
+     "description": "One notice by the chosen channel, template by reason",
+     "runAfter": {
+      "Contact_found": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Write_notification": {
+     "type": "OpenApiConnection",
+     "description": "notification row: time, channel, template, outcome (no message body)",
+     "runAfter": {
+      "Send_notice": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Handle_failure": {
+     "type": "Compose",
+     "description": "Send failure: retry 3 times over 10 minutes, then create a call task; the exception stays open until a notification row exists.",
+     "runAfter": {
+      "Get_order": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Contact_found": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Send_notice": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Write_notification": [
+       "Failed",
+       "TimedOut"
+      ]
+     }
+    }
+   }
+  },
+  "note": "DESIGN ONLY. Skeleton generated from D09.02; not imported into any tenant; action inputs are descriptions, not working expressions."
+ }
+}

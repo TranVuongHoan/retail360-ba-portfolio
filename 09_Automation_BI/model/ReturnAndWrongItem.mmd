@@ -1,0 +1,12 @@
+flowchart TD
+ A([Trigger: return, wrong item or stock problem]) --> B[Ask: order number]
+ B --> C{Found?}
+ C -- no twice --> X[Transfer to agent]
+ C -- yes --> T{Topic}
+ T -- stock unavailable --> S[Call an action: status lookup]
+ S --> X
+ T -- return --> R[Ask: reason, closed list]
+ R --> X
+ T -- wrong or missing item --> W[Ask: describe the problem, free text]
+ W --> X
+ X --> H([Agent receives topic, order number, answers])

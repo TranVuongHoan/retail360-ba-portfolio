@@ -1,0 +1,1311 @@
+{
+ "routing": [
+  [
+   "where is my parcel",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "can you track my order please",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "what is the status of my order",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "has my order been sent yet",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "when does my delivery arrive",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "my order is late where is it",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "i want to check my delivery",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "order tracking",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "you cancelled my order because the item was out of stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "why was my order cancelled no stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "the product was not available after i paid",
+   "stockout",
+   "fallback",
+   false
+  ],
+  [
+   "i paid but the item is out of stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "refund because item was unavailable",
+   "stockout",
+   "fallback",
+   false
+  ],
+  [
+   "order cancelled after payment",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "stock was not available for my order",
+   "stockout",
+   "fallback",
+   false
+  ],
+  [
+   "my order was cancelled",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i would like to return something",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "how can i return this",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "i want my money back",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "start a refund",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "can i send this back",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "return an item i bought",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "i need to make a return",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "refund request",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "the wrong item arrived",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "something is missing from my parcel",
+   "wrongitem",
+   "fallback",
+   false
+  ],
+  [
+   "i received the wrong product",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "my item arrived broken",
+   "wrongitem",
+   "fallback",
+   false
+  ],
+  [
+   "one of my items is missing",
+   "wrongitem",
+   "fallback",
+   false
+  ],
+  [
+   "they sent me something different",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "delivered damaged",
+   "wrongitem",
+   "fallback",
+   false
+  ],
+  [
+   "missing item in my order",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "i want to talk to a human",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "let me speak to someone",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "can i speak to an agent",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "customer service please",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "get me a real person",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "i need to talk to a person",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "connect me with a human",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "agent",
+   "agent",
+   "fallback",
+   false
+  ],
+  [
+   "hello",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "hi there",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "good morning",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "hey",
+   "greeting",
+   "fallback",
+   false
+  ],
+  [
+   "goodbye",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "thanks bye",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "no thanks that is all",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "bye for now",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "do you sell gift cards",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "what is the weather today",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "i want to complain about a staff member",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "i need a tax invoice",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "what are your opening hours",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "do you price match",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "how do i change my password",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "is the warranty valid for two years",
+   "fallback",
+   "fallback",
+   true
+  ]
+ ],
+ "routing_v2_on_set1": [
+  [
+   "where is my parcel",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "can you track my order please",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "what is the status of my order",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "has my order been sent yet",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "when does my delivery arrive",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "my order is late where is it",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "i want to check my delivery",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "order tracking",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "you cancelled my order because the item was out of stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "why was my order cancelled no stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "the product was not available after i paid",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i paid but the item is out of stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "refund because item was unavailable",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "order cancelled after payment",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "stock was not available for my order",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "my order was cancelled",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i would like to return something",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "how can i return this",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "i want my money back",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "start a refund",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "can i send this back",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "return an item i bought",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "i need to make a return",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "refund request",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "the wrong item arrived",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "something is missing from my parcel",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "i received the wrong product",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "my item arrived broken",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "one of my items is missing",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "they sent me something different",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "delivered damaged",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "missing item in my order",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "i want to talk to a human",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "let me speak to someone",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "can i speak to an agent",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "customer service please",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "get me a real person",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "i need to talk to a person",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "connect me with a human",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "agent",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "hello",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "hi there",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "good morning",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "hey",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "goodbye",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "thanks bye",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "no thanks that is all",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "bye for now",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "do you sell gift cards",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "what is the weather today",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "i want to complain about a staff member",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "i need a tax invoice",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "what are your opening hours",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "do you price match",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "how do i change my password",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "is the warranty valid for two years",
+   "fallback",
+   "fallback",
+   true
+  ]
+ ],
+ "routing_v2_set2": [
+  [
+   "where can i find my parcel",
+   "wismo",
+   "wismo",
+   true
+  ],
+  [
+   "track delivery",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "is my order on the way",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "when will it be delivered",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "the item i ordered was not in stock so you cancelled it",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "cancelled order because unavailable",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i paid and then it was cancelled for no stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "item not in stock refund",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i would like a refund please",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "return a product",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "how to send back an item",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "i want to return my order",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "my parcel arrived with the wrong item",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "product was broken when it arrived",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "there is an item missing in the box",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "they delivered the wrong thing",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "give me a person to talk to",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "is there a human i can talk to",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "hello there",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "good evening",
+   "greeting",
+   "fallback",
+   false
+  ],
+  [
+   "thanks goodbye",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "that is all thanks",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "can i pay with afterpay",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "where is the nearest store",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "do you offer student discounts",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "my account is locked",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "i need help with my warranty claim",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "what time does the store close",
+   "fallback",
+   "fallback",
+   true
+  ]
+ ],
+ "routing_v1_set2": [
+  [
+   "where can i find my parcel",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "track delivery",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "is my order on the way",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "when will it be delivered",
+   "wismo",
+   "fallback",
+   false
+  ],
+  [
+   "the item i ordered was not in stock so you cancelled it",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "cancelled order because unavailable",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i paid and then it was cancelled for no stock",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "item not in stock refund",
+   "stockout",
+   "stockout",
+   true
+  ],
+  [
+   "i would like a refund please",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "return a product",
+   "return",
+   "fallback",
+   false
+  ],
+  [
+   "how to send back an item",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "i want to return my order",
+   "return",
+   "return",
+   true
+  ],
+  [
+   "my parcel arrived with the wrong item",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "product was broken when it arrived",
+   "wrongitem",
+   "fallback",
+   false
+  ],
+  [
+   "there is an item missing in the box",
+   "wrongitem",
+   "fallback",
+   false
+  ],
+  [
+   "they delivered the wrong thing",
+   "wrongitem",
+   "wrongitem",
+   true
+  ],
+  [
+   "give me a person to talk to",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "is there a human i can talk to",
+   "agent",
+   "agent",
+   true
+  ],
+  [
+   "hello there",
+   "greeting",
+   "greeting",
+   true
+  ],
+  [
+   "good evening",
+   "greeting",
+   "fallback",
+   false
+  ],
+  [
+   "thanks goodbye",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "that is all thanks",
+   "goodbye",
+   "goodbye",
+   true
+  ],
+  [
+   "can i pay with afterpay",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "where is the nearest store",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "do you offer student discounts",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "my account is locked",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "i need help with my warranty claim",
+   "fallback",
+   "fallback",
+   true
+  ],
+  [
+   "what time does the store close",
+   "fallback",
+   "fallback",
+   true
+  ]
+ ],
+ "sessions": [
+  [
+   "where is my order",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "track my order",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "has my order shipped",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "when will my parcel arrive",
+   "escalated",
+   "escalated",
+   "wismo"
+  ],
+  [
+   "order status",
+   "escalated",
+   "escalated",
+   "wismo"
+  ],
+  [
+   "where is my order",
+   "escalated",
+   "escalated",
+   "wismo"
+  ],
+  [
+   "check my delivery",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "my delivery is late",
+   "escalated",
+   "escalated",
+   "wismo"
+  ],
+  [
+   "you cancelled my order",
+   "escalated",
+   "escalated",
+   "stockout"
+  ],
+  [
+   "item out of stock after i paid",
+   "escalated",
+   "escalated",
+   "stockout"
+  ],
+  [
+   "start a return",
+   "escalated",
+   "escalated",
+   "return"
+  ],
+  [
+   "how do i return",
+   "escalated",
+   "escalated",
+   "return"
+  ],
+  [
+   "i got the wrong item",
+   "escalated",
+   "escalated",
+   "wrongitem"
+  ],
+  [
+   "part of my order is missing",
+   "escalated",
+   "escalated",
+   "wrongitem"
+  ],
+  [
+   "talk to a person",
+   "escalated",
+   "escalated",
+   "none"
+  ],
+  [
+   "human please",
+   "escalated",
+   "escalated",
+   "none"
+  ],
+  [
+   "do you sell gift cards",
+   "escalated",
+   "escalated",
+   "none"
+  ],
+  [
+   "hi",
+   "resolved",
+   "resolved",
+   "goodbye"
+  ],
+  [
+   "where is my order",
+   "abandoned",
+   "abandoned",
+   "wismo"
+  ],
+  [
+   "i want to return an item",
+   "abandoned",
+   "abandoned",
+   "return"
+  ],
+  [
+   "hello",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "do you price match",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "order status",
+   "resolved",
+   "resolved",
+   "wismo"
+  ],
+  [
+   "speak to an agent",
+   "escalated",
+   "escalated",
+   "none"
+  ]
+ ],
+ "log": [
+  {
+   "session": 2,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 3
+  },
+  {
+   "session": 4,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 3
+  },
+  {
+   "session": 6,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 3
+  },
+  {
+   "session": 8,
+   "topic": "wismo",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 10,
+   "topic": "wismo",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 12,
+   "topic": "wismo",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 14,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 3
+  },
+  {
+   "session": 16,
+   "topic": "wismo",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 18,
+   "topic": "stockout",
+   "outcome": "escalated",
+   "turns": 2
+  },
+  {
+   "session": 20,
+   "topic": "stockout",
+   "outcome": "escalated",
+   "turns": 2
+  },
+  {
+   "session": 22,
+   "topic": "return",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 24,
+   "topic": "return",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 26,
+   "topic": "wrongitem",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 28,
+   "topic": "wrongitem",
+   "outcome": "escalated",
+   "turns": 3
+  },
+  {
+   "session": 30,
+   "topic": "none",
+   "outcome": "escalated",
+   "turns": 1
+  },
+  {
+   "session": 32,
+   "topic": "none",
+   "outcome": "escalated",
+   "turns": 1
+  },
+  {
+   "session": 34,
+   "topic": "none",
+   "outcome": "escalated",
+   "turns": 2
+  },
+  {
+   "session": 36,
+   "topic": "goodbye",
+   "outcome": "resolved",
+   "turns": 2
+  },
+  {
+   "session": 38,
+   "topic": "wismo",
+   "outcome": "abandoned",
+   "turns": 1
+  },
+  {
+   "session": 40,
+   "topic": "return",
+   "outcome": "abandoned",
+   "turns": 1
+  },
+  {
+   "session": 42,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 4
+  },
+  {
+   "session": 44,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 4
+  },
+  {
+   "session": 46,
+   "topic": "wismo",
+   "outcome": "resolved",
+   "turns": 3
+  },
+  {
+   "session": 48,
+   "topic": "none",
+   "outcome": "escalated",
+   "turns": 1
+  }
+ ],
+ "errs": []
+}

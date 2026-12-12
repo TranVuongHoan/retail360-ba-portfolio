@@ -1,0 +1,64 @@
+{
+ "name": "R360-F-14-Weeklyindicators",
+ "properties": {
+  "displayName": "R360-F-14 Weekly indicators",
+  "state": "Stopped",
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "triggers": {
+    "recurrence": {
+     "type": "Recurrence",
+     "recurrence": {
+      "frequency": "Week",
+      "interval": 1
+     },
+     "description": "Recurrence Monday 05:00"
+    }
+   },
+   "actions": {
+    "Per_site": {
+     "type": "Foreach",
+     "description": "For each site and indicator",
+     "runAfter": {}
+    },
+    "Calculate": {
+     "type": "Compose",
+     "description": "Count accuracy, release within 4 hours, return check rate, approval time, where-is-my-order contacts, weekly active users",
+     "runAfter": {
+      "Per_site": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Write_row": {
+     "type": "OpenApiConnection",
+     "description": "weekly_indicator row (idempotent on week, site, indicator)",
+     "runAfter": {
+      "Calculate": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Handle_failure": {
+     "type": "Compose",
+     "description": "A missing source marks the indicator Not measured; it is never written as zero.",
+     "runAfter": {
+      "Per_site": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Calculate": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Write_row": [
+       "Failed",
+       "TimedOut"
+      ]
+     }
+    }
+   }
+  },
+  "note": "DESIGN ONLY. Skeleton generated from D09.02; not imported into any tenant; action inputs are descriptions, not working expressions."
+ }
+}

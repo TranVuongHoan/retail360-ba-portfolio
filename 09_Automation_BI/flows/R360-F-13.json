@@ -1,0 +1,60 @@
+{
+ "name": "R360-F-13-Countvarianceflag",
+ "properties": {
+  "displayName": "R360-F-13 Count variance flag",
+  "state": "Stopped",
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "triggers": {
+    "when_a_row_changes": {
+     "type": "OpenApiConnectionNotification",
+     "description": "When a stock_count row is saved"
+    }
+   },
+   "actions": {
+    "Difference": {
+     "type": "Compose",
+     "description": "Absolute difference of counted and system quantity",
+     "runAfter": {}
+    },
+    "Tolerance": {
+     "type": "Compose",
+     "description": "Larger of 5% of system quantity and 3 units (RULE-12)",
+     "runAfter": {
+      "Difference": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Flag": {
+     "type": "If",
+     "description": "Difference above tolerance: set Recount required, notify Warehouse Manager",
+     "runAfter": {
+      "Tolerance": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Handle_failure": {
+     "type": "Compose",
+     "description": "None needed; flag is idempotent.",
+     "runAfter": {
+      "Difference": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Tolerance": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Flag": [
+       "Failed",
+       "TimedOut"
+      ]
+     }
+    }
+   }
+  },
+  "note": "DESIGN ONLY. Skeleton generated from D09.02; not imported into any tenant; action inputs are descriptions, not working expressions."
+ }
+}

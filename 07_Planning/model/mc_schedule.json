@@ -1,0 +1,12 @@
+{
+ "must_points": 126,
+ "all_points": 173,
+ "mean_velocity": 18.671764326165,
+ "p_must_by_s7": 0.4478,
+ "p_must_by_s8": 0.8771,
+ "p_must_by_s9": 0.9998,
+ "p_all_by_s10": 0.2014,
+ "median_must_sprint": 8,
+ "p90_must_sprint": 9,
+ "plan_cap_s1_7": 134
+}

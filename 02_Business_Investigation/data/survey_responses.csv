@@ -1,0 +1,1237 @@
+respondent,unit,item,score
+R0000,Stores,S1,2
+R0000,Stores,S2,3
+R0000,Stores,S3,3
+R0000,Stores,S4,3
+R0000,Stores,S5,2
+R0000,Stores,S6,3
+R0000,Stores,S7,2
+R0000,Stores,S8,4
+R0000,Stores,S9,2
+R0000,Stores,S10,2
+R0000,Stores,S11,4
+R0000,Stores,S12,4
+R0001,Stores,S1,1
+R0001,Stores,S2,3
+R0001,Stores,S3,4
+R0001,Stores,S4,4
+R0001,Stores,S5,1
+R0001,Stores,S6,4
+R0001,Stores,S7,2
+R0001,Stores,S8,2
+R0001,Stores,S9,5
+R0001,Stores,S10,2
+R0001,Stores,S11,5
+R0001,Stores,S12,2
+R0002,Stores,S1,2
+R0002,Stores,S2,4
+R0002,Stores,S3,3
+R0002,Stores,S4,4
+R0002,Stores,S5,3
+R0002,Stores,S6,3
+R0002,Stores,S7,2
+R0002,Stores,S8,2
+R0002,Stores,S9,2
+R0002,Stores,S10,2
+R0002,Stores,S11,5
+R0002,Stores,S12,5
+R0003,Stores,S1,1
+R0003,Stores,S2,3
+R0003,Stores,S3,3
+R0003,Stores,S4,4
+R0003,Stores,S5,1
+R0003,Stores,S6,3
+R0003,Stores,S7,1
+R0003,Stores,S8,2
+R0003,Stores,S9,1
+R0003,Stores,S10,2
+R0003,Stores,S11,3
+R0003,Stores,S12,3
+R0004,Stores,S1,3
+R0004,Stores,S2,4
+R0004,Stores,S3,3
+R0004,Stores,S4,4
+R0004,Stores,S5,4
+R0004,Stores,S6,2
+R0004,Stores,S7,1
+R0004,Stores,S8,2
+R0004,Stores,S9,1
+R0004,Stores,S10,2
+R0004,Stores,S11,4
+R0004,Stores,S12,3
+R0005,Stores,S1,3
+R0005,Stores,S2,5
+R0005,Stores,S3,4
+R0005,Stores,S4,3
+R0005,Stores,S5,2
+R0005,Stores,S6,3
+R0005,Stores,S7,1
+R0005,Stores,S8,1
+R0005,Stores,S9,3
+R0005,Stores,S10,1
+R0005,Stores,S11,4
+R0005,Stores,S12,4
+R0006,Stores,S1,2
+R0006,Stores,S2,4
+R0006,Stores,S3,4
+R0006,Stores,S4,4
+R0006,Stores,S5,2
+R0006,Stores,S6,2
+R0006,Stores,S7,2
+R0006,Stores,S8,2
+R0006,Stores,S9,2
+R0006,Stores,S10,2
+R0006,Stores,S11,3
+R0006,Stores,S12,4
+R0007,Stores,S1,3
+R0007,Stores,S2,2
+R0007,Stores,S3,3
+R0007,Stores,S4,3
+R0007,Stores,S5,2
+R0007,Stores,S6,2
+R0007,Stores,S7,1
+R0007,Stores,S8,1
+R0007,Stores,S9,2
+R0007,Stores,S10,3
+R0007,Stores,S11,4
+R0007,Stores,S12,5
+R0008,Stores,S1,2
+R0008,Stores,S2,3
+R0008,Stores,S3,4
+R0008,Stores,S4,2
+R0008,Stores,S5,2
+R0008,Stores,S6,3
+R0008,Stores,S7,2
+R0008,Stores,S8,2
+R0008,Stores,S9,2
+R0008,Stores,S10,3
+R0008,Stores,S11,4
+R0008,Stores,S12,4
+R0009,Stores,S1,1
+R0009,Stores,S2,5
+R0009,Stores,S3,4
+R0009,Stores,S4,4
+R0009,Stores,S5,3
+R0009,Stores,S6,2
+R0009,Stores,S7,2
+R0009,Stores,S8,1
+R0009,Stores,S9,3
+R0009,Stores,S10,3
+R0009,Stores,S11,4
+R0009,Stores,S12,5
+R0010,Stores,S1,2
+R0010,Stores,S2,3
+R0010,Stores,S3,4
+R0010,Stores,S4,2
+R0010,Stores,S5,2
+R0010,Stores,S6,1
+R0010,Stores,S7,2
+R0010,Stores,S8,1
+R0010,Stores,S9,1
+R0010,Stores,S10,2
+R0010,Stores,S11,3
+R0010,Stores,S12,5
+R0011,Stores,S1,3
+R0011,Stores,S2,2
+R0011,Stores,S3,3
+R0011,Stores,S4,5
+R0011,Stores,S5,2
+R0011,Stores,S6,2
+R0011,Stores,S7,3
+R0011,Stores,S8,1
+R0011,Stores,S9,4
+R0011,Stores,S10,2
+R0011,Stores,S11,5
+R0011,Stores,S12,3
+R0012,Stores,S1,3
+R0012,Stores,S2,4
+R0012,Stores,S3,4
+R0012,Stores,S4,4
+R0012,Stores,S5,3
+R0012,Stores,S6,3
+R0012,Stores,S7,3
+R0012,Stores,S8,1
+R0012,Stores,S9,3
+R0012,Stores,S10,2
+R0012,Stores,S11,4
+R0012,Stores,S12,2
+R0013,Stores,S1,2
+R0013,Stores,S2,3
+R0013,Stores,S3,4
+R0013,Stores,S4,4
+R0013,Stores,S5,2
+R0013,Stores,S6,2
+R0013,Stores,S7,1
+R0013,Stores,S8,3
+R0013,Stores,S9,2
+R0013,Stores,S10,2
+R0013,Stores,S11,3
+R0013,Stores,S12,2
+R0014,Stores,S1,1
+R0014,Stores,S2,3
+R0014,Stores,S3,4
+R0014,Stores,S4,3
+R0014,Stores,S5,1
+R0014,Stores,S6,2
+R0014,Stores,S7,1
+R0014,Stores,S8,1
+R0014,Stores,S9,2
+R0014,Stores,S10,1
+R0014,Stores,S11,3
+R0014,Stores,S12,3
+R0015,Stores,S1,2
+R0015,Stores,S2,5
+R0015,Stores,S3,5
+R0015,Stores,S4,3
+R0015,Stores,S5,3
+R0015,Stores,S6,2
+R0015,Stores,S7,3
+R0015,Stores,S8,2
+R0015,Stores,S9,2
+R0015,Stores,S10,3
+R0015,Stores,S11,4
+R0015,Stores,S12,3
+R0016,Stores,S1,1
+R0016,Stores,S2,2
+R0016,Stores,S3,3
+R0016,Stores,S4,3
+R0016,Stores,S5,2
+R0016,Stores,S6,2
+R0016,Stores,S7,1
+R0016,Stores,S8,1
+R0016,Stores,S9,2
+R0016,Stores,S10,3
+R0016,Stores,S11,3
+R0016,Stores,S12,3
+R0017,Stores,S1,3
+R0017,Stores,S2,5
+R0017,Stores,S3,5
+R0017,Stores,S4,5
+R0017,Stores,S5,4
+R0017,Stores,S6,4
+R0017,Stores,S7,2
+R0017,Stores,S8,5
+R0017,Stores,S9,3
+R0017,Stores,S10,3
+R0017,Stores,S11,5
+R0017,Stores,S12,5
+R0018,Stores,S1,3
+R0018,Stores,S2,4
+R0018,Stores,S3,3
+R0018,Stores,S4,3
+R0018,Stores,S5,4
+R0018,Stores,S6,3
+R0018,Stores,S7,2
+R0018,Stores,S8,2
+R0018,Stores,S9,2
+R0018,Stores,S10,1
+R0018,Stores,S11,3
+R0018,Stores,S12,4
+R0019,Stores,S1,1
+R0019,Stores,S2,3
+R0019,Stores,S3,2
+R0019,Stores,S4,3
+R0019,Stores,S5,2
+R0019,Stores,S6,2
+R0019,Stores,S7,2
+R0019,Stores,S8,1
+R0019,Stores,S9,2
+R0019,Stores,S10,2
+R0019,Stores,S11,5
+R0019,Stores,S12,4
+R0020,Stores,S1,5
+R0020,Stores,S2,5
+R0020,Stores,S3,5
+R0020,Stores,S4,5
+R0020,Stores,S5,2
+R0020,Stores,S6,3
+R0020,Stores,S7,3
+R0020,Stores,S8,3
+R0020,Stores,S9,3
+R0020,Stores,S10,4
+R0020,Stores,S11,5
+R0020,Stores,S12,4
+R0021,Stores,S1,1
+R0021,Stores,S2,3
+R0021,Stores,S3,2
+R0021,Stores,S4,2
+R0021,Stores,S5,2
+R0021,Stores,S6,2
+R0021,Stores,S7,2
+R0021,Stores,S8,1
+R0021,Stores,S9,1
+R0021,Stores,S10,1
+R0021,Stores,S11,3
+R0021,Stores,S12,3
+R0022,Stores,S1,3
+R0022,Stores,S2,5
+R0022,Stores,S3,5
+R0022,Stores,S4,4
+R0022,Stores,S5,5
+R0022,Stores,S6,4
+R0022,Stores,S7,4
+R0022,Stores,S8,3
+R0022,Stores,S9,2
+R0022,Stores,S10,2
+R0022,Stores,S11,4
+R0022,Stores,S12,4
+R0023,Stores,S1,3
+R0023,Stores,S2,3
+R0023,Stores,S3,3
+R0023,Stores,S4,3
+R0023,Stores,S5,2
+R0023,Stores,S6,3
+R0023,Stores,S7,1
+R0023,Stores,S8,2
+R0023,Stores,S9,2
+R0023,Stores,S10,3
+R0023,Stores,S11,4
+R0023,Stores,S12,4
+R0024,Stores,S1,3
+R0024,Stores,S2,5
+R0024,Stores,S3,3
+R0024,Stores,S4,4
+R0024,Stores,S5,1
+R0024,Stores,S6,3
+R0024,Stores,S7,2
+R0024,Stores,S8,2
+R0024,Stores,S9,2
+R0024,Stores,S10,2
+R0024,Stores,S11,3
+R0024,Stores,S12,5
+R0025,Stores,S1,2
+R0025,Stores,S2,4
+R0025,Stores,S3,2
+R0025,Stores,S4,3
+R0025,Stores,S5,4
+R0025,Stores,S6,3
+R0025,Stores,S7,1
+R0025,Stores,S8,3
+R0025,Stores,S9,2
+R0025,Stores,S10,3
+R0025,Stores,S11,3
+R0025,Stores,S12,5
+R0026,Stores,S1,3
+R0026,Stores,S2,5
+R0026,Stores,S3,4
+R0026,Stores,S4,3
+R0026,Stores,S5,3
+R0026,Stores,S6,3
+R0026,Stores,S7,3
+R0026,Stores,S8,1
+R0026,Stores,S9,2
+R0026,Stores,S10,2
+R0026,Stores,S11,3
+R0026,Stores,S12,4
+R0027,Stores,S1,3
+R0027,Stores,S2,5
+R0027,Stores,S3,3
+R0027,Stores,S4,4
+R0027,Stores,S5,4
+R0027,Stores,S6,4
+R0027,Stores,S7,2
+R0027,Stores,S8,2
+R0027,Stores,S9,3
+R0027,Stores,S10,3
+R0027,Stores,S11,3
+R0027,Stores,S12,3
+R0028,Stores,S1,3
+R0028,Stores,S2,4
+R0028,Stores,S3,3
+R0028,Stores,S4,5
+R0028,Stores,S5,2
+R0028,Stores,S6,4
+R0028,Stores,S7,2
+R0028,Stores,S8,3
+R0028,Stores,S9,2
+R0028,Stores,S10,1
+R0028,Stores,S11,4
+R0028,Stores,S12,5
+R0029,Stores,S1,5
+R0029,Stores,S2,4
+R0029,Stores,S3,3
+R0029,Stores,S4,3
+R0029,Stores,S5,2
+R0029,Stores,S6,2
+R0029,Stores,S7,4
+R0029,Stores,S8,3
+R0029,Stores,S9,2
+R0029,Stores,S10,2
+R0029,Stores,S11,5
+R0029,Stores,S12,5
+R0030,Stores,S1,3
+R0030,Stores,S2,5
+R0030,Stores,S3,4
+R0030,Stores,S4,3
+R0030,Stores,S5,3
+R0030,Stores,S6,3
+R0030,Stores,S7,1
+R0030,Stores,S8,1
+R0030,Stores,S9,3
+R0030,Stores,S10,3
+R0030,Stores,S11,5
+R0030,Stores,S12,3
+R0031,Stores,S1,3
+R0031,Stores,S2,5
+R0031,Stores,S3,4
+R0031,Stores,S4,3
+R0031,Stores,S5,4
+R0031,Stores,S6,3
+R0031,Stores,S7,3
+R0031,Stores,S8,2
+R0031,Stores,S9,3
+R0031,Stores,S10,2
+R0031,Stores,S11,4
+R0031,Stores,S12,3
+R0032,Stores,S1,2
+R0032,Stores,S2,5
+R0032,Stores,S3,2
+R0032,Stores,S4,4
+R0032,Stores,S5,2
+R0032,Stores,S6,3
+R0032,Stores,S7,2
+R0032,Stores,S8,2
+R0032,Stores,S9,3
+R0032,Stores,S10,2
+R0032,Stores,S11,3
+R0032,Stores,S12,3
+R0033,Stores,S1,1
+R0033,Stores,S2,2
+R0033,Stores,S3,3
+R0033,Stores,S4,4
+R0033,Stores,S5,1
+R0033,Stores,S6,3
+R0033,Stores,S7,1
+R0033,Stores,S8,1
+R0033,Stores,S9,2
+R0033,Stores,S10,1
+R0033,Stores,S11,5
+R0033,Stores,S12,3
+R0034,Stores,S1,2
+R0034,Stores,S2,4
+R0034,Stores,S3,4
+R0034,Stores,S4,4
+R0034,Stores,S5,3
+R0034,Stores,S6,1
+R0034,Stores,S7,3
+R0034,Stores,S8,1
+R0034,Stores,S9,3
+R0034,Stores,S10,3
+R0034,Stores,S11,3
+R0034,Stores,S12,4
+R0035,Stores,S1,2
+R0035,Stores,S2,5
+R0035,Stores,S3,2
+R0035,Stores,S4,4
+R0035,Stores,S5,2
+R0035,Stores,S6,3
+R0035,Stores,S7,3
+R0035,Stores,S8,1
+R0035,Stores,S9,2
+R0035,Stores,S10,2
+R0035,Stores,S11,5
+R0035,Stores,S12,4
+R0036,Stores,S1,1
+R0036,Stores,S2,4
+R0036,Stores,S3,3
+R0036,Stores,S4,3
+R0036,Stores,S5,3
+R0036,Stores,S6,1
+R0036,Stores,S7,1
+R0036,Stores,S8,1
+R0036,Stores,S9,3
+R0036,Stores,S10,2
+R0036,Stores,S11,5
+R0036,Stores,S12,3
+R0037,Stores,S1,3
+R0037,Stores,S2,3
+R0037,Stores,S3,4
+R0037,Stores,S4,3
+R0037,Stores,S5,3
+R0037,Stores,S6,1
+R0037,Stores,S7,2
+R0037,Stores,S8,1
+R0037,Stores,S9,1
+R0037,Stores,S10,2
+R0037,Stores,S11,3
+R0037,Stores,S12,3
+R0038,Stores,S1,2
+R0038,Stores,S2,2
+R0038,Stores,S3,4
+R0038,Stores,S4,4
+R0038,Stores,S5,2
+R0038,Stores,S6,2
+R0038,Stores,S7,1
+R0038,Stores,S8,2
+R0038,Stores,S9,2
+R0038,Stores,S10,2
+R0038,Stores,S11,5
+R0038,Stores,S12,2
+R0039,Stores,S1,3
+R0039,Stores,S2,4
+R0039,Stores,S3,4
+R0039,Stores,S4,4
+R0039,Stores,S5,3
+R0039,Stores,S6,4
+R0039,Stores,S7,4
+R0039,Stores,S8,3
+R0039,Stores,S9,2
+R0039,Stores,S10,2
+R0039,Stores,S11,4
+R0039,Stores,S12,5
+R0040,Stores,S1,3
+R0040,Stores,S2,5
+R0040,Stores,S3,3
+R0040,Stores,S4,5
+R0040,Stores,S5,2
+R0040,Stores,S6,4
+R0040,Stores,S7,4
+R0040,Stores,S8,3
+R0040,Stores,S9,4
+R0040,Stores,S10,3
+R0040,Stores,S11,5
+R0040,Stores,S12,5
+R0041,Stores,S1,3
+R0041,Stores,S2,3
+R0041,Stores,S3,4
+R0041,Stores,S4,4
+R0041,Stores,S5,4
+R0041,Stores,S6,2
+R0041,Stores,S7,3
+R0041,Stores,S8,2
+R0041,Stores,S9,2
+R0041,Stores,S10,1
+R0041,Stores,S11,4
+R0041,Stores,S12,4
+R0042,Stores,S1,1
+R0042,Stores,S2,4
+R0042,Stores,S3,3
+R0042,Stores,S4,4
+R0042,Stores,S5,2
+R0042,Stores,S6,2
+R0042,Stores,S7,2
+R0042,Stores,S8,2
+R0042,Stores,S9,2
+R0042,Stores,S10,1
+R0042,Stores,S11,4
+R0042,Stores,S12,3
+R0043,Stores,S1,4
+R0043,Stores,S2,4
+R0043,Stores,S3,5
+R0043,Stores,S4,5
+R0043,Stores,S5,3
+R0043,Stores,S6,2
+R0043,Stores,S7,3
+R0043,Stores,S8,3
+R0043,Stores,S9,2
+R0043,Stores,S10,1
+R0043,Stores,S11,5
+R0043,Stores,S12,4
+R0044,Stores,S1,2
+R0044,Stores,S2,4
+R0044,Stores,S3,3
+R0044,Stores,S4,3
+R0044,Stores,S5,1
+R0044,Stores,S6,3
+R0044,Stores,S7,2
+R0044,Stores,S8,2
+R0044,Stores,S9,2
+R0044,Stores,S10,1
+R0044,Stores,S11,3
+R0044,Stores,S12,2
+R0045,Stores,S1,3
+R0045,Stores,S2,5
+R0045,Stores,S3,5
+R0045,Stores,S4,3
+R0045,Stores,S5,4
+R0045,Stores,S6,2
+R0045,Stores,S7,2
+R0045,Stores,S8,1
+R0045,Stores,S9,3
+R0045,Stores,S10,2
+R0045,Stores,S11,4
+R0045,Stores,S12,5
+R0046,Stores,S1,4
+R0046,Stores,S2,5
+R0046,Stores,S3,5
+R0046,Stores,S4,3
+R0046,Stores,S5,2
+R0046,Stores,S6,3
+R0046,Stores,S7,3
+R0046,Stores,S8,2
+R0046,Stores,S9,2
+R0046,Stores,S10,1
+R0046,Stores,S11,4
+R0046,Stores,S12,4
+R0047,Stores,S1,2
+R0047,Stores,S2,3
+R0047,Stores,S3,4
+R0047,Stores,S4,4
+R0047,Stores,S5,2
+R0047,Stores,S6,3
+R0047,Stores,S7,2
+R0047,Stores,S8,2
+R0047,Stores,S9,2
+R0047,Stores,S10,2
+R0047,Stores,S11,5
+R0047,Stores,S12,4
+R0048,Stores,S1,2
+R0048,Stores,S2,4
+R0048,Stores,S3,4
+R0048,Stores,S4,5
+R0048,Stores,S5,3
+R0048,Stores,S6,2
+R0048,Stores,S7,1
+R0048,Stores,S8,2
+R0048,Stores,S9,2
+R0048,Stores,S10,3
+R0048,Stores,S11,4
+R0048,Stores,S12,3
+R0049,Stores,S1,1
+R0049,Stores,S2,4
+R0049,Stores,S3,4
+R0049,Stores,S4,3
+R0049,Stores,S5,3
+R0049,Stores,S6,3
+R0049,Stores,S7,3
+R0049,Stores,S8,1
+R0049,Stores,S9,2
+R0049,Stores,S10,1
+R0049,Stores,S11,3
+R0049,Stores,S12,4
+R0050,Stores,S1,2
+R0050,Stores,S2,5
+R0050,Stores,S3,4
+R0050,Stores,S4,3
+R0050,Stores,S5,2
+R0050,Stores,S6,2
+R0050,Stores,S7,2
+R0050,Stores,S8,3
+R0050,Stores,S9,3
+R0050,Stores,S10,2
+R0050,Stores,S11,3
+R0050,Stores,S12,4
+R0051,Stores,S1,3
+R0051,Stores,S2,4
+R0051,Stores,S3,3
+R0051,Stores,S4,5
+R0051,Stores,S5,2
+R0051,Stores,S6,2
+R0051,Stores,S7,2
+R0051,Stores,S8,3
+R0051,Stores,S9,3
+R0051,Stores,S10,3
+R0051,Stores,S11,5
+R0051,Stores,S12,3
+R0052,Stores,S1,3
+R0052,Stores,S2,3
+R0052,Stores,S3,3
+R0052,Stores,S4,4
+R0052,Stores,S5,3
+R0052,Stores,S6,3
+R0052,Stores,S7,2
+R0052,Stores,S8,3
+R0052,Stores,S9,2
+R0052,Stores,S10,1
+R0052,Stores,S11,4
+R0052,Stores,S12,4
+R0053,Stores,S1,3
+R0053,Stores,S2,5
+R0053,Stores,S3,5
+R0053,Stores,S4,4
+R0053,Stores,S5,3
+R0053,Stores,S6,5
+R0053,Stores,S7,4
+R0053,Stores,S8,3
+R0053,Stores,S9,4
+R0053,Stores,S10,3
+R0053,Stores,S11,5
+R0053,Stores,S12,5
+R0054,Stores,S1,5
+R0054,Stores,S2,5
+R0054,Stores,S3,4
+R0054,Stores,S4,5
+R0054,Stores,S5,4
+R0054,Stores,S6,3
+R0054,Stores,S7,1
+R0054,Stores,S8,1
+R0054,Stores,S9,3
+R0054,Stores,S10,3
+R0054,Stores,S11,5
+R0054,Stores,S12,4
+R0055,Stores,S1,2
+R0055,Stores,S2,3
+R0055,Stores,S3,5
+R0055,Stores,S4,4
+R0055,Stores,S5,3
+R0055,Stores,S6,3
+R0055,Stores,S7,2
+R0055,Stores,S8,2
+R0055,Stores,S9,2
+R0055,Stores,S10,2
+R0055,Stores,S11,4
+R0055,Stores,S12,3
+R0056,Stores,S1,2
+R0056,Stores,S2,3
+R0056,Stores,S3,3
+R0056,Stores,S4,2
+R0056,Stores,S5,2
+R0056,Stores,S6,3
+R0056,Stores,S7,2
+R0056,Stores,S8,1
+R0056,Stores,S9,2
+R0056,Stores,S10,2
+R0056,Stores,S11,3
+R0056,Stores,S12,3
+R0057,Stores,S1,3
+R0057,Stores,S2,2
+R0057,Stores,S3,3
+R0057,Stores,S4,4
+R0057,Stores,S5,3
+R0057,Stores,S6,3
+R0057,Stores,S7,3
+R0057,Stores,S8,4
+R0057,Stores,S9,2
+R0057,Stores,S10,3
+R0057,Stores,S11,5
+R0057,Stores,S12,4
+R0058,Stores,S1,2
+R0058,Stores,S2,3
+R0058,Stores,S3,4
+R0058,Stores,S4,3
+R0058,Stores,S5,3
+R0058,Stores,S6,3
+R0058,Stores,S7,1
+R0058,Stores,S8,1
+R0058,Stores,S9,1
+R0058,Stores,S10,1
+R0058,Stores,S11,4
+R0058,Stores,S12,2
+R0059,Stores,S1,3
+R0059,Stores,S2,4
+R0059,Stores,S3,5
+R0059,Stores,S4,5
+R0059,Stores,S5,1
+R0059,Stores,S6,3
+R0059,Stores,S7,3
+R0059,Stores,S8,3
+R0059,Stores,S9,3
+R0059,Stores,S10,1
+R0059,Stores,S11,5
+R0059,Stores,S12,4
+R0060,Stores,S1,4
+R0060,Stores,S2,4
+R0060,Stores,S3,3
+R0060,Stores,S4,5
+R0060,Stores,S5,3
+R0060,Stores,S6,3
+R0060,Stores,S7,1
+R0060,Stores,S8,2
+R0060,Stores,S9,2
+R0060,Stores,S10,2
+R0060,Stores,S11,4
+R0060,Stores,S12,5
+R0061,Stores,S1,1
+R0061,Stores,S2,3
+R0061,Stores,S3,3
+R0061,Stores,S4,4
+R0061,Stores,S5,2
+R0061,Stores,S6,2
+R0061,Stores,S7,1
+R0061,Stores,S8,1
+R0061,Stores,S9,1
+R0061,Stores,S10,1
+R0061,Stores,S11,3
+R0061,Stores,S12,4
+R0062,Stores,S1,1
+R0062,Stores,S2,4
+R0062,Stores,S3,3
+R0062,Stores,S4,4
+R0062,Stores,S5,4
+R0062,Stores,S6,3
+R0062,Stores,S7,2
+R0062,Stores,S8,2
+R0062,Stores,S9,3
+R0062,Stores,S10,2
+R0062,Stores,S11,4
+R0062,Stores,S12,4
+R0063,Stores,S1,3
+R0063,Stores,S2,5
+R0063,Stores,S3,5
+R0063,Stores,S4,5
+R0063,Stores,S5,1
+R0063,Stores,S6,2
+R0063,Stores,S7,2
+R0063,Stores,S8,2
+R0063,Stores,S9,1
+R0063,Stores,S10,2
+R0063,Stores,S11,4
+R0063,Stores,S12,4
+R0064,Stores,S1,1
+R0064,Stores,S2,4
+R0064,Stores,S3,3
+R0064,Stores,S4,4
+R0064,Stores,S5,2
+R0064,Stores,S6,1
+R0064,Stores,S7,1
+R0064,Stores,S8,2
+R0064,Stores,S9,4
+R0064,Stores,S10,2
+R0064,Stores,S11,3
+R0064,Stores,S12,4
+R0065,Stores,S1,2
+R0065,Stores,S2,4
+R0065,Stores,S3,2
+R0065,Stores,S4,3
+R0065,Stores,S5,2
+R0065,Stores,S6,1
+R0065,Stores,S7,1
+R0065,Stores,S8,1
+R0065,Stores,S9,1
+R0065,Stores,S10,2
+R0065,Stores,S11,3
+R0065,Stores,S12,3
+R1000,Warehouses,S1,3
+R1000,Warehouses,S2,4
+R1000,Warehouses,S3,4
+R1000,Warehouses,S4,5
+R1000,Warehouses,S5,4
+R1000,Warehouses,S6,1
+R1000,Warehouses,S7,3
+R1000,Warehouses,S8,3
+R1000,Warehouses,S9,4
+R1000,Warehouses,S10,3
+R1000,Warehouses,S11,3
+R1000,Warehouses,S12,3
+R1001,Warehouses,S1,3
+R1001,Warehouses,S2,4
+R1001,Warehouses,S3,4
+R1001,Warehouses,S4,5
+R1001,Warehouses,S5,5
+R1001,Warehouses,S6,4
+R1001,Warehouses,S7,2
+R1001,Warehouses,S8,3
+R1001,Warehouses,S9,1
+R1001,Warehouses,S10,2
+R1001,Warehouses,S11,5
+R1001,Warehouses,S12,4
+R1002,Warehouses,S1,4
+R1002,Warehouses,S2,5
+R1002,Warehouses,S3,5
+R1002,Warehouses,S4,4
+R1002,Warehouses,S5,5
+R1002,Warehouses,S6,5
+R1002,Warehouses,S7,4
+R1002,Warehouses,S8,3
+R1002,Warehouses,S9,4
+R1002,Warehouses,S10,4
+R1002,Warehouses,S11,5
+R1002,Warehouses,S12,3
+R1003,Warehouses,S1,3
+R1003,Warehouses,S2,3
+R1003,Warehouses,S3,4
+R1003,Warehouses,S4,4
+R1003,Warehouses,S5,5
+R1003,Warehouses,S6,3
+R1003,Warehouses,S7,2
+R1003,Warehouses,S8,2
+R1003,Warehouses,S9,2
+R1003,Warehouses,S10,3
+R1003,Warehouses,S11,5
+R1003,Warehouses,S12,4
+R1004,Warehouses,S1,2
+R1004,Warehouses,S2,5
+R1004,Warehouses,S3,5
+R1004,Warehouses,S4,4
+R1004,Warehouses,S5,2
+R1004,Warehouses,S6,5
+R1004,Warehouses,S7,4
+R1004,Warehouses,S8,3
+R1004,Warehouses,S9,3
+R1004,Warehouses,S10,2
+R1004,Warehouses,S11,4
+R1004,Warehouses,S12,3
+R1005,Warehouses,S1,3
+R1005,Warehouses,S2,1
+R1005,Warehouses,S3,4
+R1005,Warehouses,S4,3
+R1005,Warehouses,S5,3
+R1005,Warehouses,S6,1
+R1005,Warehouses,S7,2
+R1005,Warehouses,S8,3
+R1005,Warehouses,S9,1
+R1005,Warehouses,S10,1
+R1005,Warehouses,S11,4
+R1005,Warehouses,S12,3
+R1006,Warehouses,S1,4
+R1006,Warehouses,S2,5
+R1006,Warehouses,S3,5
+R1006,Warehouses,S4,4
+R1006,Warehouses,S5,4
+R1006,Warehouses,S6,3
+R1006,Warehouses,S7,2
+R1006,Warehouses,S8,4
+R1006,Warehouses,S9,3
+R1006,Warehouses,S10,3
+R1006,Warehouses,S11,4
+R1006,Warehouses,S12,4
+R1007,Warehouses,S1,3
+R1007,Warehouses,S2,4
+R1007,Warehouses,S3,3
+R1007,Warehouses,S4,4
+R1007,Warehouses,S5,4
+R1007,Warehouses,S6,3
+R1007,Warehouses,S7,2
+R1007,Warehouses,S8,3
+R1007,Warehouses,S9,4
+R1007,Warehouses,S10,4
+R1007,Warehouses,S11,5
+R1007,Warehouses,S12,3
+R1008,Warehouses,S1,4
+R1008,Warehouses,S2,4
+R1008,Warehouses,S3,5
+R1008,Warehouses,S4,3
+R1008,Warehouses,S5,5
+R1008,Warehouses,S6,4
+R1008,Warehouses,S7,4
+R1008,Warehouses,S8,3
+R1008,Warehouses,S9,5
+R1008,Warehouses,S10,2
+R1008,Warehouses,S11,5
+R1008,Warehouses,S12,3
+R1009,Warehouses,S1,3
+R1009,Warehouses,S2,4
+R1009,Warehouses,S3,4
+R1009,Warehouses,S4,4
+R1009,Warehouses,S5,4
+R1009,Warehouses,S6,3
+R1009,Warehouses,S7,4
+R1009,Warehouses,S8,4
+R1009,Warehouses,S9,4
+R1009,Warehouses,S10,3
+R1009,Warehouses,S11,5
+R1009,Warehouses,S12,4
+R1010,Warehouses,S1,3
+R1010,Warehouses,S2,5
+R1010,Warehouses,S3,5
+R1010,Warehouses,S4,4
+R1010,Warehouses,S5,4
+R1010,Warehouses,S6,4
+R1010,Warehouses,S7,2
+R1010,Warehouses,S8,4
+R1010,Warehouses,S9,2
+R1010,Warehouses,S10,2
+R1010,Warehouses,S11,4
+R1010,Warehouses,S12,4
+R1011,Warehouses,S1,3
+R1011,Warehouses,S2,5
+R1011,Warehouses,S3,5
+R1011,Warehouses,S4,3
+R1011,Warehouses,S5,2
+R1011,Warehouses,S6,3
+R1011,Warehouses,S7,3
+R1011,Warehouses,S8,3
+R1011,Warehouses,S9,1
+R1011,Warehouses,S10,2
+R1011,Warehouses,S11,5
+R1011,Warehouses,S12,5
+R1012,Warehouses,S1,3
+R1012,Warehouses,S2,4
+R1012,Warehouses,S3,4
+R1012,Warehouses,S4,4
+R1012,Warehouses,S5,2
+R1012,Warehouses,S6,3
+R1012,Warehouses,S7,2
+R1012,Warehouses,S8,2
+R1012,Warehouses,S9,3
+R1012,Warehouses,S10,3
+R1012,Warehouses,S11,4
+R1012,Warehouses,S12,3
+R1013,Warehouses,S1,2
+R1013,Warehouses,S2,3
+R1013,Warehouses,S3,4
+R1013,Warehouses,S4,5
+R1013,Warehouses,S5,5
+R1013,Warehouses,S6,3
+R1013,Warehouses,S7,1
+R1013,Warehouses,S8,4
+R1013,Warehouses,S9,3
+R1013,Warehouses,S10,3
+R1013,Warehouses,S11,4
+R1013,Warehouses,S12,4
+R1014,Warehouses,S1,3
+R1014,Warehouses,S2,3
+R1014,Warehouses,S3,4
+R1014,Warehouses,S4,5
+R1014,Warehouses,S5,5
+R1014,Warehouses,S6,3
+R1014,Warehouses,S7,3
+R1014,Warehouses,S8,3
+R1014,Warehouses,S9,4
+R1014,Warehouses,S10,4
+R1014,Warehouses,S11,5
+R1014,Warehouses,S12,4
+R1015,Warehouses,S1,3
+R1015,Warehouses,S2,4
+R1015,Warehouses,S3,3
+R1015,Warehouses,S4,3
+R1015,Warehouses,S5,3
+R1015,Warehouses,S6,1
+R1015,Warehouses,S7,2
+R1015,Warehouses,S8,3
+R1015,Warehouses,S9,1
+R1015,Warehouses,S10,1
+R1015,Warehouses,S11,3
+R1015,Warehouses,S12,3
+R1016,Warehouses,S1,3
+R1016,Warehouses,S2,4
+R1016,Warehouses,S3,5
+R1016,Warehouses,S4,4
+R1016,Warehouses,S5,1
+R1016,Warehouses,S6,2
+R1016,Warehouses,S7,2
+R1016,Warehouses,S8,3
+R1016,Warehouses,S9,2
+R1016,Warehouses,S10,2
+R1016,Warehouses,S11,3
+R1016,Warehouses,S12,2
+R1017,Warehouses,S1,1
+R1017,Warehouses,S2,3
+R1017,Warehouses,S3,5
+R1017,Warehouses,S4,5
+R1017,Warehouses,S5,2
+R1017,Warehouses,S6,4
+R1017,Warehouses,S7,3
+R1017,Warehouses,S8,3
+R1017,Warehouses,S9,3
+R1017,Warehouses,S10,4
+R1017,Warehouses,S11,5
+R1017,Warehouses,S12,5
+R1018,Warehouses,S1,3
+R1018,Warehouses,S2,4
+R1018,Warehouses,S3,5
+R1018,Warehouses,S4,5
+R1018,Warehouses,S5,2
+R1018,Warehouses,S6,1
+R1018,Warehouses,S7,2
+R1018,Warehouses,S8,2
+R1018,Warehouses,S9,3
+R1018,Warehouses,S10,2
+R1018,Warehouses,S11,4
+R1018,Warehouses,S12,3
+R1019,Warehouses,S1,2
+R1019,Warehouses,S2,4
+R1019,Warehouses,S3,4
+R1019,Warehouses,S4,3
+R1019,Warehouses,S5,3
+R1019,Warehouses,S6,3
+R1019,Warehouses,S7,2
+R1019,Warehouses,S8,2
+R1019,Warehouses,S9,2
+R1019,Warehouses,S10,1
+R1019,Warehouses,S11,4
+R1019,Warehouses,S12,3
+R1020,Warehouses,S1,2
+R1020,Warehouses,S2,5
+R1020,Warehouses,S3,3
+R1020,Warehouses,S4,3
+R1020,Warehouses,S5,2
+R1020,Warehouses,S6,1
+R1020,Warehouses,S7,2
+R1020,Warehouses,S8,2
+R1020,Warehouses,S9,3
+R1020,Warehouses,S10,2
+R1020,Warehouses,S11,3
+R1020,Warehouses,S12,3
+R1021,Warehouses,S1,4
+R1021,Warehouses,S2,4
+R1021,Warehouses,S3,4
+R1021,Warehouses,S4,4
+R1021,Warehouses,S5,3
+R1021,Warehouses,S6,4
+R1021,Warehouses,S7,3
+R1021,Warehouses,S8,4
+R1021,Warehouses,S9,3
+R1021,Warehouses,S10,4
+R1021,Warehouses,S11,4
+R1021,Warehouses,S12,3
+R1022,Warehouses,S1,1
+R1022,Warehouses,S2,4
+R1022,Warehouses,S3,5
+R1022,Warehouses,S4,2
+R1022,Warehouses,S5,5
+R1022,Warehouses,S6,2
+R1022,Warehouses,S7,4
+R1022,Warehouses,S8,4
+R1022,Warehouses,S9,2
+R1022,Warehouses,S10,3
+R1022,Warehouses,S11,5
+R1022,Warehouses,S12,3
+R1023,Warehouses,S1,3
+R1023,Warehouses,S2,3
+R1023,Warehouses,S3,4
+R1023,Warehouses,S4,4
+R1023,Warehouses,S5,2
+R1023,Warehouses,S6,3
+R1023,Warehouses,S7,3
+R1023,Warehouses,S8,4
+R1023,Warehouses,S9,2
+R1023,Warehouses,S10,1
+R1023,Warehouses,S11,2
+R1023,Warehouses,S12,5
+R2000,Customer Service,S1,3
+R2000,Customer Service,S2,5
+R2000,Customer Service,S3,5
+R2000,Customer Service,S4,5
+R2000,Customer Service,S5,5
+R2000,Customer Service,S6,4
+R2000,Customer Service,S7,3
+R2000,Customer Service,S8,4
+R2000,Customer Service,S9,5
+R2000,Customer Service,S10,3
+R2000,Customer Service,S11,5
+R2000,Customer Service,S12,5
+R2001,Customer Service,S1,2
+R2001,Customer Service,S2,4
+R2001,Customer Service,S3,5
+R2001,Customer Service,S4,3
+R2001,Customer Service,S5,2
+R2001,Customer Service,S6,2
+R2001,Customer Service,S7,4
+R2001,Customer Service,S8,2
+R2001,Customer Service,S9,5
+R2001,Customer Service,S10,1
+R2001,Customer Service,S11,4
+R2001,Customer Service,S12,4
+R2002,Customer Service,S1,2
+R2002,Customer Service,S2,5
+R2002,Customer Service,S3,3
+R2002,Customer Service,S4,4
+R2002,Customer Service,S5,3
+R2002,Customer Service,S6,1
+R2002,Customer Service,S7,4
+R2002,Customer Service,S8,3
+R2002,Customer Service,S9,4
+R2002,Customer Service,S10,1
+R2002,Customer Service,S11,4
+R2002,Customer Service,S12,4
+R2003,Customer Service,S1,1
+R2003,Customer Service,S2,5
+R2003,Customer Service,S3,3
+R2003,Customer Service,S4,2
+R2003,Customer Service,S5,3
+R2003,Customer Service,S6,3
+R2003,Customer Service,S7,3
+R2003,Customer Service,S8,4
+R2003,Customer Service,S9,2
+R2003,Customer Service,S10,1
+R2003,Customer Service,S11,5
+R2003,Customer Service,S12,2
+R2004,Customer Service,S1,2
+R2004,Customer Service,S2,4
+R2004,Customer Service,S3,4
+R2004,Customer Service,S4,4
+R2004,Customer Service,S5,3
+R2004,Customer Service,S6,4
+R2004,Customer Service,S7,2
+R2004,Customer Service,S8,4
+R2004,Customer Service,S9,2
+R2004,Customer Service,S10,4
+R2004,Customer Service,S11,5
+R2004,Customer Service,S12,3
+R2005,Customer Service,S1,3
+R2005,Customer Service,S2,4
+R2005,Customer Service,S3,4
+R2005,Customer Service,S4,3
+R2005,Customer Service,S5,1
+R2005,Customer Service,S6,3
+R2005,Customer Service,S7,3
+R2005,Customer Service,S8,2
+R2005,Customer Service,S9,2
+R2005,Customer Service,S10,2
+R2005,Customer Service,S11,4
+R2005,Customer Service,S12,4
+R2006,Customer Service,S1,3
+R2006,Customer Service,S2,3
+R2006,Customer Service,S3,5
+R2006,Customer Service,S4,5
+R2006,Customer Service,S5,3
+R2006,Customer Service,S6,3
+R2006,Customer Service,S7,2
+R2006,Customer Service,S8,2
+R2006,Customer Service,S9,2
+R2006,Customer Service,S10,1
+R2006,Customer Service,S11,3
+R2006,Customer Service,S12,4
+R2007,Customer Service,S1,2
+R2007,Customer Service,S2,5
+R2007,Customer Service,S3,4
+R2007,Customer Service,S4,4
+R2007,Customer Service,S5,4
+R2007,Customer Service,S6,3
+R2007,Customer Service,S7,5
+R2007,Customer Service,S8,3
+R2007,Customer Service,S9,2
+R2007,Customer Service,S10,2
+R2007,Customer Service,S11,5
+R2007,Customer Service,S12,4
+R2008,Customer Service,S1,2
+R2008,Customer Service,S2,3
+R2008,Customer Service,S3,5
+R2008,Customer Service,S4,4
+R2008,Customer Service,S5,1
+R2008,Customer Service,S6,2
+R2008,Customer Service,S7,1
+R2008,Customer Service,S8,3
+R2008,Customer Service,S9,1
+R2008,Customer Service,S10,2
+R2008,Customer Service,S11,3
+R2008,Customer Service,S12,3
+R2009,Customer Service,S1,1
+R2009,Customer Service,S2,4
+R2009,Customer Service,S3,4
+R2009,Customer Service,S4,2
+R2009,Customer Service,S5,1
+R2009,Customer Service,S6,2
+R2009,Customer Service,S7,2
+R2009,Customer Service,S8,2
+R2009,Customer Service,S9,2
+R2009,Customer Service,S10,1
+R2009,Customer Service,S11,4
+R2009,Customer Service,S12,3
+R2010,Customer Service,S1,3
+R2010,Customer Service,S2,4
+R2010,Customer Service,S3,3
+R2010,Customer Service,S4,3
+R2010,Customer Service,S5,4
+R2010,Customer Service,S6,2
+R2010,Customer Service,S7,1
+R2010,Customer Service,S8,2
+R2010,Customer Service,S9,1
+R2010,Customer Service,S10,1
+R2010,Customer Service,S11,2
+R2010,Customer Service,S12,3
+R2011,Customer Service,S1,3
+R2011,Customer Service,S2,4
+R2011,Customer Service,S3,5
+R2011,Customer Service,S4,4
+R2011,Customer Service,S5,5
+R2011,Customer Service,S6,4
+R2011,Customer Service,S7,4
+R2011,Customer Service,S8,3
+R2011,Customer Service,S9,3
+R2011,Customer Service,S10,3
+R2011,Customer Service,S11,5
+R2011,Customer Service,S12,5
+R2012,Customer Service,S1,1
+R2012,Customer Service,S2,2
+R2012,Customer Service,S3,5
+R2012,Customer Service,S4,3
+R2012,Customer Service,S5,3
+R2012,Customer Service,S6,2
+R2012,Customer Service,S7,2
+R2012,Customer Service,S8,2
+R2012,Customer Service,S9,2
+R2012,Customer Service,S10,3
+R2012,Customer Service,S11,4
+R2012,Customer Service,S12,5

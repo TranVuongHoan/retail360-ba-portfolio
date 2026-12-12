@@ -1,0 +1,85 @@
+{
+ "approval": {
+  "n": 1250,
+  "tier_mismatch": 0,
+  "by_tier": {
+   "Procurement Manager": 746,
+   "COO": 414,
+   "CFO": 90
+  },
+  "mean_hours": 58.8,
+  "Procurement Manager": {
+   "n": 746,
+   "mean_h": 54.9,
+   "remind": 733,
+   "delegate": 711
+  },
+  "COO": {
+   "n": 414,
+   "mean_h": 59.9,
+   "remind": 395,
+   "delegate": 345
+  },
+  "CFO": {
+   "n": 90,
+   "mean_h": 86.1,
+   "remind": 80,
+   "delegate": 59
+  },
+  "remind_total": 1208,
+  "delegate_total": 1115,
+  "expedited": 331
+ },
+ "refund": {
+  "n": 16413,
+  "no_check": 5128,
+  "over_250": 342,
+  "over_order_value": 0,
+  "unmatched_order": 0,
+  "no_valid_return": 493,
+  "leaked_aud": 37795.65,
+  "refund_aud": 1267411.39,
+  "blocked_aud": 399015.31,
+  "mean_decision_h": 87.6,
+  "check_rate": 0.6876
+ },
+ "count": {
+  "n": 5980,
+  "exact": 4801,
+  "exact_rate": 0.8028,
+  "flag": 90,
+  "flag_rate": 0.0151,
+  "by_class": {
+   "A": 0.0164,
+   "B": 0.0174,
+   "C": 0.0132
+  },
+  "by_loc": {
+   "Store": 0.0182,
+   "Warehouse": 0.0112
+  }
+ },
+ "exception": {
+  "orders": 14512,
+  "stock_issue": 14512,
+  "cancelled_after_pay": 3903,
+  "per_day_mean": 39.8,
+  "per_day_max": 139,
+  "contacts_stock_unavail": 2085
+ },
+ "weekly": {
+  "weeks": 57,
+  "release4_mean": 0.1476,
+  "proc_mean": 29.65,
+  "ontime": 0.7517,
+  "err": 0.078,
+  "count_acc": 0.8028,
+  "stockout": 0.1445,
+  "csat": 0.5629,
+  "csat_n": 12783,
+  "first_resp": 10.48,
+  "wismo": 9833,
+  "contacts": 28612,
+  "return_cycle_h": 87.6
+ }
+}

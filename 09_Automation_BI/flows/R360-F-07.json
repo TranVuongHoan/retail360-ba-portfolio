@@ -1,0 +1,86 @@
+{
+ "name": "R360-F-07-Approvalrouting",
+ "properties": {
+  "displayName": "R360-F-07 Approval routing",
+  "state": "Stopped",
+  "definition": {
+   "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+   "triggers": {
+    "when_a_row_changes": {
+     "type": "OpenApiConnectionNotification",
+     "description": "When a row is added to purchase_request with status Submitted"
+    }
+   },
+   "actions": {
+    "Get_limits": {
+     "type": "OpenApiConnection",
+     "description": "setting rows for tier limits and clock limits (NFR-13)",
+     "runAfter": {}
+    },
+    "Choose_tier": {
+     "type": "If",
+     "description": "Value under 8,000: Procurement Manager; 8,000 to 25,000 inclusive: COO; over 25,000: CFO (RULE-05)",
+     "runAfter": {
+      "Get_limits": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Check_reason": {
+     "type": "If",
+     "description": "Expedited freight without a reason code: return to requester (RULE-07)",
+     "runAfter": {
+      "Choose_tier": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Create_approval": {
+     "type": "ApiConnectionWebhook",
+     "description": "Approval row with tier approver, due time from clock limit (RULE-06)",
+     "runAfter": {
+      "Check_reason": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Update_request": {
+     "type": "OpenApiConnection",
+     "description": "Status stays REQUESTED; write tier and due time",
+     "runAfter": {
+      "Create_approval": [
+       "Succeeded"
+      ]
+     }
+    },
+    "Handle_failure": {
+     "type": "Compose",
+     "description": "If the approver cannot be resolved, route to the delegate and notify the Procurement Manager.",
+     "runAfter": {
+      "Get_limits": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Choose_tier": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Check_reason": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Create_approval": [
+       "Failed",
+       "TimedOut"
+      ],
+      "Update_request": [
+       "Failed",
+       "TimedOut"
+      ]
+     }
+    }
+   }
+  },
+  "note": "DESIGN ONLY. Skeleton generated from D09.02; not imported into any tenant; action inputs are descriptions, not working expressions."
+ }
+}

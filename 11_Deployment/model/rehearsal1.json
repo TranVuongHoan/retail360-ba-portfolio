@@ -1,0 +1,161 @@
+{
+ "loc": {
+  "source": 15,
+  "loaded": 15,
+  "rejected": 0,
+  "unknown_in_data": []
+ },
+ "prod": {
+  "source": 5000,
+  "loaded": 5000,
+  "rejected": 0,
+  "sku_in_counts": 3526,
+  "counts_unmatched": 0,
+  "multi_class": 0,
+  "multi_cat": 0,
+  "cat_unknown": 0,
+  "categories": [
+   "Accessories",
+   "Electronics",
+   "Home and Lifestyle"
+  ]
+ },
+ "open": {
+  "source_rows": 5980,
+  "superseded": 376,
+  "candidate": 5604,
+  "rejected": 0,
+  "loaded": 5604,
+  "qty": 114949,
+  "zero_qty": 29,
+  "differs": 1113,
+  "site": [
+   {
+    "location_id": "STR-01",
+    "rows": 267,
+    "qty": 5375,
+    "system_qty": 5430
+   },
+   {
+    "location_id": "STR-02",
+    "rows": 291,
+    "qty": 6221,
+    "system_qty": 6253
+   },
+   {
+    "location_id": "STR-03",
+    "rows": 257,
+    "qty": 5210,
+    "system_qty": 5232
+   },
+   {
+    "location_id": "STR-04",
+    "rows": 289,
+    "qty": 6039,
+    "system_qty": 6085
+   },
+   {
+    "location_id": "STR-05",
+    "rows": 243,
+    "qty": 4893,
+    "system_qty": 4904
+   },
+   {
+    "location_id": "STR-06",
+    "rows": 274,
+    "qty": 5425,
+    "system_qty": 5453
+   },
+   {
+    "location_id": "STR-07",
+    "rows": 266,
+    "qty": 5654,
+    "system_qty": 5708
+   },
+   {
+    "location_id": "STR-08",
+    "rows": 285,
+    "qty": 6011,
+    "system_qty": 6007
+   },
+   {
+    "location_id": "STR-09",
+    "rows": 275,
+    "qty": 5615,
+    "system_qty": 5679
+   },
+   {
+    "location_id": "STR-10",
+    "rows": 218,
+    "qty": 4442,
+    "system_qty": 4469
+   },
+   {
+    "location_id": "STR-11",
+    "rows": 283,
+    "qty": 5881,
+    "system_qty": 5949
+   },
+   {
+    "location_id": "STR-12",
+    "rows": 271,
+    "qty": 5492,
+    "system_qty": 5523
+   },
+   {
+    "location_id": "WH-01",
+    "rows": 1202,
+    "qty": 24330,
+    "system_qty": 24441
+   },
+   {
+    "location_id": "WH-02",
+    "rows": 1183,
+    "qty": 24361,
+    "system_qty": 24496
+   }
+  ]
+ },
+ "inject": {
+  "placed": 5,
+  "rows_in": 201,
+  "kept": 196,
+  "rejected": 5,
+  "reasons": [
+   "blank quantity (VR-11)",
+   "negative quantity (VR-11)",
+   "SKU not in product master",
+   "unknown site",
+   "duplicate site and SKU"
+  ]
+ },
+ "orders": {
+  "total": 180000,
+  "open": 1374,
+  "history": 178626,
+  "open_unknown_cat": 4,
+  "open_no_delivery_time": 10,
+  "hist_unknown_cat": 546,
+  "hist_no_delivery": 1141,
+  "cats": [
+   "Accessories",
+   "Electronics",
+   "Home and Lifestyle",
+   "Unknown"
+  ],
+  "lines_open": 2334,
+  "value_open": 135038.26,
+  "cancelled_after_payment_open": 0
+ },
+ "pr": {
+  "total": 1250,
+  "open": 11
+ },
+ "ret": {
+  "total": 16413,
+  "open": 62,
+  "open_order_in_open_set": 0,
+  "open_order_exists": 62
+ },
+ "personal_cols_orders": []
+}

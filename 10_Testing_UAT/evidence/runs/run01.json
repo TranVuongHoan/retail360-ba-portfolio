@@ -1,0 +1,581 @@
+{
+ "meta": {
+  "tag": "run01",
+  "sut": "08_Design/R360_P08_CanvasAppPrototype_v1.0.html",
+  "sut_sha256": "adf2ef5a2b4ae2ae",
+  "browser": "Chromium (Google Chrome) 158.0.8127.107",
+  "playwright": "1.63.0",
+  "run_at_real_clock": "2026-12-11T17:47:43",
+  "seconds": 22.3,
+  "page_errors": []
+ },
+ "results": [
+  {
+   "key": "AC-01.1",
+   "status": "Pass",
+   "observed": "WH-01 row shows on hand/reserved/available = ['40', '6', '34']",
+   "shot": "evidence/screens/run01/AC-01.1.png",
+   "ms": 396
+  },
+  {
+   "key": "AC-01.2",
+   "status": "Fail",
+   "observed": "Marion search for SKU-1004: sites shown = ['WH-01']; message \"not stocked here\" present = False",
+   "shot": "evidence/screens/run01/AC-01.2.png",
+   "ms": 340
+  },
+  {
+   "key": "AC-09.1",
+   "status": "Fail",
+   "observed": "waiting hours in list order = [19, 3, 41] (expected oldest first = [41, 19, 3])",
+   "shot": "evidence/screens/run01/AC-09.1.png",
+   "ms": 304
+  },
+  {
+   "key": "AC-09.2",
+   "status": "Pass",
+   "observed": "SO-100232 released, then absent from the waiting list: True",
+   "shot": "evidence/screens/run01/AC-09.2.png",
+   "ms": 378
+  },
+  {
+   "key": "AC-10.1",
+   "status": "Pass",
+   "observed": "status RELEASED, reserved SKU-1010 = 1 (was 0)",
+   "shot": "evidence/screens/run01/AC-10.1.png",
+   "ms": 334
+  },
+  {
+   "key": "X-10.1b",
+   "status": "Pass",
+   "observed": "available = quantity (1 = 1): status RELEASED",
+   "shot": "evidence/screens/run01/X-10.1b.png",
+   "ms": 344
+  },
+  {
+   "key": "AC-10.2",
+   "status": "Pass",
+   "observed": "status PAID; message: Cannot release SO-100233: only 0 of SKU-1007 available, 2 needed (RULE-01).",
+   "shot": "evidence/screens/run01/AC-10.2.png",
+   "ms": 338
+  },
+  {
+   "key": "X-10.2b",
+   "status": "Pass",
+   "observed": "available 0 for quantity 1: status PAID",
+   "shot": "evidence/screens/run01/X-10.2b.png",
+   "ms": 332
+  },
+  {
+   "key": "AC-11.1",
+   "status": "Blocked",
+   "observed": "Pick list has no bin or location column; grouping by location cannot be checked (none shown)",
+   "shot": "evidence/screens/run01/AC-11.1.png",
+   "ms": 292
+  },
+  {
+   "key": "AC-11.2",
+   "status": "Pass",
+   "observed": "Marion picker sees SO-100228 (a WH-01 order): False",
+   "shot": "evidence/screens/run01/AC-11.2.png",
+   "ms": 289
+  },
+  {
+   "key": "AC-12.1",
+   "status": "Blocked",
+   "observed": "Line shows Picked (1 of 1). No stock movement is written: the mock-up has no movement table, only an audit line \"picked\"",
+   "shot": "evidence/screens/run01/AC-12.1.png",
+   "ms": 333
+  },
+  {
+   "key": "X-12.1a",
+   "status": "Pass",
+   "observed": "line shows Picked after 2 actions",
+   "shot": "evidence/screens/run01/X-12.1a.png",
+   "ms": 331
+  },
+  {
+   "key": "AC-12.2",
+   "status": "Pass",
+   "observed": "new exception EX-0002 STOCK_SHORT OPEN for SO-100228",
+   "shot": "evidence/screens/run01/AC-12.2.png",
+   "ms": 329
+  },
+  {
+   "key": "AC-16.2",
+   "status": "Blocked",
+   "observed": "After a short pick the order stays RELEASED. The scenario depends on the open question in US-16 (is RELEASED to PAID allowed?), so no expected result can be set yet",
+   "shot": "evidence/screens/run01/AC-16.2.png",
+   "ms": 338
+  },
+  {
+   "key": "AC-17.1",
+   "status": "Fail",
+   "observed": "exception record fields = ['id', 'notified', 'order', 'resolution', 'status', 'type']; missing: ['quantity', 'site', 'time']",
+   "shot": "evidence/screens/run01/AC-17.1.png",
+   "ms": 321
+  },
+  {
+   "key": "AC-18.1",
+   "status": "Fail",
+   "observed": "options = ['Partial shipment', 'Substitute item', 'Wait for stock', 'Cancel line and refund']; missing from AC: ['site', 'transfer']",
+   "shot": "evidence/screens/run01/AC-18.1.png",
+   "ms": 329
+  },
+  {
+   "key": "AC-19.2",
+   "status": "Pass",
+   "observed": "notices queued = ['EX-0002', 'EX-0003']",
+   "shot": "evidence/screens/run01/AC-19.2.png",
+   "ms": 549
+  },
+  {
+   "key": "X-19.2b",
+   "status": "Fail",
+   "observed": "Tell customer clicked twice for EX-0001: notices = ['EX-0001', 'EX-0001']",
+   "shot": "evidence/screens/run01/X-19.2b.png",
+   "ms": 365
+  },
+  {
+   "key": "AC-20.1",
+   "status": "Pass",
+   "observed": "Close disabled with no resolution: True; with resolution but no notice: True",
+   "shot": "evidence/screens/run01/AC-20.1.png",
+   "ms": 297
+  },
+  {
+   "key": "AC-20.2",
+   "status": "Pass",
+   "observed": "status after notice + close = CLOSED",
+   "shot": "evidence/screens/run01/AC-20.2.png",
+   "ms": 385
+  },
+  {
+   "key": "AC-23.1",
+   "status": "Pass",
+   "observed": "tier shown for 6,200 / 14,800 / 31,000 matches RULE-05; mismatches: none",
+   "shot": "evidence/screens/run01/AC-23.1.png",
+   "ms": 235
+  },
+  {
+   "key": "X-23.3",
+   "status": "Fail",
+   "observed": "approver role present for tier: Procurement=['Procurement officer/manager'], COO=[], CFO=['Finance approver']; tiers with no named role: ['COO', 'CFO']. Finance approver (SR-08) sees 9 requests including the COO tier in the mock-up",
+   "shot": "evidence/screens/run01/X-23.3.png",
+   "ms": 252
+  },
+  {
+   "key": "AC-24.1",
+   "status": "Pass",
+   "observed": "status APPROVED; audit has user SR-07 and time 07:17:28",
+   "shot": "evidence/screens/run01/AC-24.1.png",
+   "ms": 344
+  },
+  {
+   "key": "AC-24.2",
+   "status": "Fail",
+   "observed": "reject with no note: status = REJECTED; message = PR-0412 rejected.",
+   "shot": "evidence/screens/run01/AC-24.2.png",
+   "ms": 314
+  },
+  {
+   "key": "AC-28.1",
+   "status": "Pass",
+   "observed": "check complete; audit UPDATE by SR-05 at 07:17:29",
+   "shot": "evidence/screens/run01/AC-28.1.png",
+   "ms": 454
+  },
+  {
+   "key": "AC-28.2",
+   "status": "Pass",
+   "observed": "3 of 4 ticked: done=False; message: The standard check is not complete: tick all four items firs",
+   "shot": "evidence/screens/run01/AC-28.2.png",
+   "ms": 488
+  },
+  {
+   "key": "AC-29.1",
+   "status": "Pass",
+   "observed": "refund button disabled before the check is complete: True",
+   "shot": "evidence/screens/run01/AC-29.1.png",
+   "ms": 263
+  },
+  {
+   "key": "AC-29.2",
+   "status": "Pass",
+   "observed": "refund of AUD 180 with check complete: refunded=True",
+   "shot": "evidence/screens/run01/AC-29.2.png",
+   "ms": 462
+  },
+  {
+   "key": "AC-31.1",
+   "status": "Pass",
+   "observed": "AUD 640 by agent: with supervisor=True, refunded=False",
+   "shot": "evidence/screens/run01/AC-31.1.png",
+   "ms": 501
+  },
+  {
+   "key": "X-31.1a",
+   "status": "Pass",
+   "observed": "AUD 250 (= limit): refunded=True, supervisor=False",
+   "shot": "evidence/screens/run01/X-31.1a.png",
+   "ms": 497
+  },
+  {
+   "key": "X-31.1b",
+   "status": "Pass",
+   "observed": "AUD 251 (limit + 1): supervisor=True, refunded=False",
+   "shot": "evidence/screens/run01/X-31.1b.png",
+   "ms": 501
+  },
+  {
+   "key": "X-31.1c",
+   "status": "Fail",
+   "observed": "second click on \"Send to supervisor\": 2 audit entries \"sent to supervisor\"",
+   "shot": "evidence/screens/run01/X-31.1c.png",
+   "ms": 531
+  },
+  {
+   "key": "AC-35.1",
+   "status": "Pass",
+   "observed": "picker: Return screen button disabled=True; forced to the screen, refund disabled=True",
+   "shot": "evidence/screens/run01/AC-35.1.png",
+   "ms": 221
+  },
+  {
+   "key": "X-35.1b",
+   "status": "Pass",
+   "observed": "store associate: Release disabled = True",
+   "shot": "evidence/screens/run01/X-35.1b.png",
+   "ms": 246
+  },
+  {
+   "key": "AC-36.1",
+   "status": "Blocked",
+   "observed": "Release writes an audit line (user SR-04, time 07:17:33, detail \"PAID to RELEASED; stock reserved\"). The scenario is a stock adjustment, which the mock-up does not have",
+   "shot": "evidence/screens/run01/AC-36.1.png",
+   "ms": 297
+  },
+  {
+   "key": "AC-36.2",
+   "status": "Pass",
+   "observed": "editable controls inside the audit table: 0",
+   "shot": "evidence/screens/run01/AC-36.2.png",
+   "ms": 286
+  },
+  {
+   "key": "AC-05.1",
+   "status": "Pass",
+   "observed": "True (expected True)",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-05.2",
+   "status": "Pass",
+   "observed": "False (expected False)",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-05.3",
+   "status": "Pass",
+   "observed": "False (expected False)",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-05.4",
+   "status": "Pass",
+   "observed": "True (expected True)",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-05.5",
+   "status": "Pass",
+   "observed": "False (expected False)",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-05.6",
+   "status": "Pass",
+   "observed": "True (expected True)",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-23.1a",
+   "status": "Pass",
+   "observed": "'Procurement Manager' (expected 'Procurement Manager')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-23.1b",
+   "status": "Pass",
+   "observed": "'COO' (expected 'COO')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-23.2a",
+   "status": "Pass",
+   "observed": "'COO' (expected 'COO')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-23.2b",
+   "status": "Pass",
+   "observed": "'CFO' (expected 'CFO')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-25.1",
+   "status": "Pass",
+   "observed": "'Remind' (expected 'Remind')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-25.2",
+   "status": "Fail",
+   "observed": "'Remind' (expected 'Escalate')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-25.2b",
+   "status": "Pass",
+   "observed": "'Escalate' (expected 'Escalate')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-30.2",
+   "status": "Pass",
+   "observed": "'Blocked' (expected 'Blocked')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-31.1d",
+   "status": "Pass",
+   "observed": "'Allowed' (expected 'Allowed')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-31.1e",
+   "status": "Pass",
+   "observed": "'NeedsSupervisor' (expected 'NeedsSupervisor')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-29.1b",
+   "status": "Pass",
+   "observed": "'Blocked' (expected 'Blocked')",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-03.2",
+   "status": "Blocked",
+   "observed": "No count-entry validation exists as code or in the mock-up; the nearest rule (apply_movement) refuses a negative result only",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-04.1",
+   "status": "Pass",
+   "observed": "('Applied', 18) (expected ('Applied', 18))",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-04.1b",
+   "status": "Pass",
+   "observed": "('Refused', 1) (expected ('Refused', 1))",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "X-04.1c",
+   "status": "Pass",
+   "observed": "('Applied', 0) (expected ('Applied', 0))",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "AC-37.1",
+   "status": "Fail",
+   "observed": "orders in the FY2026 clean data that RULE-16 would refuse (category Unknown): 546 of 180,000. Entry refusal itself is not in the mock-up",
+   "shot": null,
+   "ms": 822
+  },
+  {
+   "key": "AC-37.2",
+   "status": "Fail",
+   "observed": "orders flagged delivery_ts_missing in the clean data (would be refused at entry): 1,141. Entry refusal itself is not in the mock-up",
+   "shot": null,
+   "ms": 803
+  },
+  {
+   "key": "N-05a",
+   "status": "Fail",
+   "observed": "108 role/function pairs compared; 3 differ: SR-01 release: mock-up no, matrix B on r360_customer_order; SR-02 release: mock-up no, matrix B on r360_customer_order; SR-03 release: mock-up no, matrix B on r360_customer_order",
+   "shot": null,
+   "ms": 216
+  },
+  {
+   "key": "N-05b",
+   "status": "Fail",
+   "observed": "roles that can create purchase requests but do not serve US-22: SR-03 Warehouse picker/packer (Create=B; stories served: US-11, 12, 17); SR-04 Warehouse supervisor (Create=B; stories served: US-02, 04, 10, 13, 18, 20); SR-05 Customer Service agent (Create=B; stories served: US-15, 21, 27, 28, 29); SR-07 Procurement officer/manager (Create=O; stories served: US-23, 24)",
+   "shot": null,
+   "ms": 32
+  },
+  {
+   "key": "N-06",
+   "status": "Pass",
+   "observed": "columns flagged as personal data: 1 [('r360_supplier', 'r360_order_email')] (supplier business contact, to be confirmed); customer contact columns outside the supplier table: none",
+   "shot": null,
+   "ms": 28
+  },
+  {
+   "key": "N-07a",
+   "status": "Pass",
+   "observed": "roles with Create, Write or Delete on the audit table: none (SR-13 service account writes through flows)",
+   "shot": null,
+   "ms": 32
+  },
+  {
+   "key": "N-07b",
+   "status": "Pass",
+   "observed": "audit entry keys = ['a', 'd', 'e', 'k', 't', 'u']; contains name, email or phone: False",
+   "shot": "evidence/screens/run01/N-07b.png",
+   "ms": 363
+  },
+  {
+   "key": "N-08a",
+   "status": "Pass",
+   "observed": "picker confirms a line in 2 actions (limit 3, counting opening the pick list)",
+   "shot": "evidence/screens/run01/N-08a.png",
+   "ms": 334
+  },
+  {
+   "key": "N-08b",
+   "status": "Pass",
+   "observed": "store associate finds stock in 1 action(s)",
+   "shot": "evidence/screens/run01/N-08b.png",
+   "ms": 281
+  },
+  {
+   "key": "N-09",
+   "status": "Fail",
+   "observed": "5 mock-ups at 375 and 768 px (Chromium emulation only): Canvas app (D08.09) at 375px: content 411px wide; Model-driven app (D08.10) at 375px: content 493px wide; Service dashboard (D09.11) at 375px: content 513px wide",
+   "shot": null,
+   "ms": 1437
+  },
+  {
+   "key": "N-10",
+   "status": "Fail",
+   "observed": "axe-core 4 (WCAG 2.1 A/AA rules) on 5 mock-ups. Canvas app (D08.09): 0 rules violated, 0 serious or critical [] | Model-driven app (D08.10): 2 rules violated, 2 serious or critical ['color-contrast', 'select-name'] | Report (D09.10): 1 rules violated, 1 serious or critical ['select-name'] | Service dashboard (D09.11): 0 rules violated, 0 serious or critical [] | Chatbot (D09.15): 0 rules violated, 0 serious or critical []",
+   "shot": null,
+   "ms": 1640
+  },
+  {
+   "key": "N-11",
+   "status": "Pass",
+   "observed": "duplicates in raw 720 -> clean 0; raw missing category 549 -> clean 'Unknown' 546; non-positive value raw 160 -> clean flagged value_fixed 160; missing delivery time flagged 1141. Every violation is fixed or visible; the weekly failure report to stewards is not built",
+   "shot": null,
+   "ms": 1655
+  },
+  {
+   "key": "N-12",
+   "status": "Fail",
+   "observed": "analysis: three-year need with overhead 5.67 GB against an included quota of 2 GB (known: RSK-32, ISS-17). The estimate is for FY2026 volume; two times volume is about 11.3 GB",
+   "shot": null,
+   "ms": 11
+  },
+  {
+   "key": "N-13",
+   "status": "Fail",
+   "observed": "settings documented: 9/9; clock limits shown in the mock-up settings screen: missing ['CLOCK_COO', 'CLOCK_PROCUREMENT', 'CLOCK_CFO'] (mock-up lists 6 settings)",
+   "shot": "evidence/screens/run01/N-13.png",
+   "ms": 272
+  },
+  {
+   "key": "N-14",
+   "status": "Pass",
+   "observed": "inspection of the release plan: freeze statement and go-live not before 15 Mar present = True",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "N-15",
+   "status": "Pass",
+   "observed": "interfaces INT-08 to INT-13 listed in the connector inventory; missing: none",
+   "shot": null,
+   "ms": 15
+  },
+  {
+   "key": "I-flows",
+   "status": "Pass",
+   "observed": "6 flow definitions: dangling run-after targets / trigger count problems = none",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "I-conn",
+   "status": "Fail",
+   "observed": "4 connector IDs in the flow specifications disagree with the inventory: F-01 says POS export = CN-02, inventory says CN-02 = Office 365 Outlook; F-03 says Web platform order feed = CN-05, inventory says CN-05 = Availability back to web and POS; F-05 says Notification provider = CN-07, inventory says CN-07 = Finance export (file); F-15 says Finance drop = CN-10, inventory says CN-10 = Excel Online (Business)",
+   "shot": null,
+   "ms": 18
+  },
+  {
+   "key": "I-rules",
+   "status": "Pass",
+   "observed": "14 flow rule tests from the specifications (T-Fxx): 14 pass, fail = none",
+   "shot": null,
+   "ms": 0
+  },
+  {
+   "key": "I-pos",
+   "status": "Pass",
+   "observed": "POS sample 501 lines; columns as agreed; rows a validator rejects = 5 (D09.05 reports 5 of the 6 placed defects as rejects, the sixth being the repeated header that is counted among them); positions [7, 40, 88, 120, 250]",
+   "shot": null,
+   "ms": 96
+  },
+  {
+   "key": "I-fin",
+   "status": "Pass",
+   "observed": "finance export samples [('refunds', 16), ('approvals', 4)]; refund columns ok, ids unique, amounts >= 0, flag in {0,1}: True",
+   "shot": null,
+   "ms": 2
+  },
+  {
+   "key": "I-chain",
+   "status": "Pass",
+   "observed": "short pick -> exception EX-0002 -> notice -> close: status CLOSED; audit trail = ['CREATE exception_record', 'CREATE notification', 'UPDATE exception_record']",
+   "shot": "evidence/screens/run01/I-chain.png",
+   "ms": 500
+  },
+  {
+   "key": "I-ind",
+   "status": "Pass",
+   "observed": "weekly indicator replay 57 weeks; rates within 0..1 and weeks unique: True; weeks with check rate empty: 0",
+   "shot": null,
+   "ms": 10
+  },
+  {
+   "key": "AC-23.2",
+   "status": "Pass",
+   "observed": "tier shown for 6,200 / 14,800 / 31,000 matches RULE-05; mismatches: none",
+   "shot": "evidence/screens/run01/AC-23.1.png",
+   "ms": 235
+  }
+ ]
+}

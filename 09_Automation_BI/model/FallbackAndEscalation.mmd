@@ -1,0 +1,10 @@
+flowchart TD
+ A([Message not matched]) --> B{Misses so far}
+ B -- first --> M[Show a message: I can help with orders, stock problems, returns]
+ M --> A2([Wait for next message])
+ B -- second --> X[Transfer to agent: not understood twice]
+ U([Customer asks for a person]) --> X
+ X --> H{Agent available?}
+ H -- yes --> L([Live chat with context])
+ H -- no --> V[Message: no one available, leave a ticket or call back]
+ V --> E([End the conversation: escalated])

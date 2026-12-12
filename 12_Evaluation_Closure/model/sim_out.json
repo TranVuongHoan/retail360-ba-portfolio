@@ -1,0 +1,316 @@
+{
+ "N": 20000,
+ "seed": 20261211,
+ "kpis": [
+  {
+   "id": "KPI-01",
+   "name": "Inventory Accuracy",
+   "unit": "%",
+   "base": 80.3,
+   "target": 98.0,
+   "lo": 79.26,
+   "hi": 81.27,
+   "n": 5980,
+   "asserted": 82.0,
+   "higher": true,
+   "p10": 82.59251142911081,
+   "p50": 84.1249620561604,
+   "p90": 85.95335670909435,
+   "reach": 0.0,
+   "gapclosed": 0.21609955119550317,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-02",
+   "name": "Stockout Rate",
+   "unit": "%",
+   "base": 14.4,
+   "target": 5.0,
+   "lo": 14.31,
+   "hi": 14.59,
+   "n": 252590,
+   "asserted": 15.0,
+   "higher": false,
+   "p10": 11.397652369181527,
+   "p50": 12.36866421876227,
+   "p90": 13.18250805459652,
+   "reach": 0.0,
+   "gapclosed": 0.21609955119550317,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-03",
+   "name": "Order Processing Time",
+   "unit": "hours",
+   "base": 29.6,
+   "target": 4.0,
+   "lo": 29.41,
+   "hi": 30.06,
+   "n": 180000,
+   "asserted": 24.0,
+   "higher": false,
+   "p10": 21.092692178731294,
+   "p50": 23.177940869535718,
+   "p90": 25.32781849576242,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-04",
+   "name": "On-time Delivery",
+   "unit": "%",
+   "base": 75.2,
+   "target": 85.0,
+   "lo": 74.93,
+   "hi": 75.4,
+   "n": 134168,
+   "asserted": 76.0,
+   "higher": true,
+   "p10": 76.83544448209095,
+   "p50": 77.65844451088086,
+   "p90": 78.45670377532943,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-05",
+   "name": "Order Error Rate",
+   "unit": "%",
+   "base": 7.8,
+   "target": 2.0,
+   "lo": 7.67,
+   "hi": 7.92,
+   "n": 180000,
+   "asserted": 8.0,
+   "higher": false,
+   "p10": 5.872563071743809,
+   "p50": 6.345002228254186,
+   "p90": 6.832083877946173,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-06",
+   "name": "Purchase Approval Time",
+   "unit": "hours",
+   "base": 58.8,
+   "target": 8.0,
+   "lo": 55.8,
+   "hi": 61.91,
+   "n": 1239,
+   "asserted": 48.0,
+   "higher": false,
+   "p10": 41.918311042169904,
+   "p50": 46.05622641298494,
+   "p90": 50.322389827528546,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-07",
+   "name": "Customer Satisfaction",
+   "unit": "%",
+   "base": 56.3,
+   "target": 90.0,
+   "lo": 55.42,
+   "hi": 57.14,
+   "n": 12783,
+   "asserted": 68.0,
+   "higher": true,
+   "p10": 61.92392643331276,
+   "p50": 64.75403877721274,
+   "p90": 67.499073186592,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-08",
+   "name": "Customer First Response Time",
+   "unit": "hours",
+   "base": 10.5,
+   "target": 2.0,
+   "lo": 10.3,
+   "hi": 10.66,
+   "n": 28612,
+   "asserted": 12.0,
+   "higher": false,
+   "p10": 7.675307949969374,
+   "p50": 8.367675679338031,
+   "p90": 9.081502234921116,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  },
+  {
+   "id": "KPI-11",
+   "name": "Return and Refund Cycle Time",
+   "unit": "hours",
+   "base": 87.6,
+   "target": 72.0,
+   "lo": 86.46,
+   "hi": 88.77,
+   "n": 16351,
+   "asserted": null,
+   "higher": false,
+   "p10": 82.41585929641438,
+   "p50": 83.68655771737332,
+   "p90": 84.99663939585521,
+   "reach": 0.0,
+   "gapclosed": 0.25086168478376103,
+   "base_ci_ok": true
+  }
+ ],
+ "money": {
+  "npv_mean": 35731.623813477396,
+  "npv_p10": -53162.76820164411,
+  "npv_p50": 31497.358415770403,
+  "npv_p90": 133905.32788377267,
+  "p_pos": 0.6442,
+  "cum_p10": [
+   -140000.0,
+   -124458.34463519193,
+   -78375.03390557576,
+   -32291.723175959607
+  ],
+  "cum_p50": [
+   -140000.0,
+   -103629.76265223837,
+   -15889.287956715089,
+   71851.18673880819
+  ],
+  "cum_p90": [
+   -140000.0,
+   -78434.75204929731,
+   59695.74385210804,
+   197826.2397535134
+  ],
+  "year2_benefit_p10": 61083.310729616154,
+  "year2_benefit_p50": 102740.47469552327,
+  "year2_benefit_p90": 153130.49590140537,
+  "base_check": 54467.20897821183,
+  "breakeven_share": 0.19124863916795382,
+  "breakeven_share_sim_pool": 0.20790965555879384
+ },
+ "lines": [
+  {
+   "id": "L1",
+   "line": "Cancelled orders (overselling)",
+   "ph02": 142243.0,
+   "grade": "M",
+   "factor": 1.0,
+   "cashable": 142243.0,
+   "y2_base": 31293.46
+  },
+  {
+   "id": "L2",
+   "line": "Order errors: re-pick, re-ship",
+   "ph02": 134698.0,
+   "grade": "M",
+   "factor": 1.0,
+   "cashable": 134698.0,
+   "y2_base": 29633.56
+  },
+  {
+   "id": "L3",
+   "line": "Manual re-keying and reconciliation",
+   "ph02": 152555.0,
+   "grade": "L",
+   "factor": 0.5,
+   "cashable": 76277.5,
+   "y2_base": 16781.05
+  },
+  {
+   "id": "L4",
+   "line": "Expedited freight (slow approval)",
+   "ph02": 48495.0,
+   "grade": "M",
+   "factor": 1.0,
+   "cashable": 48495.0,
+   "y2_base": 10668.9
+  },
+  {
+   "id": "L5",
+   "line": "Manual management packs",
+   "ph02": 47856.0,
+   "grade": "L",
+   "factor": 0.5,
+   "cashable": 23928.0,
+   "y2_base": 5264.16
+  },
+  {
+   "id": "L6",
+   "line": "Returns leakage",
+   "ph02": 20011.0,
+   "grade": "M",
+   "factor": 1.0,
+   "cashable": 20011.0,
+   "y2_base": 4402.42
+  },
+  {
+   "id": "L7",
+   "line": "Customer service overtime and agency",
+   "ph02": 46000.0,
+   "grade": "H",
+   "factor": 1.0,
+   "cashable": 46000.0,
+   "y2_base": 10120.0
+  },
+  {
+   "id": "L8",
+   "line": "Carrying cost of excess safety stock",
+   "ph02": 44540.0,
+   "grade": "L",
+   "factor": 0.6,
+   "cashable": 26724.0,
+   "y2_base": 5879.28
+  }
+ ],
+ "pool_total": 518376.5,
+ "sens": [
+  [
+   0.05,
+   0.0,
+   -134724.02400038773
+  ],
+  [
+   0.1,
+   0.0,
+   -92145.2681360121
+  ],
+  [
+   0.15,
+   0.00015,
+   -49566.512271636486
+  ],
+  [
+   0.17,
+   0.0787,
+   -32535.009925886225
+  ],
+  [
+   0.2,
+   0.63735,
+   -6987.756407260856
+  ],
+  [
+   0.25,
+   0.69875,
+   35590.99945711475
+  ],
+  [
+   0.3,
+   0.8156,
+   78169.75532149036
+  ],
+  [
+   0.4,
+   1.0,
+   163327.26705024161
+  ]
+ ]
+}

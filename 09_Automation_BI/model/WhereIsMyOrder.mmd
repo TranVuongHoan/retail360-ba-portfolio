@@ -1,0 +1,20 @@
+flowchart TD
+ A([Trigger phrase matched: Where is my order]) --> B[Ask a question: order number<br/>entity OrderNumber]
+ B --> C{Valid and found?}
+ C -- no, first try --> B2[Show a message: could not read it]
+ B2 --> B
+ C -- no, second try --> X[Transfer to agent]
+ C -- yes --> D[Call an action: order status lookup]
+ D --> E{Status}
+ E -- DELIVERED --> M1[Message: delivered]
+ E -- DISPATCHED --> M2[Message: on its way, promised date]
+ E -- READY --> M3[Message: ready to collect]
+ E -- RELEASED or PAID --> M4[Message: being prepared]
+ E -- CANCELLED --> M5[Message: cancelled]
+ M1 --> Q[Ask: did that answer your question?]
+ M2 --> Q
+ M3 --> Q
+ M4 --> Q
+ M5 --> Q
+ Q -- yes --> Z([End the conversation: resolved])
+ Q -- no --> X

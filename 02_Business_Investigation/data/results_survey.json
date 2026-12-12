@@ -1,0 +1,207 @@
+{
+ "population": {
+  "Stores": {
+   "pop": 102,
+   "n": 66,
+   "rate": 64.7
+  },
+  "Warehouses": {
+   "pop": 26,
+   "n": 24,
+   "rate": 92.3
+  },
+  "Customer Service": {
+   "pop": 14,
+   "n": 13,
+   "rate": 92.9
+  }
+ },
+ "items": {
+  "S1": {
+   "text": "I can trust the stock quantity shown on my screen",
+   "mean": 2.48,
+   "agree": 9.7,
+   "ci": [
+    5.4,
+    17.0
+   ],
+   "by_unit": {
+    "Stores": 2.41,
+    "Warehouses": 2.83,
+    "Customer Service": 2.15
+   },
+   "kw_p": 0.04098584303328482
+  },
+  "S2": {
+   "text": "Customers are told an item is available and then it is not",
+   "mean": 3.88,
+   "agree": 68.0,
+   "ci": [
+    58.4,
+    76.2
+   ],
+   "by_unit": {
+    "Stores": 3.85,
+    "Warehouses": 3.92,
+    "Customer Service": 4.0
+   },
+   "kw_p": 0.8338632666302253
+  },
+  "S3": {
+   "text": "I re-enter the same information in more than one place",
+   "mean": 3.83,
+   "agree": 63.1,
+   "ci": [
+    53.5,
+    71.8
+   ],
+   "by_unit": {
+    "Stores": 3.59,
+    "Warehouses": 4.29,
+    "Customer Service": 4.23
+   },
+   "kw_p": 0.0009729266363556684
+  },
+  "S4": {
+   "text": "Getting an approval or decision takes longer than it should",
+   "mean": 3.74,
+   "agree": 61.2,
+   "ci": [
+    51.5,
+    70.0
+   ],
+   "by_unit": {
+    "Stores": 3.71,
+    "Warehouses": 3.92,
+    "Customer Service": 3.54
+   },
+   "kw_p": 0.42498019110459373
+  },
+  "S5": {
+   "text": "I know who owns the problem when an order goes wrong",
+   "mean": 2.78,
+   "agree": 26.2,
+   "ci": [
+    18.7,
+    35.5
+   ],
+   "by_unit": {
+    "Stores": 2.52,
+    "Warehouses": 3.42,
+    "Customer Service": 2.92
+   },
+   "kw_p": 0.012769514980935976
+  },
+  "S6": {
+   "text": "I get the information I need to do my job when I need it",
+   "mean": 2.69,
+   "agree": 17.5,
+   "ci": [
+    11.3,
+    25.9
+   ],
+   "by_unit": {
+    "Stores": 2.62,
+    "Warehouses": 2.88,
+    "Customer Service": 2.69
+   },
+   "kw_p": 0.48770421599542046
+  },
+  "S7": {
+   "text": "Returns are handled the same way whoever is on shift",
+   "mean": 2.28,
+   "agree": 13.6,
+   "ci": [
+    8.3,
+    21.5
+   ],
+   "by_unit": {
+    "Stores": 2.06,
+    "Warehouses": 2.62,
+    "Customer Service": 2.77
+   },
+   "kw_p": 0.013574385680176033
+  },
+  "S8": {
+   "text": "My team follows the same process as other teams",
+   "mean": 2.32,
+   "agree": 12.6,
+   "ci": [
+    7.5,
+    20.4
+   ],
+   "by_unit": {
+    "Stores": 1.95,
+    "Warehouses": 3.08,
+    "Customer Service": 2.77
+   },
+   "kw_p": 1.1420096755273308e-06
+  },
+  "S9": {
+   "text": "Training for past system changes was adequate",
+   "mean": 2.42,
+   "agree": 13.6,
+   "ci": [
+    8.3,
+    21.5
+   ],
+   "by_unit": {
+    "Stores": 2.29,
+    "Warehouses": 2.71,
+    "Customer Service": 2.54
+   },
+   "kw_p": 0.218891894981217
+  },
+  "S10": {
+   "text": "I have time to learn a new way of working during my shift",
+   "mean": 2.15,
+   "agree": 6.8,
+   "ci": [
+    3.3,
+    13.4
+   ],
+   "by_unit": {
+    "Stores": 2.05,
+    "Warehouses": 2.54,
+    "Customer Service": 1.92
+   },
+   "kw_p": 0.0676753196977812
+  },
+  "S11": {
+   "text": "I would welcome one screen showing stock across all stores and warehouses",
+   "mean": 4.03,
+   "agree": 70.9,
+   "ci": [
+    61.5,
+    78.8
+   ],
+   "by_unit": {
+    "Stores": 3.97,
+    "Warehouses": 4.17,
+    "Customer Service": 4.08
+   },
+   "kw_p": 0.48713602011537704
+  },
+  "S12": {
+   "text": "I worry a new system would be used to monitor my performance",
+   "mean": 3.68,
+   "agree": 56.3,
+   "ci": [
+    46.7,
+    65.5
+   ],
+   "by_unit": {
+    "Stores": 3.73,
+    "Warehouses": 3.5,
+    "Customer Service": 3.77
+   },
+   "kw_p": 0.4127312549402674
+  }
+ },
+ "total": {
+  "pop": 142,
+  "n": 103,
+  "rate": 72.5
+ },
+ "alpha_operations_subscale": 0.73
+}

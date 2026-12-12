@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail360 KPI Evaluation Dashboard (simulated)</title>
+<style>
+body{font:14px/1.45 system-ui,Segoe UI,Arial,sans-serif;margin:0;color:#1d2733;background:#f6f8fa}
+header{background:#1f4e79;color:#fff;padding:14px 22px} header h1{margin:0;font-size:20px} header p{margin:4px 0 0;opacity:.9}
+.banner{background:#fff3cd;border-bottom:1px solid #e0c36a;padding:9px 22px;font-weight:600}
+main{padding:16px 22px;max-width:1280px;margin:auto}
+.cards{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0 16px} .card{background:#fff;border:1px solid #d5dde5;border-radius:6px;padding:10px 14px;min-width:170px}
+.card b{display:block;font-size:22px;color:#1f4e79} .card span{font-size:12px;color:#556}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:13px} th,td{border:1px solid #d5dde5;padding:6px 8px;text-align:left;vertical-align:top} th{background:#e9eff5}
+td.n{text-align:right;font-variant-numeric:tabular-nums} input{width:84px;padding:3px;font:inherit}
+.chip{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;color:#fff;background:#778} .c-met{background:#1b7f3b} .c-ahead{background:#2b8a6e} .c-on{background:#1f6fb2} .c-behind{background:#c77700} .c-none{background:#b3261e} .c-base{background:#6b4f9e}
+.bar{position:relative;height:12px;background:#e3e9ef;border-radius:6px;min-width:150px} .bar i{position:absolute;top:0;height:12px;background:#9bb7d4;border-radius:6px} .bar u{position:absolute;top:-2px;width:2px;height:16px;background:#1f4e79}
+.leg td{font-size:12.5px} h2{font-size:16px;margin:22px 0 6px} .small{font-size:12px;color:#556} img{max-width:100%;border:1px solid #d5dde5;background:#fff}
+</style></head><body>
+<header><h1>Retail360 KPI Evaluation Dashboard</h1><p>D12.02 · 11 December 2026 · baselines measured on FY2026 synthetic data (Phase 02); results after go-live are simulated</p></header>
+<div class="banner">SIMULATED RESULTS. Nothing here was measured after go-live: there is no system yet. The "Simulated" columns are 20,000 random draws from the business-case assumptions. Enter real measured values in the last column once they exist; the status updates.</div>
+<main>
+<div class="cards">
+<div class="card"><b>13</b><span>KPIs in the framework</span></div>
+<div class="card"><b>9</b><span>with a measured baseline</span></div>
+<div class="card"><b>0 of 9</b><span>simulated to reach target at steady state</span></div>
+<div class="card"><b>64%</b><span>simulated chance 3-year NPV &gt; 0</span></div>
+<div class="card"><b>19.1%</b><span>share of leakage to recover for break-even</span></div>
+</div>
+<h2>KPIs: baseline, target, simulated range and (later) measured value</h2>
+<table id="t"><thead><tr><th>KPI</th><th>Unit</th><th>Baseline (measured)</th><th>Target</th><th>Simulated at steady state (plausible worst / median / plausible best)</th><th>Range on the way to target</th><th>Chance simulated to reach target</th><th>Measured after go-live</th><th>Status</th></tr></thead><tbody></tbody></table>
+<p class="small">Baseline = Phase 02 measured value with 95% interval and n (D02.18), not the figure management asserted. Targets are from D01.07; KPI-04 uses the staged target of 85% (DEC-06). The same adoption draw moves every KPI, so the KPIs improve together; that is an assumption, not evidence.</p>
+<h2>Evaluation bands (used for the status)</h2>
+<table class="leg"><tr><th>Status</th><th>Rule (direction-aware)</th></tr>
+<tr><td><span class="chip c-met">Target met</span></td><td>Measured value at or beyond the target.</td></tr>
+<tr><td><span class="chip c-ahead">Ahead of plan</span></td><td>At or better than the simulated plausible best (the 90th percentile of improvement).</td></tr>
+<tr><td><span class="chip c-on">On plan</span></td><td>At or better than the simulated plausible worst (10th percentile of improvement): inside the range the funded route is expected to give.</td></tr>
+<tr><td><span class="chip c-behind">Behind plan</span></td><td>Better than baseline but short of the simulated plausible worst.</td></tr>
+<tr><td><span class="chip c-none">No improvement</span></td><td>At or worse than baseline (outside the baseline interval).</td></tr>
+<tr><td><span class="chip c-base">Set baseline</span></td><td>KPIs with no baseline: the first measured value becomes the baseline.</td></tr></table>
+<h2>Share of the gap closed (simulated)</h2><img src="figures/R360_P12_KPIGapClosed_v1.0.png" alt="Simulated share of gap closed per KPI">
+<p class="small">Reading: with the funded route, the model closes about a quarter of the gap between baseline and target. Every target in the framework is therefore a long-term aim; the first-year judgement should use the bands above, not the target. This agrees with DEC-06, which already staged four targets.</p>
+</main>
+<script>
+const R=[{"id": "KPI-01", "name": "Inventory Accuracy", "unit": "%", "higher": true, "base": 80.3, "lo": 79.26, "hi": 81.27, "n": 5980, "asserted": 82.0, "target": 98.0, "worst": 82.59251142911081, "p50": 84.1249620561604, "best": 85.95335670909435, "reach": 0.0, "note": ""}, {"id": "KPI-02", "name": "Stockout Rate", "unit": "%", "higher": false, "base": 14.4, "lo": 14.31, "hi": 14.59, "n": 252590, "asserted": 15.0, "target": 5.0, "worst": 13.18250805459652, "p50": 12.36866421876227, "best": 11.397652369181527, "reach": 0.0, "note": ""}, {"id": "KPI-03", "name": "Order Processing Time", "unit": "hours", "higher": false, "base": 29.6, "lo": 29.41, "hi": 30.06, "n": 180000, "asserted": 24.0, "target": 4.0, "worst": 25.32781849576242, "p50": 23.177940869535718, "best": 21.092692178731294, "reach": 0.0, "note": ""}, {"id": "KPI-04", "name": "On-time Delivery", "unit": "%", "higher": true, "base": 75.2, "lo": 74.93, "hi": 75.4, "n": 134168, "asserted": 76.0, "target": 85.0, "worst": 76.83544448209095, "p50": 77.65844451088086, "best": 78.45670377532943, "reach": 0.0, "note": ""}, {"id": "KPI-05", "name": "Order Error Rate", "unit": "%", "higher": false, "base": 7.8, "lo": 7.67, "hi": 7.92, "n": 180000, "asserted": 8.0, "target": 2.0, "worst": 6.832083877946173, "p50": 6.345002228254186, "best": 5.872563071743809, "reach": 0.0, "note": ""}, {"id": "KPI-06", "name": "Purchase Approval Time", "unit": "hours", "higher": false, "base": 58.8, "lo": 55.8, "hi": 61.91, "n": 1239, "asserted": 48.0, "target": 8.0, "worst": 50.322389827528546, "p50": 46.05622641298494, "best": 41.918311042169904, "reach": 0.0, "note": ""}, {"id": "KPI-07", "name": "Customer Satisfaction", "unit": "%", "higher": true, "base": 56.3, "lo": 55.42, "hi": 57.14, "n": 12783, "asserted": 68.0, "target": 90.0, "worst": 61.92392643331276, "p50": 64.75403877721274, "best": 67.499073186592, "reach": 0.0, "note": ""}, {"id": "KPI-08", "name": "Customer First Response Time", "unit": "hours", "higher": false, "base": 10.5, "lo": 10.3, "hi": 10.66, "n": 28612, "asserted": 12.0, "target": 2.0, "worst": 9.081502234921116, "p50": 8.367675679338031, "best": 7.675307949969374, "reach": 0.0, "note": ""}, {"id": "KPI-11", "name": "Return and Refund Cycle Time", "unit": "hours", "higher": false, "base": 87.6, "lo": 86.46, "hi": 88.77, "n": 16351, "asserted": null, "target": 72.0, "worst": 84.99663939585521, "p50": 83.68655771737332, "best": 82.41585929641438, "reach": 0.0, "note": ""}, {"id": "KPI-09", "name": "Management Reporting Time", "unit": "hours", "higher": false, "base": null, "target": 0.5, "worst": null, "p50": null, "best": null, "reach": null, "note": "No baseline in the data (Phase 02); the finance close calendar is not in the files", "asserted": null, "lo": null, "hi": null, "n": null}, {"id": "KPI-10", "name": "System Adoption Rate", "unit": "%", "higher": true, "base": null, "target": 90, "worst": null, "p50": null, "best": null, "reach": null, "note": "New measure; no system yet. Defined by role in D12.03", "asserted": null, "lo": null, "hi": null, "n": null}, {"id": "KPI-12", "name": "Audit-trail Coverage", "unit": "%", "higher": true, "base": null, "target": 100, "worst": null, "p50": null, "best": null, "reach": null, "note": "No audit trail exists today, so no baseline", "asserted": null, "lo": null, "hi": null, "n": null}, {"id": "KPI-13", "name": "Store Process Consistency", "unit": "%", "higher": true, "base": null, "target": 100, "worst": null, "p50": null, "best": null, "reach": null, "note": "No standard checklist exists today", "asserted": null, "lo": null, "hi": null, "n": null}];
+const tb=document.querySelector('#t tbody');
+const f=(v,u)=>v==null?'—':(u=='%'?v.toFixed(1):(v>=1?v.toFixed(1):v.toFixed(2)));
+function cls(r,m){
+ if(m==null||isNaN(m))return ['—',''];
+ if(r.base==null)return ['Set baseline','c-base'];
+ const d=r.higher?1:-1, ge=(a,b)=>d*(a-b)>=0;
+ if(ge(m,r.target))return ['Target met','c-met'];
+ if(ge(m,r.best))return ['Ahead of plan','c-ahead'];
+ if(ge(m,r.worst))return ['On plan','c-on'];
+ if(d*(m-r.base)>0)return ['Behind plan','c-behind'];
+ return ['No improvement','c-none'];
+}
+R.forEach((r,i)=>{
+ const tr=document.createElement('tr');
+ let bar='—';
+ if(r.base!=null){const g=x=>Math.max(0,Math.min(100,(x-r.base)/(r.target-r.base)*100));const a=g(r.worst),b=g(r.best),c=g(r.p50);bar=`<div class="bar" title="baseline 0, target 100"><i style="left:${Math.min(a,b)}%;width:${Math.abs(b-a)}%"></i><u style="left:${c}%"></u></div>`}
+ tr.innerHTML=`<td><b>${r.id}</b> ${r.name}${r.note?'<br><span class="small">'+r.note+'</span>':''}</td><td>${r.unit}</td>
+ <td class="n">${r.base==null?'No baseline':f(r.base,r.unit)+' <span class="small">('+f(r.lo,r.unit)+' to '+f(r.hi,r.unit)+', n='+r.n.toLocaleString()+')</span>'}</td>
+ <td class="n">${f(r.target,r.unit)}</td>
+ <td class="n">${r.base==null?'Not simulated':f(r.worst,r.unit)+' / '+f(r.p50,r.unit)+' / '+f(r.best,r.unit)}</td><td>${bar}</td>
+ <td class="n">${r.reach==null?'—':(r.reach*100).toFixed(0)+'%'}</td>
+ <td><input type="number" step="any" id="m${i}" aria-label="Measured ${r.id}"></td><td id="s${i}">—</td>`;
+ tb.appendChild(tr);
+ const inp=tr.querySelector('input');
+ const upd=()=>{const v=inp.value===''?null:parseFloat(inp.value);const [t,c]=cls(r,v);document.getElementById('s'+i).innerHTML=c?`<span class="chip ${c}">${t}</span>`:'—';};
+ inp.addEventListener('input',upd);
+});
+</script></body></html>

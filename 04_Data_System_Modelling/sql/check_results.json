@@ -1,0 +1,92 @@
+{
+ "stock_counts_excluded_null_counted_qty": 0,
+ "loaded": {
+  "customer_order": 180000,
+  "return_request": 16413,
+  "refund": 16413,
+  "purchase_request": 1250,
+  "approval": 1250,
+  "customer_contact": 28612,
+  "stock_count": 5980,
+  "product": 3526,
+  "location": 15
+ },
+ "rules": {
+  "VR-01": [
+   "Order id unique",
+   0
+  ],
+  "VR-02": [
+   "Channel in the three standard labels",
+   0
+  ],
+  "VR-03": [
+   "Delivery state standard (SA, VIC, NSW, Other)",
+   0
+  ],
+  "VR-04": [
+   "Order value above zero",
+   0
+  ],
+  "VR-05": [
+   "Category known (not Unknown)",
+   546
+  ],
+  "VR-06": [
+   "Dispatch not before release",
+   0
+  ],
+  "VR-07": [
+   "Delivered status has a delivery timestamp",
+   0
+  ],
+  "VR-08": [
+   "Return decision not before request",
+   0
+  ],
+  "VR-09": [
+   "Return id unique",
+   0
+  ],
+  "VR-10": [
+   "Refund not above order value",
+   0
+  ],
+  "VR-12": [
+   "Counted quantity not negative",
+   0
+  ],
+  "VR-14": [
+   "Refund issued only after the standard check was done",
+   5128
+  ],
+  "VR-15": [
+   "Approval decision not before request and tier matches value",
+   0
+  ],
+  "VR-15b": [
+   "Approved request without decision timestamp",
+   0
+  ],
+  "VR-16": [
+   "Expedited freight has a reason code",
+   331
+  ],
+  "VR-19": [
+   "Every order has at least one line",
+   180000
+  ],
+  "VR-21": [
+   "Promised date not before order date",
+   0
+  ],
+  "VR-22": [
+   "First response not before contact",
+   0
+  ],
+  "FK": [
+   "Orphan keys (return, contact, stock count to missing parent)",
+   0
+  ]
+ }
+}

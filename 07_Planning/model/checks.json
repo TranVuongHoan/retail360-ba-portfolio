@@ -1,0 +1,471 @@
+{
+ "v1_missing_fields": [],
+ "v2_br_untraced": [],
+ "v3_fr_no_story": [
+  "FR-38"
+ ],
+ "v3_tr_no_story": [],
+ "v3_nfr_in_story": [
+  "NFR-03",
+  "NFR-16"
+ ],
+ "v3_nfr_not_in_story": [
+  "NFR-01",
+  "NFR-02",
+  "NFR-04",
+  "NFR-05",
+  "NFR-06",
+  "NFR-07",
+  "NFR-08",
+  "NFR-09",
+  "NFR-10",
+  "NFR-11",
+  "NFR-12",
+  "NFR-13",
+  "NFR-14",
+  "NFR-15"
+ ],
+ "v4_dangling": [],
+ "v5_must_without_scenario": [],
+ "v6_priority_mismatch": [],
+ "v7_vague": [
+  [
+   "NFR-01",
+   "quickly",
+   "measure given"
+  ],
+  [
+   "NFR-08",
+   "quick",
+   "measure given"
+  ],
+  [
+   "NFR-16",
+   "promptly",
+   "measure given"
+  ],
+  [
+   "BR-02",
+   "promptly",
+   "measure given"
+  ]
+ ],
+ "v8_possible_duplicates": [],
+ "invest": {
+  "US-01": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-02": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-03": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-04": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-05": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-06": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-07": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-08": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-09": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-10": {
+   "I": "Partial",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-11": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-12": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-13": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-14": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-15": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-16": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-17": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-18": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-19": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-20": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-21": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-22": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-23": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-24": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-25": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-26": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-27": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-28": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-29": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-30": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-31": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-32": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-33": {
+   "I": "Partial",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-46": {
+   "I": "Partial",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-34": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Partial"
+  },
+  "US-35": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-36": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-37": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-38": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-39": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-40": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-43": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-44": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-45": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Pass",
+   "S": "Pass",
+   "T": "Pass"
+  },
+  "US-41": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Fail",
+   "S": "Fail",
+   "T": "Fail"
+  },
+  "US-42": {
+   "I": "Pass",
+   "N": "Pass",
+   "V": "Pass",
+   "E": "Fail",
+   "S": "Fail",
+   "T": "Fail"
+  }
+ },
+ "invest_fail": {
+  "US-41": [
+   "E",
+   "S",
+   "T"
+  ],
+  "US-42": [
+   "E",
+   "S",
+   "T"
+  ]
+ },
+ "invest_partial": {
+  "US-08": [
+   "T"
+  ],
+  "US-10": [
+   "I"
+  ],
+  "US-13": [
+   "T"
+  ],
+  "US-18": [
+   "T"
+  ],
+  "US-21": [
+   "T"
+  ],
+  "US-26": [
+   "T"
+  ],
+  "US-31": [
+   "T"
+  ],
+  "US-32": [
+   "T"
+  ],
+  "US-33": [
+   "I"
+  ],
+  "US-46": [
+   "I"
+  ],
+  "US-34": [
+   "T"
+  ]
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "ncr": 34,
+ "cat": {
+  "A": {
+   "name": "Typed or recalled, not linked to the source",
+   "n": 10
+  },
+  "B": {
+   "name": "Text, criteria and design written at different times",
+   "n": 6
+  },
+  "C": {
+   "name": "Plan or date logic not checked against a constraint",
+   "n": 4
+  },
+  "D": {
+   "name": "Built from a list or template, not from how the work happens",
+   "n": 8
+  },
+  "E": {
+   "name": "Calculation, check or test too narrow",
+   "n": 6
+  }
+ },
+ "found_by": {
+  "Recalculation from model": 1,
+  "Cross-check with budget lines": 1,
+  "Source comparison": 5,
+  "Link and label check": 1,
+  "Consistency check": 1,
+  "Review against diagram": 1,
+  "Date check against decision record": 1,
+  "Recount": 1,
+  "Reference check": 1,
+  "Traceability review": 1,
+  "Sizing review": 1,
+  "Script check of last Must sprint": 1,
+  "Formula review": 1,
+  "Review of scores": 1,
+  "Review of gates": 1,
+  "Browser test as each role": 2,
+  "Register check of cited IDs": 1,
+  "Workbook check": 1,
+  "Relationship key check": 1,
+  "Review of roles while writing": 1,
+  "Text compared with workbook result": 1,
+  "Held-out utterance test": 1,
+  "Reading the trace": 1,
+  "Consistency check of 17 flows against the inventory": 1,
+  "Browser case for AC-18.1": 1,
+  "Boundary test of the clock rule": 1,
+  "Role consistency checks in the test run": 1,
+  "Mapping check of every required column": 1,
+  "Calendar check of every date in the plan": 1
+ },
+ "sev": {
+  "2": 9,
+  "3": 18,
+  "1": 1,
+  "4": 6
+ },
+ "phase": {
+  "P05": 2,
+  "Not recorded": 5,
+  "P04": 2,
+  "P06": 5,
+  "P07": 5,
+  "P08": 4,
+  "P09": 5,
+  "P10": 4,
+  "P11": 2
+ },
+ "open_ncr": [
+  "NCR-19",
+  "NCR-29",
+  "NCR-30",
+  "NCR-31",
+  "NCR-32",
+  "NCR-33"
+ ],
+ "defects": 17,
+ "origin": {
+  "Mock-up": 8,
+  "Requirement conflict": 1,
+  "Mock-up and flow design": 1,
+  "Design": 3,
+  "Requirement ambiguity": 1,
+  "Data and migration": 2,
+  "Documentation": 1
+ },
+ "defsev": {
+  "4 Low": 6,
+  "3 Medium": 9,
+  "2 High": 2
+ },
+ "open_def": [
+  "DEF-06",
+  "DEF-09",
+  "DEF-10",
+  "DEF-11",
+  "DEF-12",
+  "DEF-13",
+  "DEF-14",
+  "DEF-15",
+  "DEF-16",
+  "DEF-17"
+ ],
+ "map": {
+  "NCR-01": "A",
+  "NCR-03": "A",
+  "NCR-04": "A",
+  "NCR-07": "A",
+  "NCR-12": "A",
+  "NCR-17": "A",
+  "NCR-22": "A",
+  "NCR-24": "A",
+  "NCR-28": "A",
+  "NCR-29": "A",
+  "NCR-06": "B",
+  "NCR-09": "B",
+  "NCR-19": "B",
+  "NCR-26": "B",
+  "NCR-30": "B",
+  "NCR-31": "B",
+  "NCR-10": "C",
+  "NCR-15": "C",
+  "NCR-18": "C",
+  "NCR-34": "C",
+  "NCR-08": "D",
+  "NCR-13": "D",
+  "NCR-14": "D",
+  "NCR-20": "D",
+  "NCR-21": "D",
+  "NCR-25": "D",
+  "NCR-32": "D",
+  "NCR-33": "D",
+  "NCR-02": "E",
+  "NCR-05": "E",
+  "NCR-11": "E",
+  "NCR-16": "E",
+  "NCR-23": "E",
+  "NCR-27": "E"
+ },
+ "docs": 162,
+ "tests": 38,
+ "qe": 11
+}

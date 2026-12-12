@@ -1,0 +1,17 @@
+flowchart TD
+ S([Request submitted in the app]) --> V{Expedited freight?}
+ V -- yes, no reason --> RET[Return to requester]
+ V -- ok --> T{Value}
+ T -- under 8,000 --> PM[Procurement Manager<br/>limit 8 h]
+ T -- 8,000 to 25,000 --> COO[COO<br/>limit 24 h]
+ T -- over 25,000 --> CFO[CFO<br/>limit 48 h]
+ PM --> W[Waiting]
+ COO --> W
+ CFO --> W
+ W -- half the limit --> REM[Reminder to approver]
+ REM --> W
+ W -- past limit --> DEL[Reassign to named delegate]
+ DEL --> W
+ W -- decision --> D{Approve?}
+ D -- yes --> A([Approved: requester emailed, audit row])
+ D -- no --> X([Rejected with reason: requester emailed, audit row])

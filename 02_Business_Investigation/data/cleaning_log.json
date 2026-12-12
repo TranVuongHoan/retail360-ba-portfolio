@@ -1,0 +1,121 @@
+{
+ "log": [
+  {
+   "rule": "C-01",
+   "table": "orders",
+   "issue": "Duplicate order_id rows",
+   "rows": 720,
+   "action": "Dropped second and later occurrence",
+   "before": 180720,
+   "after": 180000
+  },
+  {
+   "rule": "C-02",
+   "table": "orders",
+   "issue": "Non-standard channel labels",
+   "rows": 3619,
+   "action": "Mapped to three standard labels",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-03",
+   "table": "orders",
+   "issue": "Non-standard state codes",
+   "rows": 988,
+   "action": "Mapped to VIC / NSW",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-04",
+   "table": "orders",
+   "issue": "Negative order value",
+   "rows": 81,
+   "action": "Sign reversed (assumed keying error); flagged value_fixed",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-05",
+   "table": "orders",
+   "issue": "Zero order value",
+   "rows": 79,
+   "action": "Imputed with category median; flagged value_fixed (excluded from value-based averages)",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-06",
+   "table": "orders",
+   "issue": "Missing category_main",
+   "rows": 546,
+   "action": "Set to \"Unknown\"; kept",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-07",
+   "table": "orders",
+   "issue": "Dispatch timestamp earlier than release",
+   "rows": 359,
+   "action": "Dispatch set to missing; excluded from pick-time metrics only",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-08",
+   "table": "orders",
+   "issue": "Delivered order with no delivery timestamp",
+   "rows": 1141,
+   "action": "Not imputed; excluded from on-time delivery (KPI-04) only",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-09",
+   "table": "returns",
+   "issue": "Duplicate return_id rows",
+   "rows": 98,
+   "action": "Dropped repeats",
+   "before": 16511,
+   "after": 16413
+  },
+  {
+   "rule": "C-10",
+   "table": "returns",
+   "issue": "Decision earlier than request",
+   "rows": 62,
+   "action": "Decision time set to missing; excluded from decision-time metrics",
+   "before": null,
+   "after": null
+  },
+  {
+   "rule": "C-11",
+   "table": "stock_counts",
+   "issue": "Negative counted quantity (impossible)",
+   "rows": 20,
+   "action": "Line excluded from accuracy (KPI-01)",
+   "before": 6000,
+   "after": 5980
+  },
+  {
+   "rule": "C-12",
+   "table": "purchase_requests",
+   "issue": "Missing approval timestamp",
+   "rows": 11,
+   "action": "Excluded from approval-time metrics (KPI-06); counted as open",
+   "before": 1250,
+   "after": 1239
+  }
+ ],
+ "checks": {
+  "raw_order_rows": 180720,
+  "clean_order_rows": 180000,
+  "raw_order_value": 18050078.32,
+  "clean_order_value": 17998305.09,
+  "raw_returns": 16511,
+  "clean_returns": 16413,
+  "raw_counts": 5980
+ }
+}

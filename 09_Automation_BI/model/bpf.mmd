@@ -1,0 +1,15 @@
+stateDiagram-v2
+ [*] --> PLACED
+ PLACED --> PAID: payment confirmed
+ PAID --> RELEASED: stock available (RULE-01), supervisor releases
+ PAID --> CANCELLED: cancelled
+ RELEASED --> PICKED: all lines picked
+ RELEASED --> Exception: short pick (RULE-03)
+ PICKED --> DISPATCHED: home delivery or store-assisted
+ PICKED --> READY: click and collect
+ Exception --> RELEASED: stock found or substitute agreed
+ Exception --> CANCELLED: customer notified (RULE-04)
+ DISPATCHED --> DELIVERED: delivery time recorded (RULE-17)
+ READY --> DELIVERED: collected
+ DELIVERED --> [*]
+ CANCELLED --> [*]

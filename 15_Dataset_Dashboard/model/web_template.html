@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail360 — Interactive Dashboard v1.1</title>
+<style>
+:root{--ink:#1f2937;--mut:#5b6472;--bg:#f3f6fa;--card:#fff;--b:#1f4e79;--acc:#2e75b6;--bad:#c00000;--ok:#548235;--warn:#c55a11}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--b);color:#fff;padding:16px 24px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}header h1{margin:0;font-size:22px}header p{margin:4px 0 0;font-size:13px;opacity:.9}
+header a{color:#fff;font-size:13px;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:6px 10px;text-decoration:none;white-space:nowrap}header a:hover{background:rgba(255,255,255,.15)}
+nav{display:flex;gap:4px;padding:0 24px;background:#fff;border-bottom:1px solid #d9e2ec;position:sticky;top:0;z-index:5;flex-wrap:wrap}
+nav button{border:0;background:none;padding:12px 16px;font-size:14px;cursor:pointer;color:var(--mut);border-bottom:3px solid transparent}nav button.on{color:var(--b);border-color:var(--b);font-weight:600}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+main{padding:18px 24px;max-width:1280px;margin:auto}.tab{display:none}.tab.on{display:block}
+.fbar{background:#fff;border-radius:10px;padding:10px 14px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;gap:14px;flex-wrap:wrap;align-items:end}
+.fbar label{font-size:12px;color:var(--mut);display:flex;flex-direction:column;gap:4px}.fbar .st{font-size:12px;color:var(--mut);flex:1;min-width:200px}.fbar .st b{color:var(--ink)}
+.fbar.off{background:#eef1f5;box-shadow:none}.fbar.off label,.fbar.off .rs{display:none}
+select,input[type=range]{font-size:14px;padding:6px 8px;border:1px solid #cbd5e1;border-radius:6px;background:#fff}
+.btn,.tools button{white-space:nowrap;font-size:12px;border:1px solid #cbd5e1;background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer;color:var(--ink)}.btn:hover,.tools button:hover{background:#eef4fb}
+.sowhat{background:#eaf2fb;border-left:4px solid var(--acc);padding:11px 14px;border-radius:6px;font-size:14px;margin-bottom:14px;line-height:1.5}.sowhat b{color:var(--b)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.card{background:var(--card);border-radius:10px;padding:13px;box-shadow:0 1px 3px rgba(0,0,0,.08)}.card .l{font-size:12px;color:var(--mut)}.card .v{font-size:23px;font-weight:700;margin-top:4px}.card .s{font-size:11px;color:var(--mut);margin-top:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px}.panel{background:var(--card);border-radius:10px;padding:14px;box-shadow:0 1px 3px rgba(0,0,0,.08);min-width:0}
+.panel h3{margin:0 0 8px;font-size:14px}canvas{width:100%;height:260px;display:block}
+.tools{display:flex;gap:6px;justify-content:flex-end;margin-top:8px}.tv{display:none;max-height:300px;overflow:auto;margin-top:4px}.panel.astable canvas{display:none}.panel.astable .tv{display:block}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th{background:var(--b);color:#fff;text-align:left;padding:7px 8px;white-space:nowrap}td{padding:6px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top}td.n,th.n{text-align:right}
+tr.def td{background:#f7f9fc;font-size:12px;color:#374151;line-height:1.5}tr.def{display:none}tr.def.show{display:table-row}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:11px;color:#fff;white-space:nowrap}.tag.bad{background:var(--bad)}.tag.mid{background:var(--warn)}.tag.ok{background:var(--ok)}.tag.sim{background:#7030a0}
+.gb{display:inline-block;width:70px;height:8px;background:#e5e7eb;border-radius:4px;vertical-align:middle;margin-right:6px}.gb i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.note{font-size:12px;color:var(--mut);margin-top:8px;line-height:1.5}
+.warn{background:#fff7e6;border-left:4px solid var(--warn);padding:10px 14px;border-radius:6px;font-size:13px;margin-bottom:14px;line-height:1.5}
+.xlink{font-size:13px;margin:14px 0 0}.xlink a{color:var(--b)}
+details{background:#fff;border-radius:10px;padding:10px 14px;margin-top:14px;box-shadow:0 1px 3px rgba(0,0,0,.08);font-size:13px;line-height:1.55}summary{cursor:pointer;font-weight:600;color:var(--b)}
+.sl{position:relative;padding-bottom:18px}.sl input{width:100%}.sl .tk{position:absolute;top:0;height:30px;border-left:2px dashed var(--bad);pointer-events:none}.sl .tl{position:absolute;top:30px;font-size:11px;color:var(--bad);white-space:nowrap;transform:translateX(-50%)}
+#tip{position:fixed;display:none;z-index:50;background:#111827;color:#fff;font-size:12px;line-height:1.45;padding:6px 9px;border-radius:6px;pointer-events:none;max-width:260px}
+footer{padding:18px 24px;font-size:12px;color:var(--mut);text-align:center}
+@media(max-width:560px){header,main,nav{padding-left:12px;padding-right:12px}header h1{font-size:18px}nav button{padding:10px 9px;font-size:13px}.card .v{font-size:20px}}
+@media print{nav,.fbar,.tools,.xlink,header a{display:none!important}body{background:#fff}.panel,.card{box-shadow:none;border:1px solid #ddd;break-inside:avoid}}
+</style></head><body>
+<header><div><h1>Retail360 — Interactive Dashboard <span style="font-weight:400;font-size:14px;opacity:.8">v1.1</span></h1><p>FY2026 synthetic data (1 Jul 2025 – 30 Jun 2026) · 180,000 orders · fictional case study</p></div><a id="back" href="R360_Project_Walkthrough_v1.0.html" target="_top">← Project walkthrough</a></header>
+<nav id="nav" role="tablist"></nav>
+<main>
+<div class="fbar" id="fbar"></div>
+
+<section class="tab on" id="t-over"><div class="sowhat" id="sw-over"></div><div class="cards" id="c1"></div><div class="grid">
+<div class="panel"><h3>Orders per month</h3><canvas id="ch1"></canvas></div>
+<div class="panel"><h3>Late and error rate by month</h3><canvas id="ch2"></canvas></div>
+<div class="panel"><h3>Revenue by channel (AUD)</h3><canvas id="ch3"></canvas></div>
+<div class="panel"><h3>Revenue by category (AUD)</h3><canvas id="ch4"></canvas></div></div>
+<p class="note">Shaded months (Nov–Jan) are the peak season. The late rate counts delivered orders only; click-and-collect orders have no delivery date, so for that channel it shows n/a.</p>
+<details><summary>Definitions and data notes</summary><p><b>On-time delivery</b> = delivered orders delivered on or before the promised date ÷ delivered orders (click-and-collect and orders without a delivery time are excluded). <b>Order error rate</b> = orders flagged with a fulfilment error (re-pick or re-ship needed) ÷ all orders. <b>Processing time</b> = mean hours from payment confirmed to order released to pick. <b>Stock issue at pick</b> = orders where stock was not as the system showed.</p><p>This page holds data pre-summed by month × channel × state × category, so it cannot show single orders. The order-level rows are in the Excel workbook (<code>Data_Orders</code>, 180,000 rows) and in <code>datasets/orders.csv</code>. Baselines are measured on synthetic data, not on a real business.</p></details>
+<p class="xlink">How the data was investigated: <a href="R360_Project_Walkthrough_v1.0.html#s2" target="_top">Walkthrough · Step 2, Investigate with data</a></p></section>
+
+<section class="tab" id="t-ret"><div class="sowhat" id="sw-ret"></div><div class="cards" id="c2"></div><div class="grid">
+<div class="panel"><h3>Refunded without a valid return, by reason (AUD)</h3><canvas id="ch5"></canvas></div>
+<div class="panel"><h3>Average first response by contact reason (hours, all service contacts)</h3><canvas id="ch6"></canvas></div></div>
+<div class="panel" style="margin-top:14px"><h3>Return reasons</h3><div class="tw"><table id="tr"></table></div></div>
+<p class="note">Channel, state and category filters apply to returns. Service contacts use a different channel list (email, phone, web chat), so the filters do not apply to the right-hand chart.</p>
+<p class="xlink">The return process as a worked example, problem to test: <a href="R360_Project_Walkthrough_v1.0.html#s6" target="_top">Walkthrough · Step 6, Requirements</a></p></section>
+
+<section class="tab" id="t-kpi"><div class="sowhat" id="sw-kpi"></div><div class="warn"><b>Simulated, not measured.</b> Baselines were measured on the synthetic data in Phase 02 (with 95% intervals). The year-1 range comes from 20,000 simulated draws (D12.01). Click “Definition” on a row to see exactly how the KPI is calculated.</div>
+<div class="panel"><div class="tw"><table id="tk"></table></div></div>
+<div class="panel" style="margin-top:14px"><h3>Share of the gap to target closed in year 1 (simulated median; full bar = target reached)</h3><canvas id="ch7"></canvas></div>
+<p class="xlink">How the simulation was built and read: <a href="R360_Project_Walkthrough_v1.0.html#s12" target="_top">Walkthrough · Step 12, Closure</a></p></section>
+
+<section class="tab" id="t-ben"><div class="sowhat" id="sw-ben"></div><div class="warn"><b>Simulated, not an outcome.</b> Business case for the staged route (AUD 20k then AUD 120k). Every result comes from stated assumptions; none is a measured business result.</div>
+<div class="cards" id="c3"></div><div class="grid"><div class="panel"><h3>Cumulative cash, staged route (AUD): median line, 10th–90th percentile band</h3><canvas id="ch8"></canvas></div>
+<div class="panel"><h3>What if only X% of the leakage is recovered?</h3><label style="font-size:13px">Recovery share: <b id="rs"></b> <span id="rstag" class="tag sim"></span>
+<div class="sl"><input type="range" id="rng" min="5" max="40" step="1" value="25" aria-label="Share of leakage recovered"><span class="tk" id="tk0"></span><span class="tl" id="tl0"></span></div></label><div class="cards" id="c4" style="margin:6px 0 8px"></div><canvas id="ch10"></canvas><p class="note">Eight points were simulated (5, 10, 15, 17, 20, 25, 30, 40%). Values between them are straight-line interpolation, not separate runs. The curve is steep around 17–20% because, with the share fixed, the other uncertain inputs move the result only a little either side of break-even.</p></div>
+<div class="panel"><h3>Cashable leakage by line (AUD)</h3><canvas id="ch9"></canvas></div></div>
+<p class="xlink">The business case and its break-even: <a href="R360_Project_Walkthrough_v1.0.html#s5" target="_top">Walkthrough · Step 5, Business case</a> · <a href="R360_Project_Walkthrough_v1.0.html#s12" target="_top">Step 12, Closure</a></p></section>
+
+<section class="tab" id="t-proj"><div class="sowhat" id="sw-proj"></div><div class="cards" id="c5"></div><div class="panel"><h3>Project status by phase</h3><div class="tw"><table id="tp"></table></div></div>
+<div class="warn" style="margin-top:14px"><b>Honest status.</b> 174 of 174 deliverables exist, but nothing was built, user-tested, approved or deployed. Sign-offs are blank; Gate G7 (4 June 2027) has not been held.</div>
+<p class="xlink">The whole project in order: <a href="R360_Project_Walkthrough_v1.0.html#s1" target="_top">Walkthrough · Step 1</a></p></section>
+</main>
+<footer><details style="max-width:760px;margin:0 auto 14px;text-align:left"><summary>Data checks (aggregates vs source files)</summary><div id="chk"></div></details>
+<b>Fictional case study.</b> Retail360 is an invented retailer. All figures are synthetic; all results after go-live are simulated. Built from the same data as R360_Analytics_Workbook_v1.0.xlsx.</footer>
+<div id="tip"></div>
+<script>
+const DATA=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const EMB=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+if(EMB)$('back').style.display='none';
+const PEAK=new Set(['2025-11','2025-12','2026-01']);
+const lb=l=>/^\d{4}-\d\d$/.test(l)?l.slice(2):l;
+const fmt=(x,d=0)=>x.toLocaleString('en-AU',{maximumFractionDigits:d,minimumFractionDigits:d}),pc=(x,d=1)=>(x*100).toFixed(d)+'%',aud=x=>(x<0?'-$':'$')+fmt(Math.abs(x));
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const KDEF={
+'KPI-01':['Exact-match share of counted SKU-location lines (system quantity equals counted quantity). Stock counts, n = 5,980. Stores 77.7%, warehouses 83.5%.',''],
+'KPI-02':['Share of weekly Monday stock snapshots (SKU × location) showing zero stock, any channel. n = 252,590. Peak season 17.0% vs off-peak 13.6%.',''],
+'KPI-03':['Mean hours from payment confirmed to order released to pick, all 180,000 orders. Median is 17.5 h; the mean is pulled up by weekend orders. Only 14.8% are released within 4 h.',''],
+'KPI-04':['Share of delivered orders delivered on or before the promised date. n = 134,168 (click-and-collect and orders with no delivery time excluded).','Staged target (DEC-06); long-term aim 95%'],
+'KPI-05':['Share of all orders shipped with an error (re-pick or re-ship needed). n = 180,000. Store-assisted orders 11.3%.',''],
+'KPI-06':['Mean hours from purchase request to approval. n = 1,239. Median 47.2 h; CFO approvals 86.1 h; only 2.7% approved within 8 h.',''],
+'KPI-07':['Share of survey respondents rating 4 or 5. n = 12,783. Response rate is 44.7%, so non-response bias is likely.',''],
+'KPI-08':['Mean hours from customer contact to first reply. n = 28,612. Median 5.3 h; email 18.3 h, phone 2.7 h.',''],
+'KPI-11':['Mean hours from return request to refund decision. n = 16,351. Warehouse-handled returns average 136.7 h. The 72 h target is a proposal.','Proposed target']};
+const TABS=[['over','Overview'],['ret','Returns & service'],['kpi','KPIs vs target'],['ben','Benefits (simulated)'],['proj','Project status']];
+const FILT={over:1,ret:1};
+const state={tab:'over',ch:'All',st:'All',ca:'All',rec:25};
+const rows=d=>d.rows.map(r=>Object.fromEntries(d.cols.map((c,i)=>[c,r[i]])));
+const O=rows(DATA.orders),RT=rows(DATA.returns),SV=rows(DATA.service);
+const uniq=(a,k)=>[...new Set(a.map(x=>x[k]))].sort();
+const OPT={ch:uniq(O,'channel'),st:uniq(O,'state'),ca:uniq(O,'category_main')};
+const sum=(a,k)=>a.reduce((s,r)=>s+r[k],0);
+const fo=()=>O.filter(r=>(state.ch=='All'||r.channel==state.ch)&&(state.st=='All'||r.state==state.st)&&(state.ca=='All'||r.category_main==state.ca));
+const fr=()=>RT.filter(r=>(state.ch=='All'||r.channel==state.ch)&&(state.st=='All'||r.state==state.st)&&(state.ca=='All'||r.category_main==state.ca));
+function group(a,k){const m={};a.forEach(r=>{(m[r[k]]=m[r[k]]||[]).push(r)});return Object.keys(m).sort().map(x=>[x,m[x]])}
+function card(l,v,s=''){return `<div class="card"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`}
+/* ---------- URL state ---------- */
+function saveHash(){if(EMB)return;try{const p=new URLSearchParams();p.set('tab',state.tab);['ch','st','ca'].forEach(k=>{if(state[k]!='All')p.set(k,state[k])});if(state.rec!=25)p.set('rec',state.rec);history.replaceState(null,'','#'+p.toString())}catch(e){}}
+function loadHash(){if(EMB)return;try{const p=new URLSearchParams(location.hash.slice(1));const t=p.get('tab');if(TABS.some(x=>x[0]==t))state.tab=t;['ch','st','ca'].forEach(k=>{const v=p.get(k);if(v&&OPT[k].includes(v))state[k]=v});const r=+p.get('rec');if(r>=5&&r<=40)state.rec=Math.round(r)}catch(e){}}
+/* ---------- nav and filters ---------- */
+const nav=$('nav');TABS.forEach(([id,l])=>{const b=document.createElement('button');b.textContent=l;b.dataset.t=id;b.setAttribute('role','tab');b.onclick=()=>{state.tab=id;render()};nav.appendChild(b)});
+const fbar=$('fbar');
+fbar.innerHTML=[['Channel','ch'],['State','st'],['Category','ca']].map(([l,k])=>`<label>${l}<select data-k="${k}">${['All',...OPT[k]].map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>`).join('')+'<button class="btn rs" id="reset">Reset filters</button><div class="st" id="fst"></div>';
+fbar.addEventListener('change',e=>{const k=e.target.dataset.k;if(k){state[k]=e.target.value;render()}});$('reset').onclick=()=>{state.ch=state.st=state.ca='All';render()};
+/* ---------- chart engine ---------- */
+function setup(c){const dpr=window.devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;const g=c.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,w,h);g.font='11px system-ui,sans-serif';return [g,w,h]}
+function nodata(g,w,h){g.fillStyle='#6b7280';g.textAlign='center';g.font='13px system-ui,sans-serif';g.fillText('No data for this filter combination',w/2,h/2)}
+function badge(g,w,t,left){g.font='bold 10px system-ui,sans-serif';const tw=g.measureText(t).width+14,x0=left?48:w-tw-4;g.fillStyle='#7030a0';g.beginPath();g.roundRect(x0,4,tw,17,8);g.fill();g.fillStyle='#fff';g.textAlign='center';g.fillText(t,x0+tw/2,16);g.font='11px system-ui,sans-serif'}
+function setTbl(c,cols,r){c._tbl={cols,rows:r};const p=c.closest('.panel');if(p&&p.classList.contains('astable'))showTbl(p)}
+function showTbl(p){const c=p.querySelector('canvas'),t=c._tbl;p.querySelector('.tv').innerHTML=t?'<table><tr>'+t.cols.map((x,i)=>`<th class="${i?'n':''}">${esc(x)}</th>`).join('')+'</tr>'+t.rows.map(r=>'<tr>'+r.map((x,i)=>`<td class="${i?'n':''}">${typeof x=='number'?fmt(x,Math.abs(x)<100&&x%1?2:0):esc(x)}</td>`).join('')+'</tr>').join('')+'</table>':''}
+function bars(id,labels,vals,o={}){const c=$(id);if(!c)return;const f=o.f||(x=>fmt(x));
+ setTbl(c,['Item',o.unit||'Value'],labels.map((l,i)=>[l,+(+vals[i]).toFixed(2)]));c._hits=null;if(!c.offsetParent)return;const [g,w,h]=setup(c);
+ if(!labels.length){nodata(g,w,h);return}
+ const max=o.max||Math.max(...vals,1e-9),color=o.color||'#2e75b6',tip=o.tip||((l,v)=>`${esc(l)}<br><b>${f(v)}</b>`),hits=[];
+ if(!o.horiz){const L=54,T=22,bw=(w-L)/vals.length,mon=labels.every(l=>/^\d{4}-\d\d$/.test(l)),wrapL=!mon&&labels.some(l=>l.length*5.6>bw*.95),B=wrapL?38:24,mc=Math.max(4,Math.floor(bw*.95/5.4));
+  if(o.peak){let first=-1;labels.forEach((l,i)=>{if(PEAK.has(l)){g.fillStyle='#fdecea';g.fillRect(L+i*bw,T,bw,h-B-T);if(first<0)first=i}});if(first>=0){g.fillStyle='#b42318';g.textAlign='left';g.fillText('Peak season',L+first*bw+3,T-6)}}
+  g.fillStyle='#6b7280';g.strokeStyle='#e5e7eb';for(let i=0;i<=4;i++){const y=T+(h-B-T)*(1-i/4);g.beginPath();g.moveTo(L,y);g.lineTo(w,y);g.stroke();g.textAlign='right';g.fillText(f(max*i/4),L-4,y+4)}
+  vals.forEach((v,i)=>{const bh=(h-B-T)*v/max;g.fillStyle=color;g.fillRect(L+i*bw+bw*.15,h-B-bh,bw*.7,bh);g.fillStyle='#6b7280';g.textAlign='center';
+   if(mon){if(bw>=36||i%2==0)g.fillText(lb(labels[i]),L+i*bw+bw/2,h-B+14)}
+   else if(wrapL){const ws=labels[i].split(' ');let l1=ws[0],l2='';ws.slice(1).forEach(x=>{if((l1+' '+x).length<=mc&&!l2)l1+=' '+x;else l2+=(l2?' ':'')+x});const cut=s=>s.length>mc?s.slice(0,mc-1)+'…':s;g.fillText(cut(l1),L+i*bw+bw/2,h-B+14);if(l2)g.fillText(cut(l2),L+i*bw+bw/2,h-B+26)}
+   else g.fillText(labels[i],L+i*bw+bw/2,h-B+14);
+   hits.push({x:L+i*bw,y:0,w:bw,h,t:tip(labels[i],v,i)})})}
+ else{const L=Math.min(190,w*.46),R=Math.min(84,w*.2),T0=o.badge?26:4,rh=(h-T0-4)/vals.length;
+  vals.forEach((v,i)=>{const bw=Math.max(0,(w-L-R)*v/max);g.fillStyle=color;g.fillRect(L,T0+i*rh+rh*.15,bw,rh*.7);g.fillStyle='#374151';g.textAlign='right';let lab=labels[i];while(lab.length>3&&g.measureText(lab).width>L-12)lab=lab.slice(0,-2).trimEnd()+'…';g.fillText(lab,L-6,T0+i*rh+rh*.6);g.textAlign='left';g.fillText(f(v),L+bw+4,T0+i*rh+rh*.6);hits.push({x:0,y:T0+i*rh,w,h:rh,t:tip(labels[i],v,i)})});
+  if(o.edge){g.strokeStyle='#c00000';g.setLineDash([4,3]);g.beginPath();g.moveTo(w-R,2);g.lineTo(w-R,h-2);g.stroke();g.setLineDash([]);g.fillStyle='#c00000';g.textAlign='left';g.fillText(o.edge,w-R+4,12)}}
+ if(o.badge)badge(g,w,o.badge);c._hits={type:'rect',list:hits}}
+function lines(id,labels,series,o={}){const c=$(id);if(!c)return;const f=o.f||(x=>pc(x));
+ const bn=o.band?[o.band.n]:[];setTbl(c,[o.xname||'Period',...series.map(s=>s.n+(o.unit?` (${o.unit})`:'')),...(o.band?['p10 (AUD)','p90 (AUD)']:[])],labels.map((l,i)=>[l,...series.map(s=>+(+s.v[i]).toFixed(4)),...(o.band?[+o.band.lo[i].toFixed(0),+o.band.hi[i].toFixed(0)]:[])]));c._hits=null;if(!c.offsetParent)return;const [g,w,h]=setup(c);
+ if(!labels.length){nodata(g,w,h);return}
+ const all=series.flatMap(s=>s.v).concat(o.band?o.band.lo.concat(o.band.hi):[]);let mx=Math.max(...all),mn=o.zero?0:Math.min(...all,0);if(mx==mn)mx=mn+1;const L=62,B=36,T=22,RM=24;
+ const X=i=>L+(w-L-RM)*(labels.length==1?.5:i/(labels.length-1)),Y=v=>T+(h-B-T)*(1-(v-mn)/(mx-mn)),st=labels.length>1?(w-L-RM)/(labels.length-1):40;
+ if(o.peak){let first=-1;labels.forEach((l,i)=>{if(PEAK.has(l)){g.fillStyle='#fdecea';g.fillRect(X(i)-st/2,T,st,h-B-T);if(first<0)first=i}});if(first>=0){g.fillStyle='#b42318';g.textAlign='left';g.fillText('Peak season',Math.max(L,X(first)-st/2)+3,T-6)}}
+ g.strokeStyle='#e5e7eb';g.fillStyle='#6b7280';for(let i=0;i<=4;i++){const y=T+(h-B-T)*(1-i/4);g.beginPath();g.moveTo(L,y);g.lineTo(w-6,y);g.stroke();g.textAlign='right';g.fillText(f(mn+(mx-mn)*i/4),L-4,y+4)}
+ labels.forEach((l,i)=>{if(labels.length<=6||i%2==0){g.textAlign='center';g.fillStyle='#6b7280';g.fillText(lb(l),X(i),h-20)}});
+ if(o.band){g.fillStyle=o.band.c;g.beginPath();o.band.hi.forEach((v,i)=>i?g.lineTo(X(i),Y(v)):g.moveTo(X(i),Y(v)));for(let i=labels.length-1;i>=0;i--)g.lineTo(X(i),Y(o.band.lo[i]));g.closePath();g.fill()}
+ (o.ref||[]).forEach(r=>{g.strokeStyle='#c00000';g.setLineDash([5,3]);g.beginPath();g.moveTo(L,Y(r.v));g.lineTo(w-6,Y(r.v));g.stroke();g.setLineDash([]);g.fillStyle='#c00000';g.textAlign='left';g.fillText(r.l,L+4,Y(r.v)-4)});
+ series.forEach(s=>{g.strokeStyle=s.c;g.lineWidth=2.2;g.beginPath();s.v.forEach((v,i)=>i?g.lineTo(X(i),Y(v)):g.moveTo(X(i),Y(v)));g.stroke();g.fillStyle=s.c;s.v.forEach((v,i)=>{g.beginPath();g.arc(X(i),Y(v),labels.length>8?2.5:3.5,0,7);g.fill()})});
+ let lx=L;g.textAlign='left';[...series.map(s=>[s.n,s.c]),...(o.band?[[o.band.n,o.band.c.replace(/[\d.]+\)$/,'1)')]]:[])].forEach(([n,col])=>{g.fillStyle=col;g.fillRect(lx,h-12,10,8);g.fillStyle='#374151';g.fillText(n,lx+14,h-4);lx+=g.measureText(n).width+34});
+ if(o.badge)badge(g,w,o.badge);
+ c._hits={type:'x',list:labels.map((l,i)=>({x:X(i),t:`<b>${esc(lb(l)==l?l:l)}</b>`+series.map(s=>`<br>${s.n}: ${f(s.v[i])}`).join('')+(o.band?`<br>${o.band.n}: ${f(o.band.lo[i])} to ${f(o.band.hi[i])}`:'')}))}}
+function sens(id,S,r,be){const c=$(id);if(!c)return;setTbl(c,['Share of leakage recovered (%)','Chance NPV above zero (%)','Mean NPV (AUD)'],S.map(p=>[p[0]*100,+(p[1]*100).toFixed(1),+p[2].toFixed(0)]));c._hits=null;if(!c.offsetParent)return;const [g,w,h]=setup(c);
+ const L=44,B=30,T=22,RM=14,X=v=>L+(w-L-RM)*(v-.05)/.35,Y=v=>T+(h-B-T)*(1-v);
+ g.strokeStyle='#e5e7eb';g.fillStyle='#6b7280';for(let i=0;i<=4;i++){const y=Y(i/4);g.beginPath();g.moveTo(L,y);g.lineTo(w-RM,y);g.stroke();g.textAlign='right';g.fillText(Math.round(i*25)+'%',L-4,y+4)}
+ [5,10,15,20,25,30,35,40].forEach(v=>{g.textAlign='center';g.fillText(v+'%',X(v/100),h-14)});g.fillText('Share of leakage recovered',L+(w-L-RM)/2,h-2);
+ g.strokeStyle='#c00000';g.setLineDash([5,3]);g.beginPath();g.moveTo(X(be),T);g.lineTo(X(be),h-B);g.stroke();g.setLineDash([]);g.fillStyle='#c00000';g.textAlign='left';g.fillText('break-even '+pc(be),X(be)+4,T+10);
+ g.strokeStyle='#1f4e79';g.lineWidth=2.2;g.beginPath();S.forEach((p,i)=>i?g.lineTo(X(p[0]),Y(p[1])):g.moveTo(X(p[0]),Y(p[1])));g.stroke();g.fillStyle='#1f4e79';S.forEach(p=>{g.beginPath();g.arc(X(p[0]),Y(p[1]),3.5,0,7);g.fill()});
+ const q=interp(S,r);g.fillStyle='#fff';g.strokeStyle='#2e75b6';g.lineWidth=2.5;g.beginPath();g.arc(X(r),Y(q.p),6.5,0,7);g.fill();g.stroke();g.lineWidth=1;
+ badge(g,w,'SIMULATED',true);c._hits={type:'x',list:S.map(p=>({x:X(p[0]),t:`<b>${pc(p[0],0)} recovered</b><br>Chance NPV above zero: ${pc(p[1])}<br>Mean NPV: ${aud(p[2])}`}))}}
+function interp(S,r){let i=0;while(i<S.length-2&&r>S[i+1][0]+1e-9)i++;const t=Math.min(1,Math.max(0,(r-S[i][0])/(S[i+1][0]-S[i][0])));return{p:Math.min(1,Math.max(0,S[i][1]+(S[i+1][1]-S[i][1])*t)),m:S[i][2]+(S[i+1][2]-S[i][2])*t,exact:S.some(p=>Math.abs(p[0]-r)<1e-9)}}
+/* tooltips, tables, csv */
+const tip=$('tip');
+document.addEventListener('mousemove',e=>{const c=e.target,H=c&&c._hits;if(!H){tip.style.display='none';return}const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let hit=null;
+ if(H.type=='rect')hit=H.list.find(k=>x>=k.x&&x<=k.x+k.w&&y>=k.y&&y<=k.y+k.h);else{let b=1e9;H.list.forEach(k=>{const d=Math.abs(k.x-x);if(d<b){b=d;hit=k}})}
+ if(!hit){tip.style.display='none';return}tip.innerHTML=hit.t;tip.style.display='block';let L=e.clientX+14,T=e.clientY+14;if(L+tip.offsetWidth>innerWidth-4)L=e.clientX-tip.offsetWidth-14;if(T+tip.offsetHeight>innerHeight-4)T=e.clientY-tip.offsetHeight-14;tip.style.left=Math.max(4,L)+'px';tip.style.top=Math.max(4,T)+'px'});
+document.addEventListener('mouseout',e=>{if(!e.relatedTarget)tip.style.display='none'});
+document.querySelectorAll('.panel').forEach(p=>{const c=p.querySelector('canvas');if(!c)return;c.setAttribute('role','img');c.setAttribute('aria-label',(p.querySelector('h3').textContent)+'. Use “View as table” for the numbers.');const tv=document.createElement('div');tv.className='tv';p.appendChild(tv);const t=document.createElement('div');t.className='tools';t.innerHTML='<button data-a="tbl" aria-pressed="false">View as table</button><button data-a="csv">Download CSV</button>';p.appendChild(t)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]'),d=e.target.closest('[data-def]');
+ if(d){const r=$('tk').querySelector('tr.def[data-for="'+d.dataset.def+'"]');r.classList.toggle('show');d.textContent=r.classList.contains('show')?'Hide ▴':'Definition ▾';d.setAttribute('aria-expanded',r.classList.contains('show'));return}
+ if(!b)return;const p=b.closest('.panel'),c=p.querySelector('canvas');
+ if(b.dataset.a=='tbl'){const on=p.classList.toggle('astable');b.textContent=on?'View as chart':'View as table';b.setAttribute('aria-pressed',on);if(on)showTbl(p);else render()}
+ else if(c._tbl){const q=v=>/[",\n]/.test(v)?'"'+String(v).replace(/"/g,'""')+'"':v;const csv=[c._tbl.cols,...c._tbl.rows].map(r=>r.map(q).join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='retail360_'+c.id+'.csv';document.body.appendChild(a);a.click();a.remove()}});
+/* ---------- tabs ---------- */
+const uf=k=>k.unit=='%'?x=>fmt(x,1)+'%':x=>fmt(x,1)+' h';
+const KST=k=>k.reach<=0?['bad','✕ Not reached in any draw']:k.reach<.5?['mid','◐ Reached in some draws']:['ok','✓ Likely reached'];
+function render(){
+ nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.t==state.tab;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+ document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.id=='t-'+state.tab));
+ fbar.querySelectorAll('select').forEach(s=>s.value=state[s.dataset.k]);
+ const fil=!!FILT[state.tab];fbar.classList.toggle('off',!fil);const act=[['Channel','ch'],['State','st'],['Category','ca']].filter(x=>state[x[1]]!='All').map(x=>`${x[0]}: <b>${esc(state[x[1]])}</b>`);
+ $('fst').innerHTML=fil?(act.length?'Filtering by '+act.join(' · ')+` — ${fmt(sum(fo(),'n'))} of ${fmt(DATA.check.orders)} orders`:`No filter: all ${fmt(DATA.check.orders)} orders`):'Filters apply to the Overview and Returns tabs. This tab shows company-wide figures.';
+ if(state.tab=='over'){const a=fo(),n=sum(a,'n'),rev=sum(a,'rev'),dv=sum(a,'deliv');
+  if(!n)$('sw-over').innerHTML='<b>No orders match this filter combination.</b> Try Reset filters.';else{const pk=a.filter(r=>PEAK.has(r.month)),op=a.filter(r=>!PEAK.has(r.month));const lr=x=>sum(x,'deliv')?sum(x,'late')/sum(x,'deliv'):null,er=x=>sum(x,'n')?sum(x,'err')/sum(x,'n'):null;
+   $('sw-over').innerHTML=`<b>${fmt(n)} orders in this selection.</b> ${dv?`On-time delivery is ${pc(1-sum(a,'late')/dv)} (staged target 85%)`:'There are no delivered orders here, so on-time delivery is n/a'}, and ${pc(sum(a,'err')/n)} of orders have an error (target 2%).`+(pk.length&&op.length&&lr(pk)!==null&&lr(op)!==null?` In the peak months (Nov–Jan) the late rate is ${pc(lr(pk))} against ${pc(lr(op))} in other months, and the error rate is ${pc(er(pk))} against ${pc(er(op))}.`:'')}
+  $('c1').innerHTML=card('Orders',fmt(n))+card('Revenue',aud(rev))+card('Avg order value',n?'$'+fmt(rev/n,2):'–')+card('On-time delivery',dv?pc(1-sum(a,'late')/dv):'n/a','delivered orders; baseline 75.2%')+card('Order error rate',n?pc(sum(a,'err')/n):'–','baseline 7.8%')+card('Avg processing time',n?fmt(sum(a,'proc')/n,1)+' h':'–','baseline 29.6 h')+card('Stock issue at pick',n?pc(sum(a,'stk')/n):'–');
+  const m=group(a,'month');bars('ch1',m.map(x=>x[0]),m.map(x=>sum(x[1],'n')),{peak:true,unit:'Orders',tip:(l,v)=>`<b>${l}</b><br>${fmt(v)} orders`});
+  lines('ch2',m.map(x=>x[0]),[{n:'Late rate',c:'#c00000',v:m.map(x=>sum(x[1],'deliv')?sum(x[1],'late')/sum(x[1],'deliv'):0)},{n:'Error rate',c:'#c55a11',v:m.map(x=>sum(x[1],'n')?sum(x[1],'err')/sum(x[1],'n'):0)}],{zero:true,peak:true,unit:'share'});
+  const ch=group(a,'channel');bars('ch3',ch.map(x=>x[0]),ch.map(x=>sum(x[1],'rev')),{horiz:true,color:'#548235',f:aud,unit:'Revenue (AUD)',tip:(l,v)=>`${esc(l)}<br><b>${aud(v)}</b> (${pc(v/rev,0)} of revenue)`});
+  const ca=group(a,'category_main');bars('ch4',ca.map(x=>x[0]),ca.map(x=>sum(x[1],'rev')),{color:'#7f6000',f:x=>'$'+fmt(x/1e6,1)+'M',unit:'Revenue (AUD)',tip:(l,v)=>`${esc(l)}<br><b>${aud(v)}</b>`})}
+ if(state.tab=='ret'){const a=fr(),n=sum(a,'n'),nO=sum(fo(),'n'),leak=sum(a,'leak');
+  $('sw-ret').innerHTML=n?`<b>${fmt(n)} returns in this selection.</b> ${pc(1-sum(a,'chk')/n)} of them had no standard check, and ${aud(leak)} was refunded without a valid return. The mean decision takes ${fmt(sum(a,'dh')/sum(a,'dn'),1)} h against a 72 h target.`:'<b>No returns match this filter combination.</b> Try Reset filters.';
+  $('c2').innerHTML=card('Returns',fmt(n))+card('Return rate',nO?pc(n/nO):'–','returns ÷ orders; FY 9.1%')+card('Refunded without valid return',aud(leak))+card('Avg decision time',sum(a,'dn')?fmt(sum(a,'dh')/sum(a,'dn'),1)+' h':'–','baseline 87.6 h; target 72 h')+card('Standard check done',n?pc(sum(a,'chk')/n):'–');
+  const g=group(a,'reason');bars('ch5',g.map(x=>x[0]),g.map(x=>sum(x[1],'leak')),{horiz:true,color:'#c00000',f:aud,unit:'Refunded without valid return (AUD)',tip:(l,v,i)=>`${esc(l)}<br><b>${aud(v)}</b><br>${fmt(sum(g[i][1],'n'))} returns`});
+  const s2=group(SV,'reason');bars('ch6',s2.map(x=>x[0]),s2.map(x=>sum(x[1],'fr')/sum(x[1],'n')),{horiz:true,f:x=>fmt(x,1)+' h',unit:'Average first response (hours)',tip:(l,v,i)=>`${esc(l)}<br><b>${fmt(v,1)} h</b> average<br>${fmt(sum(s2[i][1],'n'))} contacts`});
+  $('tr').innerHTML='<tr><th>Reason</th><th class="n">Returns</th><th class="n">Refunded w/o valid return</th><th class="n">Avg decision h</th></tr>'+(g.length?g.map(x=>`<tr><td>${esc(x[0])}</td><td class="n">${fmt(sum(x[1],'n'))}</td><td class="n">${aud(sum(x[1],'leak'))}</td><td class="n">${fmt(sum(x[1],'dh')/Math.max(1,sum(x[1],'dn')),1)}</td></tr>`).join(''):'<tr><td colspan="4">No data</td></tr>')}
+ if(state.tab=='kpi'){const K=DATA.kpis,gc=K.map(k=>k.gapclosed);
+  $('sw-kpi').innerHTML=`<b>No KPI reaches its target in the first simulated year.</b> The median run closes ${pc(Math.min(...gc),0)} to ${pc(Math.max(...gc),0)} of each gap, and ${K.filter(k=>k.reach<=0).length} of the ${K.length} KPIs with a measured baseline reach the target in none of the 20,000 draws. Missing the targets is the expected result of the model, not a finding about a real business.`;
+  $('tk').innerHTML='<tr><th>KPI</th><th>Better when</th><th class="n">Measured baseline (95% interval)</th><th class="n">Target</th><th class="n">Year-1 median (p10 to p90)</th><th class="n">Still to close</th><th>Gap closed</th><th>Status</th><th></th></tr>'+K.map(k=>{const f=uf(k),d=KDEF[k.id]||['',''],s=KST(k),left=Math.abs(k.target-k.p50),u=k.unit=='%'?' pts':' h';return `<tr><td><b>${k.id}</b> ${esc(k.name)}</td><td>${k.higher?'↑ Higher':'↓ Lower'}</td><td class="n">${f(k.base)} <span style="color:#6b7280">(${f(k.lo)} to ${f(k.hi)})</span></td><td class="n">${f(k.target)}${d[1]?`<div style="font-size:11px;color:#6b7280">${esc(d[1])}</div>`:''}</td><td class="n">${f(k.p50)} <span style="color:#6b7280">(${f(k.p10)} to ${f(k.p90)})</span></td><td class="n">${fmt(left,1)}${u}</td><td><span class="gb"><i style="width:${k.gapclosed*100}%"></i></span>${pc(k.gapclosed,0)}</td><td><span class="tag ${s[0]}">${s[1]}</span></td><td><button class="btn" data-def="${k.id}" aria-expanded="false">Definition ▾</button></td></tr><tr class="def" data-for="${k.id}"><td colspan="9"><b>How it is measured.</b> ${esc(d[0])}</td></tr>`}).join('');
+  bars('ch7',K.map(k=>k.id+' '+k.name),gc.map(x=>x*100),{horiz:true,color:'#2e75b6',max:100,f:x=>fmt(x,0)+'%',edge:'target',unit:'Gap closed (%)',tip:(l,v,i)=>{const k=K[i],f=uf(k);return `<b>${esc(l)}</b><br>${f(k.base)} → ${f(k.p50)} (median)<br>target ${f(k.target)}<br>${fmt(v,0)}% of the gap closed`}})}
+ if(state.tab=='ben'){const m=DATA.money,S=DATA.sens,r=state.rec/100,q=interp(S,r),cn=m.cum_p50.length-1;
+  $('sw-ben').innerHTML=`<b>The staged route is more likely than not to pay back, but not by much.</b> Mean 3-year NPV is ${aud(m.npv_mean)} with a ${pc(m.p_pos,0)} chance of being above zero. The median cumulative cash ends year 3 at ${aud(m.cum_p50[cn])}, while the 10th-percentile case ends at ${aud(m.cum_p10[cn])}. The project needs about ${pc(m.breakeven_share)} of the leakage recovered to break even.`;
+  $('c3').innerHTML=card('Mean 3-yr NPV',aud(m.npv_mean),'simulated')+card('Chance NPV above zero',pc(m.p_pos),'20,000 draws')+card('NPV p10 / p90',aud(m.npv_p10)+' / '+aud(m.npv_p90))+card('Break-even recovery',pc(m.breakeven_share),'of cashable leakage')+card('Cashable pool',aud(DATA.pool),'assumption-based');
+  lines('ch8',['Build','Year 1','Year 2','Year 3'],[{n:'Median (p50)',c:'#1f4e79',v:m.cum_p50}],{f:x=>(x<0?'-':'')+'$'+fmt(Math.abs(x)/1000)+'k',band:{lo:m.cum_p10,hi:m.cum_p90,c:'rgba(46,117,182,.18)',n:'10th–90th percentile'},ref:[{v:0,l:'cash break-even'}],badge:'SIMULATED',unit:'AUD',xname:'Point in time'});
+  bars('ch9',DATA.lines.map(l=>l.line),DATA.lines.map(l=>l.cashable),{horiz:true,color:'#7030a0',f:aud,badge:'ESTIMATE',unit:'Cashable (AUD)',tip:(l,v,i)=>{const x=DATA.lines[i];return `<b>${x.id}</b> ${esc(l)}<br>Phase 02 value ${aud(x.ph02)}<br>Evidence grade ${x.grade}; counted at ${pc(x.factor,0)}<br>Cashable <b>${aud(v)}</b>`}});
+  $('rs').textContent=state.rec+'%';$('rng').value=state.rec;$('rstag').textContent=q.exact?'Simulated point':'Interpolated';$('rstag').style.background=q.exact?'#7030a0':'#6b7280';
+  const f0=(m.breakeven_share*100-5)/35;$('tk0').style.left=`calc(8px + (100% - 16px) * ${f0})`;$('tl0').style.left=`calc(8px + (100% - 16px) * ${f0})`;$('tl0').textContent='break-even '+pc(m.breakeven_share);
+  $('c4').innerHTML=card('Chance NPV above zero',pc(q.p,0))+card('Mean NPV',aud(q.m));sens('ch10',S,r,m.breakeven_share)}
+ if(state.tab=='proj'){const P=[['01','Initiation and strategic analysis',10,'Charter, financial analysis, problem statement'],['02','Business investigation and data',18,'Synthetic FY2026 dataset; KPI baselines measured'],['03','Process modelling',13,'As-is and to-be processes'],['04','Data and system modelling',14,'ERD, data dictionary, context diagram'],['05','Business case',13,'Staged route; base NPV AUD 54,467'],['06','Requirements',18,'80 requirements (12 business, 46 functional, 6 transition, 16 non-functional); user stories; traceability'],['07','Planning, agile, governance',17,'Plan, RAID, quality registers; gates re-baselined'],['08','Solution design',12,'HTML mock-ups; no build'],['09','Automation, BI, chatbot',17,'Designs and replay; no tenant'],['10','Testing and UAT',17,'81 of 146 cases run (63 pass, 18 fail); UAT not held'],['11','Deployment and go-live',13,'Plans and one rehearsal; 2 of 38 readiness items met'],['12','Evaluation and closure',12,'Simulated benefits; closure not signed']];
+  $('sw-proj').innerHTML='<b>Everything is documented; nothing is built.</b> All 174 deliverables exist as documents, models and mock-ups. No system, test with real users, sign-off or go-live exists, and the readiness checklist is at 2 of 38.';
+  $('c5').innerHTML=card('Deliverables','174 / 174','documents, models, mock-ups')+card('Test cases run','81 of 146','63 pass · 18 fail · 5 blocked')+card('Defects logged','17','in the defect register')+card('Readiness items met','2 of 38','go-live checklist')+card('G6 conditions met','0 of 5','go/no-go not held');
+  $('tp').innerHTML='<tr><th>Phase</th><th>Name</th><th class="n">Deliverables</th><th>What exists</th></tr>'+P.map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td><td class="n">${p[2]}</td><td>${p[3]}</td></tr>`).join('')+'<tr><td></td><td><b>Total</b></td><td class="n"><b>174</b></td><td></td></tr>'}
+ saveHash()}
+/* data checks: page aggregates vs totals computed from the raw source files at build time */
+(function(){const C=DATA.check,r2=x=>Math.round(x*100)/100;const T=[['Orders',C.orders,sum(O,'n')],['Revenue (AUD)',r2(C.revenue),r2(sum(O,'rev'))],['Returns',C.returns,sum(RT,'n')],['Returns with standard check',C.checked,sum(RT,'chk')],['Refunded without valid return (AUD)',r2(C.leak),r2(sum(RT,'leak'))],['Service contacts',C.service,sum(SV,'n')]];
+ $('chk').innerHTML='<div class="tw"><table><tr><th>Check</th><th class="n">Source files</th><th class="n">This page</th><th>Result</th></tr>'+T.map(t=>{const ok=Math.abs(t[1]-t[2])<=1;return `<tr><td>${t[0]}</td><td class="n">${fmt(t[1],t[1]%1?2:0)}</td><td class="n">${fmt(t[2],t[2]%1?2:0)}</td><td>${ok?'✓ matches':'✕ differs'}</td></tr>`}).join('')+'</table></div><p class="note">“Source files” are totals computed directly from the seven cleaned data files when this page was built. Revenue is allowed a rounding difference of up to AUD 1.</p>'})();
+$('rng').addEventListener('input',e=>{state.rec=+e.target.value;render()});window.addEventListener('resize',render);loadHash();render();
+</script></body></html>
