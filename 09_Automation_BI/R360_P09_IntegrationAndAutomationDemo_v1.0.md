@@ -58,4 +58,4 @@ The trace gives Phase 10 ready test scripts: steps 3 and 4 (close guard), 6 to 8
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

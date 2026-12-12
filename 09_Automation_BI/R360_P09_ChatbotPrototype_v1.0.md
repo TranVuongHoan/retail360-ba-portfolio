@@ -48,4 +48,4 @@ Misses in Set 2 (v2): "track delivery"; "is my order on the way"; "when will it 
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

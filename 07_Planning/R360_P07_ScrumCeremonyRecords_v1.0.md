@@ -66,4 +66,4 @@ Keep two sprints of Ready stories. A story is not pulled without a pass on the D
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, estimates and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, estimates and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

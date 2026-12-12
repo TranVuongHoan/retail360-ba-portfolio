@@ -51,4 +51,4 @@ If the Dataverse licence or capacity is not confirmed (ISS-17, RSK-32), the requ
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

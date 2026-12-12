@@ -204,4 +204,4 @@ Score is likelihood × impact on 1 to 5 scales, judged by the BA; the full regis
 | CFO | Priya Raman | Approved Stage 1 funds only (role-played) | 17 Jul 2026 |
 | CEO | Rebecca Holloway | Noted (role-played) | 17 Jul 2026 |
 
-> **Fictional case study.** All approvals are role-played. Drafting was AI-assisted; scoping and review are mine.
+> **Fictional case study.** All approvals are role-played. AI use: see README, “How AI was used”.

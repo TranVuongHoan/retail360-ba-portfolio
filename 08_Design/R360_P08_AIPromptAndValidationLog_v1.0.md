@@ -5,7 +5,7 @@
 
 > `[Applied knowledge: Ch 38 Microsoft Copilot · Prompt refinement · Responsible AI · AI limitations and ethical risks · Document and web summarisation · Technical consultation]`
 
-> The whole pack is AI-assisted (Claude). This log records the AI-assisted **design tasks of Phase 08**, what was checked, and what the checks found. Prompt text is **summarised, not verbatim**. **Microsoft Copilot was not used**: there is no tenant. Where Copilot would help is in section 5.
+> The pack was produced with Claude (Anthropic) under the author's direction; see the README section “How AI was used”. This log records the AI-assisted **design tasks of Phase 08**, what was checked, and what the checks found. Prompt text is **summarised, not verbatim**. **Microsoft Copilot was not used**: there is no tenant. Where Copilot would help is in section 5.
 
 ## 1. Log
 | ID | Task | Prompt (summary) | Output | How checked | What the check found | Decision |
@@ -30,7 +30,7 @@
 | Reliability and safety | Scripted checks and browser tests before anything is released | Platform behaviour (delegation, security) is untested |
 | Privacy | No real personal data was used or pasted; all data is synthetic; the design keeps customer data out of Dataverse | — |
 | Fairness | Design avoids profiling of staff; indicators are site-level, not person-level (D05.09) | Weekly active users could be misused to rank people; kept at site level |
-| Transparency | Evidence labels on every document; this log; AI-assisted footer | — |
+| Transparency | Evidence labels on every document; this log; AI-use statement in the README | — |
 | Accountability | The BA owns every decision; AI output is a draft; sign-offs are role-played and labelled | No real reviewer |
 | Inclusiveness | Text with colour; large controls | No accessibility audit |
 
@@ -53,4 +53,4 @@ Questions for the Solution Architect and IT before G4: capacity entitlement, bac
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. No Microsoft tenant, Power Apps Studio or Dataverse environment was used: designs and prototypes are specifications and HTML mock-ups. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. No Microsoft tenant, Power Apps Studio or Dataverse environment was used: designs and prototypes are specifications and HTML mock-ups. AI use: see README, “How AI was used”.

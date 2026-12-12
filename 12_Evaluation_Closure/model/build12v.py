@@ -100,7 +100,7 @@ scenes.append((im,11,'Limits'))
 # 13 end
 im=Image.new('RGB',(W,H),BLUE); d=ImageDraw.Draw(im)
 d.text((120,380),'Retail360',font=F(120,'Bold'),fill='white'); d.text((124,540),'12 phases · 174 deliverables · 49 syllabus chapters',font=F(50),fill=(220,232,244))
-d.text((124,630),'Fictional case study. AI-assisted. Simulated results are labelled as such.',font=F(34),fill=(190,208,226)); scenes.append((im,6,'End'))
+d.text((124,630),'Fictional case study. AI use: see README, “How AI was used”. Simulated results are labelled as such.',font=F(34),fill=(190,208,226)); scenes.append((im,6,'End'))
 # ---- render ----
 FADE=0.8; FPS=25; clips=[]
 for i,(im,dur,name) in enumerate(scenes):

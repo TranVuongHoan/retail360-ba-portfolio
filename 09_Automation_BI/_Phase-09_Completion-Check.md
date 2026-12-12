@@ -75,4 +75,4 @@ Phase 10 (Quality Assurance, Testing and UAT) can reuse: the 14 flow test cases 
 
 ---
 
-> **Fictional case study.** Sign-offs are simulated and all data is synthetic. AI-assisted.
+> **Fictional case study.** Sign-offs are simulated and all data is synthetic. AI use: see README, “How AI was used”.

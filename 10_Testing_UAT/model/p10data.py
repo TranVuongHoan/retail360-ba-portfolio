@@ -2,7 +2,7 @@
 import re, json, openpyxl
 R='/home/claude/retail360'; ROOT10=R+'/10_Testing_UAT'; EV=ROOT10+'/evidence'
 DATE10='11 December 2026'
-FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs, UAT sessions and sign-offs are simulated or role-played. AI-assisted.\n'
+FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs, UAT sessions and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.\n'
 def head(code,title,deliv,applied,ev,owner='Lead BA'):
     return f"# {deliv} — {title}\n\n`R360_P10_{code}_v1.0`\n**Date:** {DATE10} · **Evidence type:** {ev} · **Owner:** {owner}\n\n> `[Applied knowledge: {applied}]`\n\n---\n\n"
 def tbl(h,rows):

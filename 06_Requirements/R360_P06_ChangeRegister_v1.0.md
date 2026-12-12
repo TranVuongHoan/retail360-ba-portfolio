@@ -19,4 +19,4 @@ Status count: 6 Approved (CR-05 to CR-07 added in Phase 07, v1.1), 1 Raised (CR-
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

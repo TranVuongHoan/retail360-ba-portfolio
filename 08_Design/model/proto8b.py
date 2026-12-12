@@ -20,7 +20,7 @@ footer{padding:8px 14px;font-size:12px;color:#5b6679}
 <div class="top"><b>Retail360 Operations</b><span>Signed in as: <select id="role"><option value="SR-04">SR-04 Warehouse supervisor</option><option value="SR-05">SR-05 Customer Service agent</option><option value="SR-10">SR-10 IT administrator</option></select></span></div>
 <div class="ban"><b>Simulated.</b> HTML mock-up of a Power Apps model-driven app (D08.10). It was not built in the app designer. Sitemap, views and forms follow D08.11; data is synthetic.</div>
 <div class="wrap"><div class="side" id="side"></div><div class="main" id="main"></div></div>
-<footer>Fictional case study. Retail360 is an invented retailer. AI-assisted.</footer>
+<footer>Fictional case study. Retail360 is an invented retailer. AI use: see README, “How AI was used”.</footer>
 <script>
 const SITEMAP=[['Stock',[['stock','Stock levels'],['moves','Movements'],['counts','Counts']]],['Orders',[['orders','Orders'],['ship','Shipments']]],['Exceptions',[['exc','Open exceptions']]],['Returns',[['ret','Returns'],['ref','Refunds']]],['Purchasing',[['pr','Requests'],['appr','Approvals']]],['Insight',[['dash','Weekly dashboard']]],['Admin',[['set','Settings'],['aud','Audit log']]]];
 const ACCESS={'SR-04':['stock','moves','counts','orders','ship','exc','dash'],'SR-05':['orders','exc','ret','ref'],'SR-10':['stock','moves','counts','orders','exc','aud','set','dash']};

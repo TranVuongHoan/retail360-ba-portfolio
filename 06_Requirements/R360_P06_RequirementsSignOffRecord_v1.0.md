@@ -38,4 +38,4 @@ Gate G3 on 2 Oct 2026 (CR-01). Build starts only after the evidence check (about
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

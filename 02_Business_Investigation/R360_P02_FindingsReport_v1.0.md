@@ -143,4 +143,4 @@ L3, L5 and L8 are re-tested in Phase 05 before any business case relies on them.
 - Carrier data, customer's own view and casual-staff voice are missing.
 - Confidence "High" is in-case triangulation only.
 
-> **Fictional case study.** Created with AI assistance for portfolio purposes.
+> **Fictional case study.** AI use: see README, “How AI was used”.

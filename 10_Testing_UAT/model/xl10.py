@@ -27,4 +27,4 @@ def about(wb,title,lines,first=True):
         ws.cell(i,1,l).alignment=Alignment(wrap_text=True,vertical='top')
     ws['A1'].font=Font(bold=True,size=13); ws.column_dimensions['A'].width=130
     return ws
-ABOUT_FOOT='Fictional case study. All data is synthetic; meetings, UAT sessions and sign-offs are simulated or role-played. AI-assisted.'
+ABOUT_FOOT='Fictional case study. All data is synthetic; meetings, UAT sessions and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.'

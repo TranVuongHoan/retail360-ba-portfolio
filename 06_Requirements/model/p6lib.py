@@ -2,7 +2,7 @@ import os,json,re
 from r6data import *
 ROOT='/home/claude/retail360/06_Requirements'
 DATE='16 September 2026'
-FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI-assisted.\n'
+FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.\n'
 def head(code,title,deliv,applied,ev='Simulated',date=DATE,extra=''):
     return f"# {deliv} — {title}\n\n`R360_P06_{code}_v1.0`\n**Date:** {date} · **Evidence type:** {ev} · **Owner:** Lead BA{extra}\n\n> `[Applied knowledge: {applied}]`\n\n"
 def tbl(h,rows):

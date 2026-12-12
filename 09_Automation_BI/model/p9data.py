@@ -3,7 +3,7 @@ import pandas as pd, numpy as np, json, os
 D='/home/claude/retail360/02_Business_Investigation/data/'
 ROOT9='/home/claude/retail360/09_Automation_BI'
 DATE9='13 November 2026'
-FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI-assisted.\n'
+FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.\n'
 def load(t,dates=()):
     df=pd.read_csv(D+f'clean_{t}.csv.gz')
     for c in dates: df[c]=pd.to_datetime(df[c])

@@ -58,4 +58,4 @@
 Phase 08 (Solution Design and Prototyping) designs inside the 6 Oct to 6 Nov window, uses the D07.11 sprint order for prototype scope, and ends at G4 on 9 Nov.
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, estimates and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, estimates and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

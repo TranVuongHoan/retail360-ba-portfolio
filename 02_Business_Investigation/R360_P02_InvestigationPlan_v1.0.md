@@ -119,4 +119,4 @@ Constraint: no store time is requested in the week of 10 August (stock count wee
 
 D02.01 to D02.18 are listed in the Phase 02 completion check. Outputs feed Phase 03 (As-Is processes), Phase 04 (data and system models) and Phase 05 (business case).
 
-> **Fictional case study.** All data, people and results are invented. Drafting was AI-assisted; scoping and review are mine.
+> **Fictional case study.** All data, people and results are invented. AI use: see README, “How AI was used”.

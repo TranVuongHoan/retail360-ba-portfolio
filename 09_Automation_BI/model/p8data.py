@@ -4,7 +4,7 @@ import datetime as dt, sys
 sys.path.insert(0,'/home/claude/retail360/06_Requirements/model')
 ROOT8='/home/claude/retail360/08_Design'
 DATE8='6 November 2026'
-FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. No Microsoft tenant, Power Apps Studio or Dataverse environment was used: designs and prototypes are specifications and HTML mock-ups. AI-assisted.'
+FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, walkthroughs and sign-offs are simulated or role-played. No Microsoft tenant, Power Apps Studio or Dataverse environment was used: designs and prototypes are specifications and HTML mock-ups. AI use: see README, “How AI was used”.'
 def head(code,title,deliv,applied,ev='Design-only'):
     return f"# {deliv} — {title}\n\n`R360_P08_{code}_v1.0`\n**Date:** {DATE8} · **Evidence type:** {ev} · **Owner:** Lead BA\n\n> `[Applied knowledge: {applied}]`\n\n"
 def tbl(h,rows):

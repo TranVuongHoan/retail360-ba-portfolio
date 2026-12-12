@@ -37,4 +37,4 @@ RULE-02 (4 h and 12 h release limits, proposed), RULE-06 (clock limits, ISS-08),
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

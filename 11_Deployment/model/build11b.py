@@ -5,7 +5,7 @@ from map11 import M
 import sys; sys.path.insert(0,'/home/claude/retail360/10_Testing_UAT/model')
 from xl10 import sheet, about, hdr, L
 r=json.load(open(M11+'/rehearsal1.json'))
-FOOTX='Fictional case study. All data is synthetic; rehearsals and sign-offs are simulated or not yet held. AI-assisted.'
+FOOTX='Fictional case study. All data is synthetic; rehearsals and sign-offs are simulated or not yet held. AI use: see README, “How AI was used”.'
 wb=openpyxl.Workbook()
 about(wb,'About',['D11.04 — Data Mapping & Reconciliation Workbook','R360_P11_DataMappingReconciliationWorkbook_v1.0 · '+DATE11+' · Evidence type: Actual (rehearsal 1 on synthetic files); cutover sheet is a blank template · Owner: Lead BA',
 'Purpose: say, field by field, where each value in Dataverse comes from; show the result of migration rehearsal 1; give the reconciliation sheet to be filled at cutover.',

@@ -2,7 +2,7 @@
 
 `R360_P00_Project-Overview_v1.0` · **Date:** 17 July 2026 · **Owner:** Lead BA
 
-> **This is a fictional case study.** Retail360 Australia Pty Ltd, its people, figures and systems are invented for portfolio purposes. Drafting was AI-assisted; scoping, direction and review are mine.
+> **This is a fictional case study.** Retail360 Australia Pty Ltd, its people, figures and systems are invented for portfolio purposes. AI use: see README, “How AI was used”.
 
 ## The situation in one paragraph
 

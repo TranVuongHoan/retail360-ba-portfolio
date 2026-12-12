@@ -129,4 +129,4 @@ Every Must use case from D04.13 has at least one FR: UC-02 (FR-01, 06), UC-03 (F
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; interviews, workshops and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.

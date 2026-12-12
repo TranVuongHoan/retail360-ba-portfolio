@@ -64,4 +64,4 @@ G4 on 9 November decides whether build starts on 16 November. If the open items 
 
 ---
 
-> **Fictional case study.** Sign-offs are simulated and all data is synthetic. AI-assisted.
+> **Fictional case study.** Sign-offs are simulated and all data is synthetic. AI use: see README, “How AI was used”.

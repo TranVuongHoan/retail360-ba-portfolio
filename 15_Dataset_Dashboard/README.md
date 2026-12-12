@@ -17,3 +17,5 @@ The data is the cleaned Phase 02 dataset (`02_Business_Investigation/data`), so 
 - Open the Excel file in Excel; if a pivot looks empty use Data > Refresh All. The pivots were created with LibreOffice and saved as .xlsx, so Excel may restyle them.
 - Click-and-collect orders have no delivery date, so they have no late rate ("n/a").
 - The Dashboard filters apply to order and return figures; service, stock and approval figures use all data.
+
+AI use: see the main README, section “How AI was used”.

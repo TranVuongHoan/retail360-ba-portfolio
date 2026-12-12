@@ -135,4 +135,4 @@ Every arrow is a manual or batch step. Nothing in this diagram updates when a sa
 | Order and stock volumes have not been extracted from the systems | Phase 02 builds the dataset that tests them |
 | Staff, process and system descriptions come from the scenario, not from observation | Each is re-checked by observation and interview in Phase 02 |
 
-> **Fictional case study.** Retail360 Australia Pty Ltd, its people, places, systems and figures are invented for portfolio purposes. Drafting was assisted by AI; the scoping, direction and review were mine.
+> **Fictional case study.** Retail360 Australia Pty Ltd, its people, places, systems and figures are invented for portfolio purposes. AI use: see README, “How AI was used”.

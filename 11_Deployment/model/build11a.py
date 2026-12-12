@@ -7,7 +7,7 @@ from ready11 import READY
 import sys; sys.path.insert(0,'/home/claude/retail360/10_Testing_UAT/model')
 from xl10 import sheet, about, hdr, L
 re=json.load(open(M11+'/rehearsal1.json'))
-FOOTX='Fictional case study. All data is synthetic; rehearsals, go/no-go meetings and sign-offs are simulated or not yet held. AI-assisted.'
+FOOTX='Fictional case study. All data is synthetic; rehearsals, go/no-go meetings and sign-offs are simulated or not yet held. AI use: see README, “How AI was used”.'
 # ---------------- D11.10 readiness checklist
 wb=openpyxl.Workbook()
 ws=about(wb,'About',['D11.10 — Deployment Readiness Checklist','R360_P11_DeploymentReadinessChecklist_v1.0 · '+DATE11+' · Evidence type: Actual (status as found today) · Owner: Lead BA',

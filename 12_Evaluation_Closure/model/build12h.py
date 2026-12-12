@@ -68,7 +68,7 @@ Also from Phase 12: [{extra[0][0]}]({extra[0][1]}), [{extra[1][0]}]({extra[1][1]
 
 - No Power Platform tenant: 60 of 146 cases not run, 5 blocked.
 - Approvals are role-played; sign-off forms are blank.
-- Analysis is by one author with AI assistance; no independent review ({Q['ncr']} non-conformances were all found by the author's own checks).
+- The analysis was produced with AI under one author's direction (see the README section “How AI was used”); no independent review ({Q['ncr']} non-conformances were all found by the author's own checks).
 - Baselines come from synthetic data generated for this case; they show method, not a real company.
 - The demo video shows mock-ups and replays with captions, not a working product.
 

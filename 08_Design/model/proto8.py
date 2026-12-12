@@ -49,7 +49,7 @@ small{color:#5b6679}footer{padding:10px 14px;font-size:12px;color:#5b6679}
 <label>Role <select id="role"></select></label><label>Site <select id="site"><option>WH-01</option><option>Marion</option><option>Modbury</option></select></label><span id="counter">Actions: <b id="n">0</b></span></header>
 <div class="banner"><b>Simulated.</b> This is an HTML mock-up of a Power Apps canvas app (D08.09). It is not a .msapp and was not built in Power Apps Studio. Data is synthetic. Permissions come from the security role matrix (D08.07).</div>
 <nav id="nav"></nav><main id="main"></main>
-<footer>Fictional case study. Retail360 is an invented retailer. AI-assisted.</footer>
+<footer>Fictional case study. Retail360 is an invented retailer. AI use: see README, “How AI was used”.</footer>
 <script>
 const PERM=__PERM__, ROLES=__ROLES__;
 const SETTINGS={AGENT_REFUND_LIMIT:250,APPROVAL_TIER_1_LIMIT:8000,APPROVAL_TIER_2_LIMIT:25000,COUNT_TOLERANCE_PCT:5,COUNT_TOLERANCE_UNITS:3,NOTICE_MINUTES:15};

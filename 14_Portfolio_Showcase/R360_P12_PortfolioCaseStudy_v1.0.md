@@ -69,7 +69,7 @@ Also from Phase 12: [KPI evaluation dashboard](../12_Evaluation_Closure/R360_P12
 
 - No Power Platform tenant: 60 of 146 cases not run, 5 blocked.
 - Approvals are role-played; sign-off forms are blank.
-- Analysis is by one author with AI assistance; no independent review (34 non-conformances were all found by the author's own checks).
+- The analysis was produced with AI under one author's direction (see the README section “How AI was used”); no independent review (34 non-conformances were all found by the author's own checks).
 - Baselines come from synthetic data generated for this case; they show method, not a real company.
 - The demo video shows mock-ups and replays with captions, not a working product.
 
@@ -89,4 +89,4 @@ Also from Phase 12: [KPI evaluation dashboard](../12_Evaluation_Closure/R360_P12
 
 
 ---
-> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic. Every result after go-live is a simulated result from stated assumptions, not a business outcome; meetings, reviews and sign-offs are simulated, role-played or not yet held. AI-assisted.
+> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic. Every result after go-live is a simulated result from stated assumptions, not a business outcome; meetings, reviews and sign-offs are simulated, role-played or not yet held. AI use: see README, “How AI was used”.

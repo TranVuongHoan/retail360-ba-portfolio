@@ -3,7 +3,7 @@ import openpyxl
 D=dt.date
 ROOT7='/home/claude/retail360/07_Planning'
 DATE7='1 October 2026'
-FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, estimates and sign-offs are simulated or role-played. AI-assisted.\n'
+FOOT='\n\n---\n> **Fictional case study.** Retail360 is an invented retailer. All figures are synthetic; meetings, estimates and sign-offs are simulated or role-played. AI use: see README, “How AI was used”.\n'
 def head(code,title,deliv,applied,ev='Simulated',date=DATE7,extra=''):
     return f"# {deliv} — {title}\n\n`R360_P07_{code}_v1.0`\n**Date:** {date} · **Evidence type:** {ev} · **Owner:** Lead BA{extra}\n\n> `[Applied knowledge: {applied}]`\n\n"
 def tbl(h,rows):
